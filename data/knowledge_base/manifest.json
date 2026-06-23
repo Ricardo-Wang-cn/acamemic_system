@@ -1,0 +1,102 @@
+{
+  "knowledge_base_name": "academic_research_system_seed_kb",
+  "version": "0.1",
+  "created_for": "Multi-Agent 学术文献调研系统",
+  "recommended_embedding": "BAAI/bge-m3",
+  "recommended_vector_store": "ChromaDB",
+  "chunk_size_tokens": 500,
+  "chunk_overlap_tokens": 100,
+  "retrieve_top_k": 5,
+  "documents": [
+    {
+      "path": "papers/01_transformer.md",
+      "category": "classic_paper",
+      "tags": ["Transformer", "attention", "sequence modeling", "NLP"]
+    },
+    {
+      "path": "papers/02_bert.md",
+      "category": "classic_paper",
+      "tags": ["BERT", "pretraining", "masked language modeling", "NLP"]
+    },
+    {
+      "path": "papers/03_gpt3.md",
+      "category": "classic_paper",
+      "tags": ["GPT", "in-context learning", "large language model"]
+    },
+    {
+      "path": "papers/04_resnet.md",
+      "category": "classic_paper",
+      "tags": ["ResNet", "computer vision", "deep residual learning"]
+    },
+    {
+      "path": "papers/05_vit.md",
+      "category": "classic_paper",
+      "tags": ["Vision Transformer", "ViT", "image classification"]
+    },
+    {
+      "path": "papers/06_clip.md",
+      "category": "classic_paper",
+      "tags": ["CLIP", "multimodal", "contrastive learning"]
+    },
+    {
+      "path": "papers/07_detr.md",
+      "category": "classic_paper",
+      "tags": ["DETR", "object detection", "Transformer"]
+    },
+    {
+      "path": "papers/08_swin_transformer.md",
+      "category": "classic_paper",
+      "tags": ["Swin Transformer", "hierarchical vision transformer"]
+    },
+    {
+      "path": "papers/09_rag.md",
+      "category": "classic_paper",
+      "tags": ["RAG", "retrieval augmented generation", "knowledge-intensive NLP"]
+    },
+    {
+      "path": "papers/10_react.md",
+      "category": "agent_method",
+      "tags": ["ReAct", "Agent", "reasoning", "tool use"]
+    },
+    {
+      "path": "surveys/01_vision_transformer_survey.md",
+      "category": "survey",
+      "tags": ["Vision Transformer", "survey", "computer vision"]
+    },
+    {
+      "path": "surveys/02_medical_image_analysis.md",
+      "category": "survey",
+      "tags": ["medical image analysis", "segmentation", "deep learning"]
+    },
+    {
+      "path": "surveys/03_efficient_transformers.md",
+      "category": "survey",
+      "tags": ["efficient Transformer", "long sequence", "attention efficiency"]
+    },
+    {
+      "path": "writing/01_research_report_template.md",
+      "category": "writing_template",
+      "tags": ["academic report", "Markdown", "structure"]
+    },
+    {
+      "path": "writing/02_paper_analysis_schema.md",
+      "category": "writing_template",
+      "tags": ["paper analysis", "JSON schema", "structured output"]
+    },
+    {
+      "path": "writing/03_related_work_comparison.md",
+      "category": "writing_template",
+      "tags": ["related work", "comparison table", "literature review"]
+    },
+    {
+      "path": "methodology/01_prisma_systematic_review.md",
+      "category": "methodology",
+      "tags": ["PRISMA", "systematic review", "screening"]
+    },
+    {
+      "path": "methodology/02_metrics_and_benchmarks.md",
+      "category": "methodology",
+      "tags": ["evaluation metrics", "benchmark", "dataset"]
+    }
+  ]
+}

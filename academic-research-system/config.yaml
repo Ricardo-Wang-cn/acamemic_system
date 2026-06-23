@@ -1,0 +1,40 @@
+max_papers_to_analyze: 6
+
+search:
+  max_results_per_source: 5
+  timeout_seconds: 20
+  max_retries: 2
+
+model:
+  path: /Users/wangyitao/Desktop/大作业v2.0/qwen2.5-1.5b_paper_analysis_merged
+  enabled: true
+  allow_fallback: true
+  device: auto
+  max_new_tokens: 600
+  temperature: 0
+
+# 密钥、URL、模型名只从 .env / 环境变量读取：
+# DEEPSEEK_API_KEY, DEEPSEEK_BASE_URL, DEEPSEEK_MODEL
+api:
+  enabled: true
+  allow_fallback: true
+  timeout_seconds: 90
+  max_retries: 5
+  retry_backoff_seconds: 1.0
+  planner_max_tokens: 1000
+  writer_max_tokens: 4000
+  temperature: 0.2
+
+rag:
+  knowledge_base_path: /Users/wangyitao/Desktop/大作业v2.0/data/knowledge_base
+  persist_directory: /Users/wangyitao/Desktop/大作业v2.0/academic-research-system/data/chroma_db
+  collection_name: academic_knowledge
+  embedding_model: BAAI/bge-m3
+  backend: auto
+  chunk_size: 500
+  chunk_overlap: 100
+  top_k: 5
+
+output:
+  directory: /Users/wangyitao/Desktop/大作业v2.0/academic-research-system/outputs
+  filename: report.md

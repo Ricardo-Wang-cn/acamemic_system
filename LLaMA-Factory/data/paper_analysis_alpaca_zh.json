@@ -1,0 +1,1142 @@
+[
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Attention Is All You Need\n发表年份：2017\n来源链接：https://arxiv.org/abs/1706.03762\n摘要概括：该工作提出一种完全基于注意力的序列建模架构，用多头自注意力替代循环结构，从而并行处理序列并捕获全局依赖。模型在机器翻译任务中表现出较高训练效率和强泛化能力。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Transformer foundation\",\"research_problem\":\"循环神经网络在长距离依赖和并行训练上的效率瓶颈。\",\"core_method\":\"使用 encoder-decoder Transformer、多头自注意力、位置编码、残差连接和前馈网络完成序列转导。\",\"key_contributions\":[\"提出完全基于注意力机制的 Transformer 架构\",\"用多头注意力同时建模不同语义关系\",\"显著提升序列任务的训练并行度\"],\"limitations\":[\"标准自注意力随序列长度呈二次复杂度\",\"原始设计主要面向文本序列\",\"缺少领域知识约束时仍可能产生事实偏差\"],\"application_scenarios\":[\"机器翻译\",\"大语言模型\",\"视觉 Transformer 的基础架构\"],\"relevance_score\":0.77,\"recommended_use_in_report\":\"技术背景\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Attention Is All You Need\n发表年份：2017\n来源链接：https://arxiv.org/abs/1706.03762\n摘要概括：该工作提出一种完全基于注意力的序列建模架构，用多头自注意力替代循环结构，从而并行处理序列并捕获全局依赖。模型在机器翻译任务中表现出较高训练效率和强泛化能力。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Transformer foundation\",\"research_problem\":\"循环神经网络在长距离依赖和并行训练上的效率瓶颈。\",\"core_method\":\"使用 encoder-decoder Transformer、多头自注意力、位置编码、残差连接和前馈网络完成序列转导。\",\"key_contributions\":[\"提出完全基于注意力机制的 Transformer 架构\",\"用多头注意力同时建模不同语义关系\",\"显著提升序列任务的训练并行度\"],\"limitations\":[\"标准自注意力随序列长度呈二次复杂度\",\"原始设计主要面向文本序列\",\"缺少领域知识约束时仍可能产生事实偏差\"],\"application_scenarios\":[\"机器翻译\",\"大语言模型\",\"视觉 Transformer 的基础架构\"],\"relevance_score\":0.75,\"recommended_use_in_report\":\"技术背景\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Attention Is All You Need\n发表年份：2017\n来源链接：https://arxiv.org/abs/1706.03762\n摘要概括：该工作提出一种完全基于注意力的序列建模架构，用多头自注意力替代循环结构，从而并行处理序列并捕获全局依赖。模型在机器翻译任务中表现出较高训练效率和强泛化能力。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Transformer foundation\",\"research_problem\":\"循环神经网络在长距离依赖和并行训练上的效率瓶颈。\",\"core_method\":\"使用 encoder-decoder Transformer、多头自注意力、位置编码、残差连接和前馈网络完成序列转导。\",\"key_contributions\":[\"提出完全基于注意力机制的 Transformer 架构\",\"用多头注意力同时建模不同语义关系\",\"显著提升序列任务的训练并行度\"],\"limitations\":[\"标准自注意力随序列长度呈二次复杂度\",\"原始设计主要面向文本序列\",\"缺少领域知识约束时仍可能产生事实偏差\"],\"application_scenarios\":[\"机器翻译\",\"大语言模型\",\"视觉 Transformer 的基础架构\"],\"relevance_score\":0.78,\"recommended_use_in_report\":\"技术背景\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Attention Is All You Need\n发表年份：2017\n来源链接：https://arxiv.org/abs/1706.03762\n摘要概括：该工作提出一种完全基于注意力的序列建模架构，用多头自注意力替代循环结构，从而并行处理序列并捕获全局依赖。模型在机器翻译任务中表现出较高训练效率和强泛化能力。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Transformer foundation\",\"research_problem\":\"循环神经网络在长距离依赖和并行训练上的效率瓶颈。\",\"core_method\":\"使用 encoder-decoder Transformer、多头自注意力、位置编码、残差连接和前馈网络完成序列转导。\",\"key_contributions\":[\"提出完全基于注意力机制的 Transformer 架构\",\"用多头注意力同时建模不同语义关系\",\"显著提升序列任务的训练并行度\"],\"limitations\":[\"标准自注意力随序列长度呈二次复杂度\",\"原始设计主要面向文本序列\",\"缺少领域知识约束时仍可能产生事实偏差\"],\"application_scenarios\":[\"机器翻译\",\"大语言模型\",\"视觉 Transformer 的基础架构\"],\"relevance_score\":0.77,\"recommended_use_in_report\":\"技术背景\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Attention Is All You Need\n发表年份：2017\n来源链接：https://arxiv.org/abs/1706.03762\n摘要概括：该工作提出一种完全基于注意力的序列建模架构，用多头自注意力替代循环结构，从而并行处理序列并捕获全局依赖。模型在机器翻译任务中表现出较高训练效率和强泛化能力。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Transformer foundation\",\"research_problem\":\"循环神经网络在长距离依赖和并行训练上的效率瓶颈。\",\"core_method\":\"使用 encoder-decoder Transformer、多头自注意力、位置编码、残差连接和前馈网络完成序列转导。\",\"key_contributions\":[\"提出完全基于注意力机制的 Transformer 架构\",\"用多头注意力同时建模不同语义关系\",\"显著提升序列任务的训练并行度\"],\"limitations\":[\"标准自注意力随序列长度呈二次复杂度\",\"原始设计主要面向文本序列\",\"缺少领域知识约束时仍可能产生事实偏差\"],\"application_scenarios\":[\"机器翻译\",\"大语言模型\",\"视觉 Transformer 的基础架构\"],\"relevance_score\":0.75,\"recommended_use_in_report\":\"技术背景\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\n发表年份：2018\n来源链接：https://arxiv.org/abs/1810.04805\n摘要概括：该工作提出双向 Transformer 预训练模型，通过遮盖词预测学习上下文表示，并将预训练模型迁移到分类、匹配和问答等语言理解任务。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Bidirectional Transformer encoder\",\"research_problem\":\"语言理解任务需要同时利用左右上下文，而单向语言模型表达受限。\",\"core_method\":\"基于 Transformer encoder，使用 masked language modeling 和句间关系任务进行大规模预训练，再对下游任务微调。\",\"key_contributions\":[\"确立预训练加微调的语言理解范式\",\"利用双向上下文提高表示质量\",\"在多个 NLP 基准上显著提升性能\"],\"limitations\":[\"生成能力弱于 decoder-only 模型\",\"预训练和下游任务之间仍存在目标差异\",\"微调效果受领域数据质量影响\"],\"application_scenarios\":[\"文本分类\",\"信息抽取\",\"学术文献语义匹配\"],\"relevance_score\":0.68,\"recommended_use_in_report\":\"背景或相关工作\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\n发表年份：2018\n来源链接：https://arxiv.org/abs/1810.04805\n摘要概括：该工作提出双向 Transformer 预训练模型，通过遮盖词预测学习上下文表示，并将预训练模型迁移到分类、匹配和问答等语言理解任务。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Bidirectional Transformer encoder\",\"research_problem\":\"语言理解任务需要同时利用左右上下文，而单向语言模型表达受限。\",\"core_method\":\"基于 Transformer encoder，使用 masked language modeling 和句间关系任务进行大规模预训练，再对下游任务微调。\",\"key_contributions\":[\"确立预训练加微调的语言理解范式\",\"利用双向上下文提高表示质量\",\"在多个 NLP 基准上显著提升性能\"],\"limitations\":[\"生成能力弱于 decoder-only 模型\",\"预训练和下游任务之间仍存在目标差异\",\"微调效果受领域数据质量影响\"],\"application_scenarios\":[\"文本分类\",\"信息抽取\",\"学术文献语义匹配\"],\"relevance_score\":0.67,\"recommended_use_in_report\":\"背景或相关工作\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\n发表年份：2018\n来源链接：https://arxiv.org/abs/1810.04805\n摘要概括：该工作提出双向 Transformer 预训练模型，通过遮盖词预测学习上下文表示，并将预训练模型迁移到分类、匹配和问答等语言理解任务。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Bidirectional Transformer encoder\",\"research_problem\":\"语言理解任务需要同时利用左右上下文，而单向语言模型表达受限。\",\"core_method\":\"基于 Transformer encoder，使用 masked language modeling 和句间关系任务进行大规模预训练，再对下游任务微调。\",\"key_contributions\":[\"确立预训练加微调的语言理解范式\",\"利用双向上下文提高表示质量\",\"在多个 NLP 基准上显著提升性能\"],\"limitations\":[\"生成能力弱于 decoder-only 模型\",\"预训练和下游任务之间仍存在目标差异\",\"微调效果受领域数据质量影响\"],\"application_scenarios\":[\"文本分类\",\"信息抽取\",\"学术文献语义匹配\"],\"relevance_score\":0.65,\"recommended_use_in_report\":\"背景或相关工作\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\n发表年份：2018\n来源链接：https://arxiv.org/abs/1810.04805\n摘要概括：该工作提出双向 Transformer 预训练模型，通过遮盖词预测学习上下文表示，并将预训练模型迁移到分类、匹配和问答等语言理解任务。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Bidirectional Transformer encoder\",\"research_problem\":\"语言理解任务需要同时利用左右上下文，而单向语言模型表达受限。\",\"core_method\":\"基于 Transformer encoder，使用 masked language modeling 和句间关系任务进行大规模预训练，再对下游任务微调。\",\"key_contributions\":[\"确立预训练加微调的语言理解范式\",\"利用双向上下文提高表示质量\",\"在多个 NLP 基准上显著提升性能\"],\"limitations\":[\"生成能力弱于 decoder-only 模型\",\"预训练和下游任务之间仍存在目标差异\",\"微调效果受领域数据质量影响\"],\"application_scenarios\":[\"文本分类\",\"信息抽取\",\"学术文献语义匹配\"],\"relevance_score\":0.68,\"recommended_use_in_report\":\"背景或相关工作\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\n发表年份：2018\n来源链接：https://arxiv.org/abs/1810.04805\n摘要概括：该工作提出双向 Transformer 预训练模型，通过遮盖词预测学习上下文表示，并将预训练模型迁移到分类、匹配和问答等语言理解任务。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Bidirectional Transformer encoder\",\"research_problem\":\"语言理解任务需要同时利用左右上下文，而单向语言模型表达受限。\",\"core_method\":\"基于 Transformer encoder，使用 masked language modeling 和句间关系任务进行大规模预训练，再对下游任务微调。\",\"key_contributions\":[\"确立预训练加微调的语言理解范式\",\"利用双向上下文提高表示质量\",\"在多个 NLP 基准上显著提升性能\"],\"limitations\":[\"生成能力弱于 decoder-only 模型\",\"预训练和下游任务之间仍存在目标差异\",\"微调效果受领域数据质量影响\"],\"application_scenarios\":[\"文本分类\",\"信息抽取\",\"学术文献语义匹配\"],\"relevance_score\":0.67,\"recommended_use_in_report\":\"背景或相关工作\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Language Models are Few-Shot Learners\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.14165\n摘要概括：该工作展示大规模语言模型可以通过 zero-shot、one-shot 和 few-shot 提示完成多种任务，强调模型规模对上下文学习能力的影响。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Decoder-only large language model\",\"research_problem\":\"传统 NLP 系统通常需要为每个任务收集标注数据并单独微调。\",\"core_method\":\"扩大自回归语言模型规模，通过提示词和少量示例在上下文中完成新任务。\",\"key_contributions\":[\"系统展示 in-context learning 能力\",\"减少任务专用微调依赖\",\"推动通用语言模型成为 Agent 和报告生成模块的基础\"],\"limitations\":[\"训练和推理成本高\",\"容易产生事实性错误\",\"对提示词设计敏感\"],\"application_scenarios\":[\"自动写作\",\"学术报告生成\",\"任务规划\"],\"relevance_score\":0.69,\"recommended_use_in_report\":\"背景或模型选择依据\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Language Models are Few-Shot Learners\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.14165\n摘要概括：该工作展示大规模语言模型可以通过 zero-shot、one-shot 和 few-shot 提示完成多种任务，强调模型规模对上下文学习能力的影响。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Decoder-only large language model\",\"research_problem\":\"传统 NLP 系统通常需要为每个任务收集标注数据并单独微调。\",\"core_method\":\"扩大自回归语言模型规模，通过提示词和少量示例在上下文中完成新任务。\",\"key_contributions\":[\"系统展示 in-context learning 能力\",\"减少任务专用微调依赖\",\"推动通用语言模型成为 Agent 和报告生成模块的基础\"],\"limitations\":[\"训练和推理成本高\",\"容易产生事实性错误\",\"对提示词设计敏感\"],\"application_scenarios\":[\"自动写作\",\"学术报告生成\",\"任务规划\"],\"relevance_score\":0.72,\"recommended_use_in_report\":\"背景或模型选择依据\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Language Models are Few-Shot Learners\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.14165\n摘要概括：该工作展示大规模语言模型可以通过 zero-shot、one-shot 和 few-shot 提示完成多种任务，强调模型规模对上下文学习能力的影响。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Decoder-only large language model\",\"research_problem\":\"传统 NLP 系统通常需要为每个任务收集标注数据并单独微调。\",\"core_method\":\"扩大自回归语言模型规模，通过提示词和少量示例在上下文中完成新任务。\",\"key_contributions\":[\"系统展示 in-context learning 能力\",\"减少任务专用微调依赖\",\"推动通用语言模型成为 Agent 和报告生成模块的基础\"],\"limitations\":[\"训练和推理成本高\",\"容易产生事实性错误\",\"对提示词设计敏感\"],\"application_scenarios\":[\"自动写作\",\"学术报告生成\",\"任务规划\"],\"relevance_score\":0.7,\"recommended_use_in_report\":\"背景或模型选择依据\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Language Models are Few-Shot Learners\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.14165\n摘要概括：该工作展示大规模语言模型可以通过 zero-shot、one-shot 和 few-shot 提示完成多种任务，强调模型规模对上下文学习能力的影响。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Decoder-only large language model\",\"research_problem\":\"传统 NLP 系统通常需要为每个任务收集标注数据并单独微调。\",\"core_method\":\"扩大自回归语言模型规模，通过提示词和少量示例在上下文中完成新任务。\",\"key_contributions\":[\"系统展示 in-context learning 能力\",\"减少任务专用微调依赖\",\"推动通用语言模型成为 Agent 和报告生成模块的基础\"],\"limitations\":[\"训练和推理成本高\",\"容易产生事实性错误\",\"对提示词设计敏感\"],\"application_scenarios\":[\"自动写作\",\"学术报告生成\",\"任务规划\"],\"relevance_score\":0.69,\"recommended_use_in_report\":\"背景或模型选择依据\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Language Models are Few-Shot Learners\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.14165\n摘要概括：该工作展示大规模语言模型可以通过 zero-shot、one-shot 和 few-shot 提示完成多种任务，强调模型规模对上下文学习能力的影响。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Decoder-only large language model\",\"research_problem\":\"传统 NLP 系统通常需要为每个任务收集标注数据并单独微调。\",\"core_method\":\"扩大自回归语言模型规模，通过提示词和少量示例在上下文中完成新任务。\",\"key_contributions\":[\"系统展示 in-context learning 能力\",\"减少任务专用微调依赖\",\"推动通用语言模型成为 Agent 和报告生成模块的基础\"],\"limitations\":[\"训练和推理成本高\",\"容易产生事实性错误\",\"对提示词设计敏感\"],\"application_scenarios\":[\"自动写作\",\"学术报告生成\",\"任务规划\"],\"relevance_score\":0.72,\"recommended_use_in_report\":\"背景或模型选择依据\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Deep Residual Learning for Image Recognition\n发表年份：2015\n来源链接：https://arxiv.org/abs/1512.03385\n摘要概括：该工作提出残差学习框架，用 shortcut connection 缓解深层网络优化困难，成为后续视觉模型和医学图像模型的重要基础结构。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Residual CNN\",\"research_problem\":\"很深的卷积网络容易出现训练退化，层数增加并不必然带来更低误差。\",\"core_method\":\"通过残差连接让网络学习残差映射，使梯度更容易传播并支持非常深的模型训练。\",\"key_contributions\":[\"提出残差连接解决深层网络退化问题\",\"支撑高层视觉特征学习\",\"影响后续 CNN 与 Transformer 结构设计\"],\"limitations\":[\"卷积结构对全局关系建模有限\",\"高分辨率密集预测仍需多尺度设计\",\"缺乏显式长距离依赖建模\"],\"application_scenarios\":[\"图像分类\",\"检测与分割 backbone\",\"医学图像编码器\"],\"relevance_score\":0.6,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Deep Residual Learning for Image Recognition\n发表年份：2015\n来源链接：https://arxiv.org/abs/1512.03385\n摘要概括：该工作提出残差学习框架，用 shortcut connection 缓解深层网络优化困难，成为后续视觉模型和医学图像模型的重要基础结构。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Residual CNN\",\"research_problem\":\"很深的卷积网络容易出现训练退化，层数增加并不必然带来更低误差。\",\"core_method\":\"通过残差连接让网络学习残差映射，使梯度更容易传播并支持非常深的模型训练。\",\"key_contributions\":[\"提出残差连接解决深层网络退化问题\",\"支撑高层视觉特征学习\",\"影响后续 CNN 与 Transformer 结构设计\"],\"limitations\":[\"卷积结构对全局关系建模有限\",\"高分辨率密集预测仍需多尺度设计\",\"缺乏显式长距离依赖建模\"],\"application_scenarios\":[\"图像分类\",\"检测与分割 backbone\",\"医学图像编码器\"],\"relevance_score\":0.59,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Deep Residual Learning for Image Recognition\n发表年份：2015\n来源链接：https://arxiv.org/abs/1512.03385\n摘要概括：该工作提出残差学习框架，用 shortcut connection 缓解深层网络优化困难，成为后续视觉模型和医学图像模型的重要基础结构。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Residual CNN\",\"research_problem\":\"很深的卷积网络容易出现训练退化，层数增加并不必然带来更低误差。\",\"core_method\":\"通过残差连接让网络学习残差映射，使梯度更容易传播并支持非常深的模型训练。\",\"key_contributions\":[\"提出残差连接解决深层网络退化问题\",\"支撑高层视觉特征学习\",\"影响后续 CNN 与 Transformer 结构设计\"],\"limitations\":[\"卷积结构对全局关系建模有限\",\"高分辨率密集预测仍需多尺度设计\",\"缺乏显式长距离依赖建模\"],\"application_scenarios\":[\"图像分类\",\"检测与分割 backbone\",\"医学图像编码器\"],\"relevance_score\":0.62,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Deep Residual Learning for Image Recognition\n发表年份：2015\n来源链接：https://arxiv.org/abs/1512.03385\n摘要概括：该工作提出残差学习框架，用 shortcut connection 缓解深层网络优化困难，成为后续视觉模型和医学图像模型的重要基础结构。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Residual CNN\",\"research_problem\":\"很深的卷积网络容易出现训练退化，层数增加并不必然带来更低误差。\",\"core_method\":\"通过残差连接让网络学习残差映射，使梯度更容易传播并支持非常深的模型训练。\",\"key_contributions\":[\"提出残差连接解决深层网络退化问题\",\"支撑高层视觉特征学习\",\"影响后续 CNN 与 Transformer 结构设计\"],\"limitations\":[\"卷积结构对全局关系建模有限\",\"高分辨率密集预测仍需多尺度设计\",\"缺乏显式长距离依赖建模\"],\"application_scenarios\":[\"图像分类\",\"检测与分割 backbone\",\"医学图像编码器\"],\"relevance_score\":0.6,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Deep Residual Learning for Image Recognition\n发表年份：2015\n来源链接：https://arxiv.org/abs/1512.03385\n摘要概括：该工作提出残差学习框架，用 shortcut connection 缓解深层网络优化困难，成为后续视觉模型和医学图像模型的重要基础结构。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Residual CNN\",\"research_problem\":\"很深的卷积网络容易出现训练退化，层数增加并不必然带来更低误差。\",\"core_method\":\"通过残差连接让网络学习残差映射，使梯度更容易传播并支持非常深的模型训练。\",\"key_contributions\":[\"提出残差连接解决深层网络退化问题\",\"支撑高层视觉特征学习\",\"影响后续 CNN 与 Transformer 结构设计\"],\"limitations\":[\"卷积结构对全局关系建模有限\",\"高分辨率密集预测仍需多尺度设计\",\"缺乏显式长距离依赖建模\"],\"application_scenarios\":[\"图像分类\",\"检测与分割 backbone\",\"医学图像编码器\"],\"relevance_score\":0.59,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：U-Net: Convolutional Networks for Biomedical Image Segmentation\n发表年份：2015\n来源链接：https://arxiv.org/abs/1505.04597\n摘要概括：该工作提出 U-Net 架构，用对称的编码解码路径和跳跃连接完成生物医学图像分割，在小样本场景中具有较强实用性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"CNN encoder-decoder segmentation\",\"research_problem\":\"医学图像标注成本高，分割模型需要在少量数据下保持空间定位能力。\",\"core_method\":\"采用 U 形编码器-解码器结构，并通过 skip connection 融合低层细节和高层语义。\",\"key_contributions\":[\"提出医学图像分割中经典的 U 形结构\",\"通过跳跃连接恢复空间细节\",\"适合标注样本较少的生物医学任务\"],\"limitations\":[\"卷积感受野限制全局上下文建模\",\"跨中心泛化仍有挑战\",\"复杂结构边界可能分割不稳定\"],\"application_scenarios\":[\"器官分割\",\"细胞分割\",\"病灶区域分割\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"代表性基础工作\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：U-Net: Convolutional Networks for Biomedical Image Segmentation\n发表年份：2015\n来源链接：https://arxiv.org/abs/1505.04597\n摘要概括：该工作提出 U-Net 架构，用对称的编码解码路径和跳跃连接完成生物医学图像分割，在小样本场景中具有较强实用性。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"CNN encoder-decoder segmentation\",\"research_problem\":\"医学图像标注成本高，分割模型需要在少量数据下保持空间定位能力。\",\"core_method\":\"采用 U 形编码器-解码器结构，并通过 skip connection 融合低层细节和高层语义。\",\"key_contributions\":[\"提出医学图像分割中经典的 U 形结构\",\"通过跳跃连接恢复空间细节\",\"适合标注样本较少的生物医学任务\"],\"limitations\":[\"卷积感受野限制全局上下文建模\",\"跨中心泛化仍有挑战\",\"复杂结构边界可能分割不稳定\"],\"application_scenarios\":[\"器官分割\",\"细胞分割\",\"病灶区域分割\"],\"relevance_score\":0.91,\"recommended_use_in_report\":\"代表性基础工作\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：U-Net: Convolutional Networks for Biomedical Image Segmentation\n发表年份：2015\n来源链接：https://arxiv.org/abs/1505.04597\n摘要概括：该工作提出 U-Net 架构，用对称的编码解码路径和跳跃连接完成生物医学图像分割，在小样本场景中具有较强实用性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"CNN encoder-decoder segmentation\",\"research_problem\":\"医学图像标注成本高，分割模型需要在少量数据下保持空间定位能力。\",\"core_method\":\"采用 U 形编码器-解码器结构，并通过 skip connection 融合低层细节和高层语义。\",\"key_contributions\":[\"提出医学图像分割中经典的 U 形结构\",\"通过跳跃连接恢复空间细节\",\"适合标注样本较少的生物医学任务\"],\"limitations\":[\"卷积感受野限制全局上下文建模\",\"跨中心泛化仍有挑战\",\"复杂结构边界可能分割不稳定\"],\"application_scenarios\":[\"器官分割\",\"细胞分割\",\"病灶区域分割\"],\"relevance_score\":0.95,\"recommended_use_in_report\":\"代表性基础工作\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：U-Net: Convolutional Networks for Biomedical Image Segmentation\n发表年份：2015\n来源链接：https://arxiv.org/abs/1505.04597\n摘要概括：该工作提出 U-Net 架构，用对称的编码解码路径和跳跃连接完成生物医学图像分割，在小样本场景中具有较强实用性。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"CNN encoder-decoder segmentation\",\"research_problem\":\"医学图像标注成本高，分割模型需要在少量数据下保持空间定位能力。\",\"core_method\":\"采用 U 形编码器-解码器结构，并通过 skip connection 融合低层细节和高层语义。\",\"key_contributions\":[\"提出医学图像分割中经典的 U 形结构\",\"通过跳跃连接恢复空间细节\",\"适合标注样本较少的生物医学任务\"],\"limitations\":[\"卷积感受野限制全局上下文建模\",\"跨中心泛化仍有挑战\",\"复杂结构边界可能分割不稳定\"],\"application_scenarios\":[\"器官分割\",\"细胞分割\",\"病灶区域分割\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"代表性基础工作\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：U-Net: Convolutional Networks for Biomedical Image Segmentation\n发表年份：2015\n来源链接：https://arxiv.org/abs/1505.04597\n摘要概括：该工作提出 U-Net 架构，用对称的编码解码路径和跳跃连接完成生物医学图像分割，在小样本场景中具有较强实用性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"CNN encoder-decoder segmentation\",\"research_problem\":\"医学图像标注成本高，分割模型需要在少量数据下保持空间定位能力。\",\"core_method\":\"采用 U 形编码器-解码器结构，并通过 skip connection 融合低层细节和高层语义。\",\"key_contributions\":[\"提出医学图像分割中经典的 U 形结构\",\"通过跳跃连接恢复空间细节\",\"适合标注样本较少的生物医学任务\"],\"limitations\":[\"卷积感受野限制全局上下文建模\",\"跨中心泛化仍有挑战\",\"复杂结构边界可能分割不稳定\"],\"application_scenarios\":[\"器官分割\",\"细胞分割\",\"病灶区域分割\"],\"relevance_score\":0.91,\"recommended_use_in_report\":\"代表性基础工作\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\n发表年份：2020\n来源链接：https://arxiv.org/abs/2010.11929\n摘要概括：该工作将图像划分为固定大小 patch，并像处理词序列一样使用 Transformer 建模，在大规模预训练条件下取得强性能。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Pure Vision Transformer\",\"research_problem\":\"计算机视觉长期依赖卷积归纳偏置，Transformer 是否能直接处理图像仍不明确。\",\"core_method\":\"将图像切分为 patch token，输入标准 Transformer encoder，通过 class token 完成图像分类。\",\"key_contributions\":[\"证明纯 Transformer 可用于视觉识别\",\"引入 patch token 化的图像表示方式\",\"推动视觉模型从 CNN 向全局注意力架构演进\"],\"limitations\":[\"依赖大规模数据预训练\",\"小数据场景缺少局部归纳偏置\",\"高分辨率图像下计算成本较高\"],\"application_scenarios\":[\"图像分类\",\"医学影像特征提取\",\"视觉基础模型\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\n发表年份：2020\n来源链接：https://arxiv.org/abs/2010.11929\n摘要概括：该工作将图像划分为固定大小 patch，并像处理词序列一样使用 Transformer 建模，在大规模预训练条件下取得强性能。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Pure Vision Transformer\",\"research_problem\":\"计算机视觉长期依赖卷积归纳偏置，Transformer 是否能直接处理图像仍不明确。\",\"core_method\":\"将图像切分为 patch token，输入标准 Transformer encoder，通过 class token 完成图像分类。\",\"key_contributions\":[\"证明纯 Transformer 可用于视觉识别\",\"引入 patch token 化的图像表示方式\",\"推动视觉模型从 CNN 向全局注意力架构演进\"],\"limitations\":[\"依赖大规模数据预训练\",\"小数据场景缺少局部归纳偏置\",\"高分辨率图像下计算成本较高\"],\"application_scenarios\":[\"图像分类\",\"医学影像特征提取\",\"视觉基础模型\"],\"relevance_score\":0.95,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\n发表年份：2020\n来源链接：https://arxiv.org/abs/2010.11929\n摘要概括：该工作将图像划分为固定大小 patch，并像处理词序列一样使用 Transformer 建模，在大规模预训练条件下取得强性能。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Pure Vision Transformer\",\"research_problem\":\"计算机视觉长期依赖卷积归纳偏置，Transformer 是否能直接处理图像仍不明确。\",\"core_method\":\"将图像切分为 patch token，输入标准 Transformer encoder，通过 class token 完成图像分类。\",\"key_contributions\":[\"证明纯 Transformer 可用于视觉识别\",\"引入 patch token 化的图像表示方式\",\"推动视觉模型从 CNN 向全局注意力架构演进\"],\"limitations\":[\"依赖大规模数据预训练\",\"小数据场景缺少局部归纳偏置\",\"高分辨率图像下计算成本较高\"],\"application_scenarios\":[\"图像分类\",\"医学影像特征提取\",\"视觉基础模型\"],\"relevance_score\":0.93,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\n发表年份：2020\n来源链接：https://arxiv.org/abs/2010.11929\n摘要概括：该工作将图像划分为固定大小 patch，并像处理词序列一样使用 Transformer 建模，在大规模预训练条件下取得强性能。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Pure Vision Transformer\",\"research_problem\":\"计算机视觉长期依赖卷积归纳偏置，Transformer 是否能直接处理图像仍不明确。\",\"core_method\":\"将图像切分为 patch token，输入标准 Transformer encoder，通过 class token 完成图像分类。\",\"key_contributions\":[\"证明纯 Transformer 可用于视觉识别\",\"引入 patch token 化的图像表示方式\",\"推动视觉模型从 CNN 向全局注意力架构演进\"],\"limitations\":[\"依赖大规模数据预训练\",\"小数据场景缺少局部归纳偏置\",\"高分辨率图像下计算成本较高\"],\"application_scenarios\":[\"图像分类\",\"医学影像特征提取\",\"视觉基础模型\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\n发表年份：2020\n来源链接：https://arxiv.org/abs/2010.11929\n摘要概括：该工作将图像划分为固定大小 patch，并像处理词序列一样使用 Transformer 建模，在大规模预训练条件下取得强性能。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Pure Vision Transformer\",\"research_problem\":\"计算机视觉长期依赖卷积归纳偏置，Transformer 是否能直接处理图像仍不明确。\",\"core_method\":\"将图像切分为 patch token，输入标准 Transformer encoder，通过 class token 完成图像分类。\",\"key_contributions\":[\"证明纯 Transformer 可用于视觉识别\",\"引入 patch token 化的图像表示方式\",\"推动视觉模型从 CNN 向全局注意力架构演进\"],\"limitations\":[\"依赖大规模数据预训练\",\"小数据场景缺少局部归纳偏置\",\"高分辨率图像下计算成本较高\"],\"application_scenarios\":[\"图像分类\",\"医学影像特征提取\",\"视觉基础模型\"],\"relevance_score\":0.95,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2102.04306\n摘要概括：该工作把 Transformer 引入医学图像分割编码器，在保留 U-Net 空间恢复能力的同时增强全局上下文表达。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"CNN-Transformer hybrid U-Net\",\"research_problem\":\"U-Net 擅长局部细节，但对长距离依赖和全局上下文建模不足。\",\"core_method\":\"将 CNN 特征嵌入 Transformer 编码器，再结合 U-Net 解码器和跳跃连接完成医学图像分割。\",\"key_contributions\":[\"证明 Transformer 可作为医学分割强编码器\",\"融合 CNN 局部特征与 Transformer 全局建模\",\"为后续 Transformer-U-Net 系列提供范式\"],\"limitations\":[\"模型复杂度高于普通 U-Net\",\"对训练数据和预训练权重较敏感\",\"二维切片建模可能忽略三维体数据连续性\"],\"application_scenarios\":[\"腹部多器官分割\",\"CT/MRI 分割\",\"医学图像语义分割\"],\"relevance_score\":0.96,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2102.04306\n摘要概括：该工作把 Transformer 引入医学图像分割编码器，在保留 U-Net 空间恢复能力的同时增强全局上下文表达。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"CNN-Transformer hybrid U-Net\",\"research_problem\":\"U-Net 擅长局部细节，但对长距离依赖和全局上下文建模不足。\",\"core_method\":\"将 CNN 特征嵌入 Transformer 编码器，再结合 U-Net 解码器和跳跃连接完成医学图像分割。\",\"key_contributions\":[\"证明 Transformer 可作为医学分割强编码器\",\"融合 CNN 局部特征与 Transformer 全局建模\",\"为后续 Transformer-U-Net 系列提供范式\"],\"limitations\":[\"模型复杂度高于普通 U-Net\",\"对训练数据和预训练权重较敏感\",\"二维切片建模可能忽略三维体数据连续性\"],\"application_scenarios\":[\"腹部多器官分割\",\"CT/MRI 分割\",\"医学图像语义分割\"],\"relevance_score\":0.95,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2102.04306\n摘要概括：该工作把 Transformer 引入医学图像分割编码器，在保留 U-Net 空间恢复能力的同时增强全局上下文表达。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"CNN-Transformer hybrid U-Net\",\"research_problem\":\"U-Net 擅长局部细节，但对长距离依赖和全局上下文建模不足。\",\"core_method\":\"将 CNN 特征嵌入 Transformer 编码器，再结合 U-Net 解码器和跳跃连接完成医学图像分割。\",\"key_contributions\":[\"证明 Transformer 可作为医学分割强编码器\",\"融合 CNN 局部特征与 Transformer 全局建模\",\"为后续 Transformer-U-Net 系列提供范式\"],\"limitations\":[\"模型复杂度高于普通 U-Net\",\"对训练数据和预训练权重较敏感\",\"二维切片建模可能忽略三维体数据连续性\"],\"application_scenarios\":[\"腹部多器官分割\",\"CT/MRI 分割\",\"医学图像语义分割\"],\"relevance_score\":1,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2102.04306\n摘要概括：该工作把 Transformer 引入医学图像分割编码器，在保留 U-Net 空间恢复能力的同时增强全局上下文表达。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"CNN-Transformer hybrid U-Net\",\"research_problem\":\"U-Net 擅长局部细节，但对长距离依赖和全局上下文建模不足。\",\"core_method\":\"将 CNN 特征嵌入 Transformer 编码器，再结合 U-Net 解码器和跳跃连接完成医学图像分割。\",\"key_contributions\":[\"证明 Transformer 可作为医学分割强编码器\",\"融合 CNN 局部特征与 Transformer 全局建模\",\"为后续 Transformer-U-Net 系列提供范式\"],\"limitations\":[\"模型复杂度高于普通 U-Net\",\"对训练数据和预训练权重较敏感\",\"二维切片建模可能忽略三维体数据连续性\"],\"application_scenarios\":[\"腹部多器官分割\",\"CT/MRI 分割\",\"医学图像语义分割\"],\"relevance_score\":0.96,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2102.04306\n摘要概括：该工作把 Transformer 引入医学图像分割编码器，在保留 U-Net 空间恢复能力的同时增强全局上下文表达。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"CNN-Transformer hybrid U-Net\",\"research_problem\":\"U-Net 擅长局部细节，但对长距离依赖和全局上下文建模不足。\",\"core_method\":\"将 CNN 特征嵌入 Transformer 编码器，再结合 U-Net 解码器和跳跃连接完成医学图像分割。\",\"key_contributions\":[\"证明 Transformer 可作为医学分割强编码器\",\"融合 CNN 局部特征与 Transformer 全局建模\",\"为后续 Transformer-U-Net 系列提供范式\"],\"limitations\":[\"模型复杂度高于普通 U-Net\",\"对训练数据和预训练权重较敏感\",\"二维切片建模可能忽略三维体数据连续性\"],\"application_scenarios\":[\"腹部多器官分割\",\"CT/MRI 分割\",\"医学图像语义分割\"],\"relevance_score\":0.95,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Swin Transformer: Hierarchical Vision Transformer using Shifted Windows\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.14030\n摘要概括：该工作提出层次化 Swin Transformer，用窗口注意力降低复杂度，并支持检测、分割等密集预测任务。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Hierarchical window attention backbone\",\"research_problem\":\"原始 ViT 处理高分辨率图像成本高，且缺少多尺度层次特征。\",\"core_method\":\"在局部窗口内计算注意力，并通过 shifted windows 跨窗口交互，形成层次化视觉 backbone。\",\"key_contributions\":[\"提出 shifted window attention\",\"构建适合密集预测的层次化 Transformer backbone\",\"在检测和分割任务中表现稳定\"],\"limitations\":[\"全局关系需要多层间接传播\",\"窗口大小等超参数影响较大\",\"仍可能高于轻量 CNN 的部署成本\"],\"application_scenarios\":[\"目标检测\",\"语义分割\",\"医学图像分割 backbone\"],\"relevance_score\":0.94,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Swin Transformer: Hierarchical Vision Transformer using Shifted Windows\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.14030\n摘要概括：该工作提出层次化 Swin Transformer，用窗口注意力降低复杂度，并支持检测、分割等密集预测任务。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Hierarchical window attention backbone\",\"research_problem\":\"原始 ViT 处理高分辨率图像成本高，且缺少多尺度层次特征。\",\"core_method\":\"在局部窗口内计算注意力，并通过 shifted windows 跨窗口交互，形成层次化视觉 backbone。\",\"key_contributions\":[\"提出 shifted window attention\",\"构建适合密集预测的层次化 Transformer backbone\",\"在检测和分割任务中表现稳定\"],\"limitations\":[\"全局关系需要多层间接传播\",\"窗口大小等超参数影响较大\",\"仍可能高于轻量 CNN 的部署成本\"],\"application_scenarios\":[\"目标检测\",\"语义分割\",\"医学图像分割 backbone\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Swin Transformer: Hierarchical Vision Transformer using Shifted Windows\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.14030\n摘要概括：该工作提出层次化 Swin Transformer，用窗口注意力降低复杂度，并支持检测、分割等密集预测任务。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Hierarchical window attention backbone\",\"research_problem\":\"原始 ViT 处理高分辨率图像成本高，且缺少多尺度层次特征。\",\"core_method\":\"在局部窗口内计算注意力，并通过 shifted windows 跨窗口交互，形成层次化视觉 backbone。\",\"key_contributions\":[\"提出 shifted window attention\",\"构建适合密集预测的层次化 Transformer backbone\",\"在检测和分割任务中表现稳定\"],\"limitations\":[\"全局关系需要多层间接传播\",\"窗口大小等超参数影响较大\",\"仍可能高于轻量 CNN 的部署成本\"],\"application_scenarios\":[\"目标检测\",\"语义分割\",\"医学图像分割 backbone\"],\"relevance_score\":0.91,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Swin Transformer: Hierarchical Vision Transformer using Shifted Windows\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.14030\n摘要概括：该工作提出层次化 Swin Transformer，用窗口注意力降低复杂度，并支持检测、分割等密集预测任务。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Hierarchical window attention backbone\",\"research_problem\":\"原始 ViT 处理高分辨率图像成本高，且缺少多尺度层次特征。\",\"core_method\":\"在局部窗口内计算注意力，并通过 shifted windows 跨窗口交互，形成层次化视觉 backbone。\",\"key_contributions\":[\"提出 shifted window attention\",\"构建适合密集预测的层次化 Transformer backbone\",\"在检测和分割任务中表现稳定\"],\"limitations\":[\"全局关系需要多层间接传播\",\"窗口大小等超参数影响较大\",\"仍可能高于轻量 CNN 的部署成本\"],\"application_scenarios\":[\"目标检测\",\"语义分割\",\"医学图像分割 backbone\"],\"relevance_score\":0.94,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Swin Transformer: Hierarchical Vision Transformer using Shifted Windows\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.14030\n摘要概括：该工作提出层次化 Swin Transformer，用窗口注意力降低复杂度，并支持检测、分割等密集预测任务。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Hierarchical window attention backbone\",\"research_problem\":\"原始 ViT 处理高分辨率图像成本高，且缺少多尺度层次特征。\",\"core_method\":\"在局部窗口内计算注意力，并通过 shifted windows 跨窗口交互，形成层次化视觉 backbone。\",\"key_contributions\":[\"提出 shifted window attention\",\"构建适合密集预测的层次化 Transformer backbone\",\"在检测和分割任务中表现稳定\"],\"limitations\":[\"全局关系需要多层间接传播\",\"窗口大小等超参数影响较大\",\"仍可能高于轻量 CNN 的部署成本\"],\"application_scenarios\":[\"目标检测\",\"语义分割\",\"医学图像分割 backbone\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2105.05537\n摘要概括：该工作提出纯 Transformer 风格的 U 形分割架构，将 Swin 的层次化窗口注意力用于医学图像分割。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Pure Transformer U-Net\",\"research_problem\":\"医学图像分割需要同时具备多尺度表达、全局上下文和精细空间恢复能力。\",\"core_method\":\"用 Swin Transformer block 构建类似 U-Net 的编码器-解码器，并通过 patch expanding 恢复分辨率。\",\"key_contributions\":[\"将 Swin Transformer 深度融入 U-Net 架构\",\"提供纯 Transformer 医学分割路线\",\"兼顾层次化特征和空间恢复\"],\"limitations\":[\"训练数据较少时可能不如强 CNN 基线稳定\",\"计算和调参成本较高\",\"小器官边界仍可能受限\"],\"application_scenarios\":[\"多器官分割\",\"医学语义分割\",\"Transformer-based U-Net 对比实验\"],\"relevance_score\":0.96,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2105.05537\n摘要概括：该工作提出纯 Transformer 风格的 U 形分割架构，将 Swin 的层次化窗口注意力用于医学图像分割。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Pure Transformer U-Net\",\"research_problem\":\"医学图像分割需要同时具备多尺度表达、全局上下文和精细空间恢复能力。\",\"core_method\":\"用 Swin Transformer block 构建类似 U-Net 的编码器-解码器，并通过 patch expanding 恢复分辨率。\",\"key_contributions\":[\"将 Swin Transformer 深度融入 U-Net 架构\",\"提供纯 Transformer 医学分割路线\",\"兼顾层次化特征和空间恢复\"],\"limitations\":[\"训练数据较少时可能不如强 CNN 基线稳定\",\"计算和调参成本较高\",\"小器官边界仍可能受限\"],\"application_scenarios\":[\"多器官分割\",\"医学语义分割\",\"Transformer-based U-Net 对比实验\"],\"relevance_score\":0.99,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2105.05537\n摘要概括：该工作提出纯 Transformer 风格的 U 形分割架构，将 Swin 的层次化窗口注意力用于医学图像分割。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Pure Transformer U-Net\",\"research_problem\":\"医学图像分割需要同时具备多尺度表达、全局上下文和精细空间恢复能力。\",\"core_method\":\"用 Swin Transformer block 构建类似 U-Net 的编码器-解码器，并通过 patch expanding 恢复分辨率。\",\"key_contributions\":[\"将 Swin Transformer 深度融入 U-Net 架构\",\"提供纯 Transformer 医学分割路线\",\"兼顾层次化特征和空间恢复\"],\"limitations\":[\"训练数据较少时可能不如强 CNN 基线稳定\",\"计算和调参成本较高\",\"小器官边界仍可能受限\"],\"application_scenarios\":[\"多器官分割\",\"医学语义分割\",\"Transformer-based U-Net 对比实验\"],\"relevance_score\":1,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2105.05537\n摘要概括：该工作提出纯 Transformer 风格的 U 形分割架构，将 Swin 的层次化窗口注意力用于医学图像分割。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Pure Transformer U-Net\",\"research_problem\":\"医学图像分割需要同时具备多尺度表达、全局上下文和精细空间恢复能力。\",\"core_method\":\"用 Swin Transformer block 构建类似 U-Net 的编码器-解码器，并通过 patch expanding 恢复分辨率。\",\"key_contributions\":[\"将 Swin Transformer 深度融入 U-Net 架构\",\"提供纯 Transformer 医学分割路线\",\"兼顾层次化特征和空间恢复\"],\"limitations\":[\"训练数据较少时可能不如强 CNN 基线稳定\",\"计算和调参成本较高\",\"小器官边界仍可能受限\"],\"application_scenarios\":[\"多器官分割\",\"医学语义分割\",\"Transformer-based U-Net 对比实验\"],\"relevance_score\":0.96,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2105.05537\n摘要概括：该工作提出纯 Transformer 风格的 U 形分割架构，将 Swin 的层次化窗口注意力用于医学图像分割。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Pure Transformer U-Net\",\"research_problem\":\"医学图像分割需要同时具备多尺度表达、全局上下文和精细空间恢复能力。\",\"core_method\":\"用 Swin Transformer block 构建类似 U-Net 的编码器-解码器，并通过 patch expanding 恢复分辨率。\",\"key_contributions\":[\"将 Swin Transformer 深度融入 U-Net 架构\",\"提供纯 Transformer 医学分割路线\",\"兼顾层次化特征和空间恢复\"],\"limitations\":[\"训练数据较少时可能不如强 CNN 基线稳定\",\"计算和调参成本较高\",\"小器官边界仍可能受限\"],\"application_scenarios\":[\"多器官分割\",\"医学语义分割\",\"Transformer-based U-Net 对比实验\"],\"relevance_score\":0.99,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：UNETR: Transformers for 3D Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.10504\n摘要概括：该工作探索 Transformer 在三维医学图像分割中的应用，用全局序列建模增强器官和病灶的体数据表示。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Transformer encoder for 3D segmentation\",\"research_problem\":\"三维医学体数据需要同时利用体素级空间结构和长距离依赖。\",\"core_method\":\"将 3D volume 切分为 patch token，使用 Transformer 编码器建模全局信息，并连接 CNN 解码器恢复体素分割。\",\"key_contributions\":[\"将 Transformer 编码器用于 3D 医学分割\",\"建模长距离体素依赖\",\"推动 volumetric segmentation 的 Transformer 路线\"],\"limitations\":[\"三维 token 数量导致显存压力较大\",\"对高质量三维标注依赖明显\",\"训练成本高于二维方法\"],\"application_scenarios\":[\"CT 器官分割\",\"MRI 体数据分割\",\"三维医学影像分析\"],\"relevance_score\":0.94,\"recommended_use_in_report\":\"代表性工作\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：UNETR: Transformers for 3D Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.10504\n摘要概括：该工作探索 Transformer 在三维医学图像分割中的应用，用全局序列建模增强器官和病灶的体数据表示。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Transformer encoder for 3D segmentation\",\"research_problem\":\"三维医学体数据需要同时利用体素级空间结构和长距离依赖。\",\"core_method\":\"将 3D volume 切分为 patch token，使用 Transformer 编码器建模全局信息，并连接 CNN 解码器恢复体素分割。\",\"key_contributions\":[\"将 Transformer 编码器用于 3D 医学分割\",\"建模长距离体素依赖\",\"推动 volumetric segmentation 的 Transformer 路线\"],\"limitations\":[\"三维 token 数量导致显存压力较大\",\"对高质量三维标注依赖明显\",\"训练成本高于二维方法\"],\"application_scenarios\":[\"CT 器官分割\",\"MRI 体数据分割\",\"三维医学影像分析\"],\"relevance_score\":0.93,\"recommended_use_in_report\":\"代表性工作\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：UNETR: Transformers for 3D Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.10504\n摘要概括：该工作探索 Transformer 在三维医学图像分割中的应用，用全局序列建模增强器官和病灶的体数据表示。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Transformer encoder for 3D segmentation\",\"research_problem\":\"三维医学体数据需要同时利用体素级空间结构和长距离依赖。\",\"core_method\":\"将 3D volume 切分为 patch token，使用 Transformer 编码器建模全局信息，并连接 CNN 解码器恢复体素分割。\",\"key_contributions\":[\"将 Transformer 编码器用于 3D 医学分割\",\"建模长距离体素依赖\",\"推动 volumetric segmentation 的 Transformer 路线\"],\"limitations\":[\"三维 token 数量导致显存压力较大\",\"对高质量三维标注依赖明显\",\"训练成本高于二维方法\"],\"application_scenarios\":[\"CT 器官分割\",\"MRI 体数据分割\",\"三维医学影像分析\"],\"relevance_score\":1,\"recommended_use_in_report\":\"代表性工作\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：UNETR: Transformers for 3D Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.10504\n摘要概括：该工作探索 Transformer 在三维医学图像分割中的应用，用全局序列建模增强器官和病灶的体数据表示。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Transformer encoder for 3D segmentation\",\"research_problem\":\"三维医学体数据需要同时利用体素级空间结构和长距离依赖。\",\"core_method\":\"将 3D volume 切分为 patch token，使用 Transformer 编码器建模全局信息，并连接 CNN 解码器恢复体素分割。\",\"key_contributions\":[\"将 Transformer 编码器用于 3D 医学分割\",\"建模长距离体素依赖\",\"推动 volumetric segmentation 的 Transformer 路线\"],\"limitations\":[\"三维 token 数量导致显存压力较大\",\"对高质量三维标注依赖明显\",\"训练成本高于二维方法\"],\"application_scenarios\":[\"CT 器官分割\",\"MRI 体数据分割\",\"三维医学影像分析\"],\"relevance_score\":0.94,\"recommended_use_in_report\":\"代表性工作\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：UNETR: Transformers for 3D Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.10504\n摘要概括：该工作探索 Transformer 在三维医学图像分割中的应用，用全局序列建模增强器官和病灶的体数据表示。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Transformer encoder for 3D segmentation\",\"research_problem\":\"三维医学体数据需要同时利用体素级空间结构和长距离依赖。\",\"core_method\":\"将 3D volume 切分为 patch token，使用 Transformer 编码器建模全局信息，并连接 CNN 解码器恢复体素分割。\",\"key_contributions\":[\"将 Transformer 编码器用于 3D 医学分割\",\"建模长距离体素依赖\",\"推动 volumetric segmentation 的 Transformer 路线\"],\"limitations\":[\"三维 token 数量导致显存压力较大\",\"对高质量三维标注依赖明显\",\"训练成本高于二维方法\"],\"application_scenarios\":[\"CT 器官分割\",\"MRI 体数据分割\",\"三维医学影像分析\"],\"relevance_score\":0.93,\"recommended_use_in_report\":\"代表性工作\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41592-020-01008-z\n摘要概括：该工作提出自配置医学分割框架，强调工程策略和任务适配的重要性，常被用作医学分割方法比较的强基线。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Self-configuring U-Net framework\",\"research_problem\":\"医学分割任务差异很大，手工配置网络、预处理和训练策略成本高。\",\"core_method\":\"根据数据集特征自动配置预处理、网络结构、训练计划和后处理，形成强基线系统。\",\"key_contributions\":[\"提供强大的自动配置医学分割基线\",\"系统化处理预处理、训练和后处理\",\"提醒新方法需与强工程基线公平比较\"],\"limitations\":[\"核心仍基于 U-Net 范式\",\"创新点偏工程整合而非新模型结构\",\"高性能依赖完整训练流程\"],\"application_scenarios\":[\"医学图像分割基线\",\"多任务自动配置\",\"新模型公平对比\"],\"relevance_score\":0.86,\"recommended_use_in_report\":\"强基线对比\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41592-020-01008-z\n摘要概括：该工作提出自配置医学分割框架，强调工程策略和任务适配的重要性，常被用作医学分割方法比较的强基线。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Self-configuring U-Net framework\",\"research_problem\":\"医学分割任务差异很大，手工配置网络、预处理和训练策略成本高。\",\"core_method\":\"根据数据集特征自动配置预处理、网络结构、训练计划和后处理，形成强基线系统。\",\"key_contributions\":[\"提供强大的自动配置医学分割基线\",\"系统化处理预处理、训练和后处理\",\"提醒新方法需与强工程基线公平比较\"],\"limitations\":[\"核心仍基于 U-Net 范式\",\"创新点偏工程整合而非新模型结构\",\"高性能依赖完整训练流程\"],\"application_scenarios\":[\"医学图像分割基线\",\"多任务自动配置\",\"新模型公平对比\"],\"relevance_score\":0.84,\"recommended_use_in_report\":\"强基线对比\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41592-020-01008-z\n摘要概括：该工作提出自配置医学分割框架，强调工程策略和任务适配的重要性，常被用作医学分割方法比较的强基线。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Self-configuring U-Net framework\",\"research_problem\":\"医学分割任务差异很大，手工配置网络、预处理和训练策略成本高。\",\"core_method\":\"根据数据集特征自动配置预处理、网络结构、训练计划和后处理，形成强基线系统。\",\"key_contributions\":[\"提供强大的自动配置医学分割基线\",\"系统化处理预处理、训练和后处理\",\"提醒新方法需与强工程基线公平比较\"],\"limitations\":[\"核心仍基于 U-Net 范式\",\"创新点偏工程整合而非新模型结构\",\"高性能依赖完整训练流程\"],\"application_scenarios\":[\"医学图像分割基线\",\"多任务自动配置\",\"新模型公平对比\"],\"relevance_score\":0.89,\"recommended_use_in_report\":\"强基线对比\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41592-020-01008-z\n摘要概括：该工作提出自配置医学分割框架，强调工程策略和任务适配的重要性，常被用作医学分割方法比较的强基线。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Self-configuring U-Net framework\",\"research_problem\":\"医学分割任务差异很大，手工配置网络、预处理和训练策略成本高。\",\"core_method\":\"根据数据集特征自动配置预处理、网络结构、训练计划和后处理，形成强基线系统。\",\"key_contributions\":[\"提供强大的自动配置医学分割基线\",\"系统化处理预处理、训练和后处理\",\"提醒新方法需与强工程基线公平比较\"],\"limitations\":[\"核心仍基于 U-Net 范式\",\"创新点偏工程整合而非新模型结构\",\"高性能依赖完整训练流程\"],\"application_scenarios\":[\"医学图像分割基线\",\"多任务自动配置\",\"新模型公平对比\"],\"relevance_score\":0.86,\"recommended_use_in_report\":\"强基线对比\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41592-020-01008-z\n摘要概括：该工作提出自配置医学分割框架，强调工程策略和任务适配的重要性，常被用作医学分割方法比较的强基线。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Self-configuring U-Net framework\",\"research_problem\":\"医学分割任务差异很大，手工配置网络、预处理和训练策略成本高。\",\"core_method\":\"根据数据集特征自动配置预处理、网络结构、训练计划和后处理，形成强基线系统。\",\"key_contributions\":[\"提供强大的自动配置医学分割基线\",\"系统化处理预处理、训练和后处理\",\"提醒新方法需与强工程基线公平比较\"],\"limitations\":[\"核心仍基于 U-Net 范式\",\"创新点偏工程整合而非新模型结构\",\"高性能依赖完整训练流程\"],\"application_scenarios\":[\"医学图像分割基线\",\"多任务自动配置\",\"新模型公平对比\"],\"relevance_score\":0.84,\"recommended_use_in_report\":\"强基线对比\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Segment Anything\n发表年份：2023\n来源链接：https://arxiv.org/abs/2304.02643\n摘要概括：该工作提出可提示的通用分割基础模型，通过大规模数据和提示机制实现零样本或少样本分割迁移。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Promptable segmentation foundation model\",\"research_problem\":\"传统分割模型通常面向固定类别和数据集，难以泛化到开放场景。\",\"core_method\":\"构建大规模分割数据和可提示的分割模型，支持点、框、掩码等提示输入。\",\"key_contributions\":[\"提出 promptable segmentation 范式\",\"构建大规模分割数据引擎\",\"提升开放场景分割泛化能力\"],\"limitations\":[\"专业医学图像中可能需要领域适配\",\"对小病灶和模糊边界不一定稳定\",\"模型规模和部署成本较高\"],\"application_scenarios\":[\"交互式分割\",\"医学图像半自动标注\",\"开放词表视觉任务\"],\"relevance_score\":0.79,\"recommended_use_in_report\":\"前沿趋势\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Segment Anything\n发表年份：2023\n来源链接：https://arxiv.org/abs/2304.02643\n摘要概括：该工作提出可提示的通用分割基础模型，通过大规模数据和提示机制实现零样本或少样本分割迁移。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Promptable segmentation foundation model\",\"research_problem\":\"传统分割模型通常面向固定类别和数据集，难以泛化到开放场景。\",\"core_method\":\"构建大规模分割数据和可提示的分割模型，支持点、框、掩码等提示输入。\",\"key_contributions\":[\"提出 promptable segmentation 范式\",\"构建大规模分割数据引擎\",\"提升开放场景分割泛化能力\"],\"limitations\":[\"专业医学图像中可能需要领域适配\",\"对小病灶和模糊边界不一定稳定\",\"模型规模和部署成本较高\"],\"application_scenarios\":[\"交互式分割\",\"医学图像半自动标注\",\"开放词表视觉任务\"],\"relevance_score\":0.82,\"recommended_use_in_report\":\"前沿趋势\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Segment Anything\n发表年份：2023\n来源链接：https://arxiv.org/abs/2304.02643\n摘要概括：该工作提出可提示的通用分割基础模型，通过大规模数据和提示机制实现零样本或少样本分割迁移。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Promptable segmentation foundation model\",\"research_problem\":\"传统分割模型通常面向固定类别和数据集，难以泛化到开放场景。\",\"core_method\":\"构建大规模分割数据和可提示的分割模型，支持点、框、掩码等提示输入。\",\"key_contributions\":[\"提出 promptable segmentation 范式\",\"构建大规模分割数据引擎\",\"提升开放场景分割泛化能力\"],\"limitations\":[\"专业医学图像中可能需要领域适配\",\"对小病灶和模糊边界不一定稳定\",\"模型规模和部署成本较高\"],\"application_scenarios\":[\"交互式分割\",\"医学图像半自动标注\",\"开放词表视觉任务\"],\"relevance_score\":0.8,\"recommended_use_in_report\":\"前沿趋势\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Segment Anything\n发表年份：2023\n来源链接：https://arxiv.org/abs/2304.02643\n摘要概括：该工作提出可提示的通用分割基础模型，通过大规模数据和提示机制实现零样本或少样本分割迁移。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Promptable segmentation foundation model\",\"research_problem\":\"传统分割模型通常面向固定类别和数据集，难以泛化到开放场景。\",\"core_method\":\"构建大规模分割数据和可提示的分割模型，支持点、框、掩码等提示输入。\",\"key_contributions\":[\"提出 promptable segmentation 范式\",\"构建大规模分割数据引擎\",\"提升开放场景分割泛化能力\"],\"limitations\":[\"专业医学图像中可能需要领域适配\",\"对小病灶和模糊边界不一定稳定\",\"模型规模和部署成本较高\"],\"application_scenarios\":[\"交互式分割\",\"医学图像半自动标注\",\"开放词表视觉任务\"],\"relevance_score\":0.79,\"recommended_use_in_report\":\"前沿趋势\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Segment Anything\n发表年份：2023\n来源链接：https://arxiv.org/abs/2304.02643\n摘要概括：该工作提出可提示的通用分割基础模型，通过大规模数据和提示机制实现零样本或少样本分割迁移。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Promptable segmentation foundation model\",\"research_problem\":\"传统分割模型通常面向固定类别和数据集，难以泛化到开放场景。\",\"core_method\":\"构建大规模分割数据和可提示的分割模型，支持点、框、掩码等提示输入。\",\"key_contributions\":[\"提出 promptable segmentation 范式\",\"构建大规模分割数据引擎\",\"提升开放场景分割泛化能力\"],\"limitations\":[\"专业医学图像中可能需要领域适配\",\"对小病灶和模糊边界不一定稳定\",\"模型规模和部署成本较高\"],\"application_scenarios\":[\"交互式分割\",\"医学图像半自动标注\",\"开放词表视觉任务\"],\"relevance_score\":0.82,\"recommended_use_in_report\":\"前沿趋势\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：MedSAM: Segment Anything in Medical Images\n发表年份：2023\n来源链接：https://arxiv.org/abs/2304.12306\n摘要概括：该工作将通用分割基础模型迁移到医学场景，通过医学数据适配提升在多种模态和任务上的分割能力。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Medical adaptation of SAM\",\"research_problem\":\"通用分割基础模型直接应用到医学影像时存在领域分布差异。\",\"core_method\":\"在大规模医学图像分割数据上适配 SAM，使其更适合多模态医学图像和器官/病灶分割。\",\"key_contributions\":[\"将 SAM 适配到医学图像领域\",\"覆盖多种医学模态和目标结构\",\"降低医学交互式分割门槛\"],\"limitations\":[\"性能依赖医学适配数据覆盖范围\",\"复杂边界和小病灶仍有挑战\",\"交互提示质量影响结果\"],\"application_scenarios\":[\"医学影像标注\",\"器官分割\",\"病灶交互式分割\"],\"relevance_score\":0.89,\"recommended_use_in_report\":\"前沿代表工作\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：MedSAM: Segment Anything in Medical Images\n发表年份：2023\n来源链接：https://arxiv.org/abs/2304.12306\n摘要概括：该工作将通用分割基础模型迁移到医学场景，通过医学数据适配提升在多种模态和任务上的分割能力。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Medical adaptation of SAM\",\"research_problem\":\"通用分割基础模型直接应用到医学影像时存在领域分布差异。\",\"core_method\":\"在大规模医学图像分割数据上适配 SAM，使其更适合多模态医学图像和器官/病灶分割。\",\"key_contributions\":[\"将 SAM 适配到医学图像领域\",\"覆盖多种医学模态和目标结构\",\"降低医学交互式分割门槛\"],\"limitations\":[\"性能依赖医学适配数据覆盖范围\",\"复杂边界和小病灶仍有挑战\",\"交互提示质量影响结果\"],\"application_scenarios\":[\"医学影像标注\",\"器官分割\",\"病灶交互式分割\"],\"relevance_score\":0.87,\"recommended_use_in_report\":\"前沿代表工作\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：MedSAM: Segment Anything in Medical Images\n发表年份：2023\n来源链接：https://arxiv.org/abs/2304.12306\n摘要概括：该工作将通用分割基础模型迁移到医学场景，通过医学数据适配提升在多种模态和任务上的分割能力。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Medical adaptation of SAM\",\"research_problem\":\"通用分割基础模型直接应用到医学影像时存在领域分布差异。\",\"core_method\":\"在大规模医学图像分割数据上适配 SAM，使其更适合多模态医学图像和器官/病灶分割。\",\"key_contributions\":[\"将 SAM 适配到医学图像领域\",\"覆盖多种医学模态和目标结构\",\"降低医学交互式分割门槛\"],\"limitations\":[\"性能依赖医学适配数据覆盖范围\",\"复杂边界和小病灶仍有挑战\",\"交互提示质量影响结果\"],\"application_scenarios\":[\"医学影像标注\",\"器官分割\",\"病灶交互式分割\"],\"relevance_score\":0.96,\"recommended_use_in_report\":\"前沿代表工作\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：MedSAM: Segment Anything in Medical Images\n发表年份：2023\n来源链接：https://arxiv.org/abs/2304.12306\n摘要概括：该工作将通用分割基础模型迁移到医学场景，通过医学数据适配提升在多种模态和任务上的分割能力。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Medical adaptation of SAM\",\"research_problem\":\"通用分割基础模型直接应用到医学影像时存在领域分布差异。\",\"core_method\":\"在大规模医学图像分割数据上适配 SAM，使其更适合多模态医学图像和器官/病灶分割。\",\"key_contributions\":[\"将 SAM 适配到医学图像领域\",\"覆盖多种医学模态和目标结构\",\"降低医学交互式分割门槛\"],\"limitations\":[\"性能依赖医学适配数据覆盖范围\",\"复杂边界和小病灶仍有挑战\",\"交互提示质量影响结果\"],\"application_scenarios\":[\"医学影像标注\",\"器官分割\",\"病灶交互式分割\"],\"relevance_score\":0.89,\"recommended_use_in_report\":\"前沿代表工作\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：MedSAM: Segment Anything in Medical Images\n发表年份：2023\n来源链接：https://arxiv.org/abs/2304.12306\n摘要概括：该工作将通用分割基础模型迁移到医学场景，通过医学数据适配提升在多种模态和任务上的分割能力。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Medical adaptation of SAM\",\"research_problem\":\"通用分割基础模型直接应用到医学影像时存在领域分布差异。\",\"core_method\":\"在大规模医学图像分割数据上适配 SAM，使其更适合多模态医学图像和器官/病灶分割。\",\"key_contributions\":[\"将 SAM 适配到医学图像领域\",\"覆盖多种医学模态和目标结构\",\"降低医学交互式分割门槛\"],\"limitations\":[\"性能依赖医学适配数据覆盖范围\",\"复杂边界和小病灶仍有挑战\",\"交互提示质量影响结果\"],\"application_scenarios\":[\"医学影像标注\",\"器官分割\",\"病灶交互式分割\"],\"relevance_score\":0.87,\"recommended_use_in_report\":\"前沿代表工作\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Learning Transferable Visual Models From Natural Language Supervision\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.00020\n摘要概括：该工作提出 CLIP，用自然语言监督学习可迁移视觉表示，并支持开放类别的零样本识别。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Contrastive vision-language pretraining\",\"research_problem\":\"视觉模型依赖固定类别标注，迁移到新类别成本高。\",\"core_method\":\"用图像编码器和文本编码器进行大规模图文对比学习，使自然语言可作为监督信号。\",\"key_contributions\":[\"建立图文对比学习范式\",\"支持自然语言驱动的零样本分类\",\"推动多模态基础模型发展\"],\"limitations\":[\"训练数据噪声和偏差会影响表现\",\"医学等专业领域需要领域适配\",\"空间定位能力不是主要优化目标\"],\"application_scenarios\":[\"图文检索\",\"开放词表分类\",\"医学多模态预训练\"],\"relevance_score\":0.7,\"recommended_use_in_report\":\"相关技术背景\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Learning Transferable Visual Models From Natural Language Supervision\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.00020\n摘要概括：该工作提出 CLIP，用自然语言监督学习可迁移视觉表示，并支持开放类别的零样本识别。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Contrastive vision-language pretraining\",\"research_problem\":\"视觉模型依赖固定类别标注，迁移到新类别成本高。\",\"core_method\":\"用图像编码器和文本编码器进行大规模图文对比学习，使自然语言可作为监督信号。\",\"key_contributions\":[\"建立图文对比学习范式\",\"支持自然语言驱动的零样本分类\",\"推动多模态基础模型发展\"],\"limitations\":[\"训练数据噪声和偏差会影响表现\",\"医学等专业领域需要领域适配\",\"空间定位能力不是主要优化目标\"],\"application_scenarios\":[\"图文检索\",\"开放词表分类\",\"医学多模态预训练\"],\"relevance_score\":0.68,\"recommended_use_in_report\":\"相关技术背景\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Learning Transferable Visual Models From Natural Language Supervision\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.00020\n摘要概括：该工作提出 CLIP，用自然语言监督学习可迁移视觉表示，并支持开放类别的零样本识别。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Contrastive vision-language pretraining\",\"research_problem\":\"视觉模型依赖固定类别标注，迁移到新类别成本高。\",\"core_method\":\"用图像编码器和文本编码器进行大规模图文对比学习，使自然语言可作为监督信号。\",\"key_contributions\":[\"建立图文对比学习范式\",\"支持自然语言驱动的零样本分类\",\"推动多模态基础模型发展\"],\"limitations\":[\"训练数据噪声和偏差会影响表现\",\"医学等专业领域需要领域适配\",\"空间定位能力不是主要优化目标\"],\"application_scenarios\":[\"图文检索\",\"开放词表分类\",\"医学多模态预训练\"],\"relevance_score\":0.67,\"recommended_use_in_report\":\"相关技术背景\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Learning Transferable Visual Models From Natural Language Supervision\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.00020\n摘要概括：该工作提出 CLIP，用自然语言监督学习可迁移视觉表示，并支持开放类别的零样本识别。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Contrastive vision-language pretraining\",\"research_problem\":\"视觉模型依赖固定类别标注，迁移到新类别成本高。\",\"core_method\":\"用图像编码器和文本编码器进行大规模图文对比学习，使自然语言可作为监督信号。\",\"key_contributions\":[\"建立图文对比学习范式\",\"支持自然语言驱动的零样本分类\",\"推动多模态基础模型发展\"],\"limitations\":[\"训练数据噪声和偏差会影响表现\",\"医学等专业领域需要领域适配\",\"空间定位能力不是主要优化目标\"],\"application_scenarios\":[\"图文检索\",\"开放词表分类\",\"医学多模态预训练\"],\"relevance_score\":0.7,\"recommended_use_in_report\":\"相关技术背景\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Learning Transferable Visual Models From Natural Language Supervision\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.00020\n摘要概括：该工作提出 CLIP，用自然语言监督学习可迁移视觉表示，并支持开放类别的零样本识别。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Contrastive vision-language pretraining\",\"research_problem\":\"视觉模型依赖固定类别标注，迁移到新类别成本高。\",\"core_method\":\"用图像编码器和文本编码器进行大规模图文对比学习，使自然语言可作为监督信号。\",\"key_contributions\":[\"建立图文对比学习范式\",\"支持自然语言驱动的零样本分类\",\"推动多模态基础模型发展\"],\"limitations\":[\"训练数据噪声和偏差会影响表现\",\"医学等专业领域需要领域适配\",\"空间定位能力不是主要优化目标\"],\"application_scenarios\":[\"图文检索\",\"开放词表分类\",\"医学多模态预训练\"],\"relevance_score\":0.68,\"recommended_use_in_report\":\"相关技术背景\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：End-to-End Object Detection with Transformers\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.12872\n摘要概括：该工作提出 DETR，把检测流程简化为端到端集合预测，展示 Transformer 在视觉结构化预测中的潜力。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Transformer object detector\",\"research_problem\":\"传统检测系统依赖 anchor、候选框和 NMS 等手工流程。\",\"core_method\":\"将目标检测建模为集合预测，使用 Transformer decoder 和 object queries 直接预测目标集合。\",\"key_contributions\":[\"提出端到端检测框架\",\"用二分图匹配训练目标集合预测\",\"减少手工检测组件依赖\"],\"limitations\":[\"原始模型收敛速度慢\",\"小目标检测需要改进\",\"高分辨率特征处理成本较高\"],\"application_scenarios\":[\"目标检测\",\"医学病灶检测\",\"视觉 Transformer 任务扩展\"],\"relevance_score\":0.63,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：End-to-End Object Detection with Transformers\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.12872\n摘要概括：该工作提出 DETR，把检测流程简化为端到端集合预测，展示 Transformer 在视觉结构化预测中的潜力。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Transformer object detector\",\"research_problem\":\"传统检测系统依赖 anchor、候选框和 NMS 等手工流程。\",\"core_method\":\"将目标检测建模为集合预测，使用 Transformer decoder 和 object queries 直接预测目标集合。\",\"key_contributions\":[\"提出端到端检测框架\",\"用二分图匹配训练目标集合预测\",\"减少手工检测组件依赖\"],\"limitations\":[\"原始模型收敛速度慢\",\"小目标检测需要改进\",\"高分辨率特征处理成本较高\"],\"application_scenarios\":[\"目标检测\",\"医学病灶检测\",\"视觉 Transformer 任务扩展\"],\"relevance_score\":0.66,\"recommended_use_in_report\":\"相关工作\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：End-to-End Object Detection with Transformers\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.12872\n摘要概括：该工作提出 DETR，把检测流程简化为端到端集合预测，展示 Transformer 在视觉结构化预测中的潜力。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Transformer object detector\",\"research_problem\":\"传统检测系统依赖 anchor、候选框和 NMS 等手工流程。\",\"core_method\":\"将目标检测建模为集合预测，使用 Transformer decoder 和 object queries 直接预测目标集合。\",\"key_contributions\":[\"提出端到端检测框架\",\"用二分图匹配训练目标集合预测\",\"减少手工检测组件依赖\"],\"limitations\":[\"原始模型收敛速度慢\",\"小目标检测需要改进\",\"高分辨率特征处理成本较高\"],\"application_scenarios\":[\"目标检测\",\"医学病灶检测\",\"视觉 Transformer 任务扩展\"],\"relevance_score\":0.65,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：End-to-End Object Detection with Transformers\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.12872\n摘要概括：该工作提出 DETR，把检测流程简化为端到端集合预测，展示 Transformer 在视觉结构化预测中的潜力。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Transformer object detector\",\"research_problem\":\"传统检测系统依赖 anchor、候选框和 NMS 等手工流程。\",\"core_method\":\"将目标检测建模为集合预测，使用 Transformer decoder 和 object queries 直接预测目标集合。\",\"key_contributions\":[\"提出端到端检测框架\",\"用二分图匹配训练目标集合预测\",\"减少手工检测组件依赖\"],\"limitations\":[\"原始模型收敛速度慢\",\"小目标检测需要改进\",\"高分辨率特征处理成本较高\"],\"application_scenarios\":[\"目标检测\",\"医学病灶检测\",\"视觉 Transformer 任务扩展\"],\"relevance_score\":0.63,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：End-to-End Object Detection with Transformers\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.12872\n摘要概括：该工作提出 DETR，把检测流程简化为端到端集合预测，展示 Transformer 在视觉结构化预测中的潜力。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Transformer object detector\",\"research_problem\":\"传统检测系统依赖 anchor、候选框和 NMS 等手工流程。\",\"core_method\":\"将目标检测建模为集合预测，使用 Transformer decoder 和 object queries 直接预测目标集合。\",\"key_contributions\":[\"提出端到端检测框架\",\"用二分图匹配训练目标集合预测\",\"减少手工检测组件依赖\"],\"limitations\":[\"原始模型收敛速度慢\",\"小目标检测需要改进\",\"高分辨率特征处理成本较高\"],\"application_scenarios\":[\"目标检测\",\"医学病灶检测\",\"视觉 Transformer 任务扩展\"],\"relevance_score\":0.66,\"recommended_use_in_report\":\"相关工作\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.11401\n摘要概括：该工作提出检索增强生成框架，把参数化语言模型与可更新知识库结合，提高知识密集型任务的事实性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"RAG framework\",\"research_problem\":\"生成模型参数知识难以及时更新，且在知识密集任务中容易产生事实错误。\",\"core_method\":\"结合神经检索器和生成器，先检索外部文档，再基于检索片段生成答案。\",\"key_contributions\":[\"提出 RAG 的端到端框架\",\"增强生成模型对外部知识的利用\",\"支持知识库更新而不必重新训练生成器\"],\"limitations\":[\"检索质量决定生成上限\",\"切片和排序策略会影响回答\",\"检索不足时仍可能幻觉\"],\"application_scenarios\":[\"论文问答\",\"学术调研系统\",\"企业知识库助手\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"项目核心技术依据\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.11401\n摘要概括：该工作提出检索增强生成框架，把参数化语言模型与可更新知识库结合，提高知识密集型任务的事实性。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"RAG framework\",\"research_problem\":\"生成模型参数知识难以及时更新，且在知识密集任务中容易产生事实错误。\",\"core_method\":\"结合神经检索器和生成器，先检索外部文档，再基于检索片段生成答案。\",\"key_contributions\":[\"提出 RAG 的端到端框架\",\"增强生成模型对外部知识的利用\",\"支持知识库更新而不必重新训练生成器\"],\"limitations\":[\"检索质量决定生成上限\",\"切片和排序策略会影响回答\",\"检索不足时仍可能幻觉\"],\"application_scenarios\":[\"论文问答\",\"学术调研系统\",\"企业知识库助手\"],\"relevance_score\":0.9,\"recommended_use_in_report\":\"项目核心技术依据\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.11401\n摘要概括：该工作提出检索增强生成框架，把参数化语言模型与可更新知识库结合，提高知识密集型任务的事实性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"RAG framework\",\"research_problem\":\"生成模型参数知识难以及时更新，且在知识密集任务中容易产生事实错误。\",\"core_method\":\"结合神经检索器和生成器，先检索外部文档，再基于检索片段生成答案。\",\"key_contributions\":[\"提出 RAG 的端到端框架\",\"增强生成模型对外部知识的利用\",\"支持知识库更新而不必重新训练生成器\"],\"limitations\":[\"检索质量决定生成上限\",\"切片和排序策略会影响回答\",\"检索不足时仍可能幻觉\"],\"application_scenarios\":[\"论文问答\",\"学术调研系统\",\"企业知识库助手\"],\"relevance_score\":0.93,\"recommended_use_in_report\":\"项目核心技术依据\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.11401\n摘要概括：该工作提出检索增强生成框架，把参数化语言模型与可更新知识库结合，提高知识密集型任务的事实性。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"RAG framework\",\"research_problem\":\"生成模型参数知识难以及时更新，且在知识密集任务中容易产生事实错误。\",\"core_method\":\"结合神经检索器和生成器，先检索外部文档，再基于检索片段生成答案。\",\"key_contributions\":[\"提出 RAG 的端到端框架\",\"增强生成模型对外部知识的利用\",\"支持知识库更新而不必重新训练生成器\"],\"limitations\":[\"检索质量决定生成上限\",\"切片和排序策略会影响回答\",\"检索不足时仍可能幻觉\"],\"application_scenarios\":[\"论文问答\",\"学术调研系统\",\"企业知识库助手\"],\"relevance_score\":0.99,\"recommended_use_in_report\":\"项目核心技术依据\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.11401\n摘要概括：该工作提出检索增强生成框架，把参数化语言模型与可更新知识库结合，提高知识密集型任务的事实性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"RAG framework\",\"research_problem\":\"生成模型参数知识难以及时更新，且在知识密集任务中容易产生事实错误。\",\"core_method\":\"结合神经检索器和生成器，先检索外部文档，再基于检索片段生成答案。\",\"key_contributions\":[\"提出 RAG 的端到端框架\",\"增强生成模型对外部知识的利用\",\"支持知识库更新而不必重新训练生成器\"],\"limitations\":[\"检索质量决定生成上限\",\"切片和排序策略会影响回答\",\"检索不足时仍可能幻觉\"],\"application_scenarios\":[\"论文问答\",\"学术调研系统\",\"企业知识库助手\"],\"relevance_score\":0.9,\"recommended_use_in_report\":\"项目核心技术依据\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Dense Passage Retrieval for Open-Domain Question Answering\n发表年份：2020\n来源链接：https://arxiv.org/abs/2004.04906\n摘要概括：该工作提出稠密段落检索方法，用神经向量表示改善开放域问答中的文档召回质量。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Dense retrieval\",\"research_problem\":\"传统稀疏检索对语义匹配能力有限，开放域问答需要更强的段落召回。\",\"core_method\":\"训练双塔编码器，将问题和段落映射到同一向量空间，通过向量相似度检索候选段落。\",\"key_contributions\":[\"推动稠密检索成为 RAG 的关键组件\",\"提升语义召回能力\",\"为向量数据库应用提供基础范式\"],\"limitations\":[\"需要高质量训练数据\",\"向量索引维护成本较高\",\"可能召回语义相似但事实不匹配的内容\"],\"application_scenarios\":[\"开放域问答\",\"论文检索\",\"RAG 知识库检索\"],\"relevance_score\":0.82,\"recommended_use_in_report\":\"RAG 检索背景\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Dense Passage Retrieval for Open-Domain Question Answering\n发表年份：2020\n来源链接：https://arxiv.org/abs/2004.04906\n摘要概括：该工作提出稠密段落检索方法，用神经向量表示改善开放域问答中的文档召回质量。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Dense retrieval\",\"research_problem\":\"传统稀疏检索对语义匹配能力有限，开放域问答需要更强的段落召回。\",\"core_method\":\"训练双塔编码器，将问题和段落映射到同一向量空间，通过向量相似度检索候选段落。\",\"key_contributions\":[\"推动稠密检索成为 RAG 的关键组件\",\"提升语义召回能力\",\"为向量数据库应用提供基础范式\"],\"limitations\":[\"需要高质量训练数据\",\"向量索引维护成本较高\",\"可能召回语义相似但事实不匹配的内容\"],\"application_scenarios\":[\"开放域问答\",\"论文检索\",\"RAG 知识库检索\"],\"relevance_score\":0.8,\"recommended_use_in_report\":\"RAG 检索背景\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Dense Passage Retrieval for Open-Domain Question Answering\n发表年份：2020\n来源链接：https://arxiv.org/abs/2004.04906\n摘要概括：该工作提出稠密段落检索方法，用神经向量表示改善开放域问答中的文档召回质量。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Dense retrieval\",\"research_problem\":\"传统稀疏检索对语义匹配能力有限，开放域问答需要更强的段落召回。\",\"core_method\":\"训练双塔编码器，将问题和段落映射到同一向量空间，通过向量相似度检索候选段落。\",\"key_contributions\":[\"推动稠密检索成为 RAG 的关键组件\",\"提升语义召回能力\",\"为向量数据库应用提供基础范式\"],\"limitations\":[\"需要高质量训练数据\",\"向量索引维护成本较高\",\"可能召回语义相似但事实不匹配的内容\"],\"application_scenarios\":[\"开放域问答\",\"论文检索\",\"RAG 知识库检索\"],\"relevance_score\":0.79,\"recommended_use_in_report\":\"RAG 检索背景\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Dense Passage Retrieval for Open-Domain Question Answering\n发表年份：2020\n来源链接：https://arxiv.org/abs/2004.04906\n摘要概括：该工作提出稠密段落检索方法，用神经向量表示改善开放域问答中的文档召回质量。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Dense retrieval\",\"research_problem\":\"传统稀疏检索对语义匹配能力有限，开放域问答需要更强的段落召回。\",\"core_method\":\"训练双塔编码器，将问题和段落映射到同一向量空间，通过向量相似度检索候选段落。\",\"key_contributions\":[\"推动稠密检索成为 RAG 的关键组件\",\"提升语义召回能力\",\"为向量数据库应用提供基础范式\"],\"limitations\":[\"需要高质量训练数据\",\"向量索引维护成本较高\",\"可能召回语义相似但事实不匹配的内容\"],\"application_scenarios\":[\"开放域问答\",\"论文检索\",\"RAG 知识库检索\"],\"relevance_score\":0.9,\"recommended_use_in_report\":\"RAG 检索背景\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Dense Passage Retrieval for Open-Domain Question Answering\n发表年份：2020\n来源链接：https://arxiv.org/abs/2004.04906\n摘要概括：该工作提出稠密段落检索方法，用神经向量表示改善开放域问答中的文档召回质量。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Dense retrieval\",\"research_problem\":\"传统稀疏检索对语义匹配能力有限，开放域问答需要更强的段落召回。\",\"core_method\":\"训练双塔编码器，将问题和段落映射到同一向量空间，通过向量相似度检索候选段落。\",\"key_contributions\":[\"推动稠密检索成为 RAG 的关键组件\",\"提升语义召回能力\",\"为向量数据库应用提供基础范式\"],\"limitations\":[\"需要高质量训练数据\",\"向量索引维护成本较高\",\"可能召回语义相似但事实不匹配的内容\"],\"application_scenarios\":[\"开放域问答\",\"论文检索\",\"RAG 知识库检索\"],\"relevance_score\":0.8,\"recommended_use_in_report\":\"RAG 检索背景\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：REALM: Retrieval-Augmented Language Model Pre-Training\n发表年份：2020\n来源链接：https://arxiv.org/abs/2002.08909\n摘要概括：该工作探索检索增强语言模型预训练，让模型在训练时学习何时检索以及如何利用外部知识。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Retrieval-augmented language model\",\"research_problem\":\"语言模型需要访问外部知识，但单纯参数记忆难以覆盖和更新事实。\",\"core_method\":\"在预训练阶段引入可学习检索器，使模型从知识语料中检索相关文本辅助预测。\",\"key_contributions\":[\"将检索机制融入语言模型预训练\",\"提升知识密集任务表现\",\"连接检索器和语言模型联合优化\"],\"limitations\":[\"训练复杂度较高\",\"知识库更新与索引维护仍需工程支持\",\"检索错误会影响预测\"],\"application_scenarios\":[\"知识问答\",\"RAG 系统设计\",\"学术资料辅助生成\"],\"relevance_score\":0.75,\"recommended_use_in_report\":\"RAG 背景\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：REALM: Retrieval-Augmented Language Model Pre-Training\n发表年份：2020\n来源链接：https://arxiv.org/abs/2002.08909\n摘要概括：该工作探索检索增强语言模型预训练，让模型在训练时学习何时检索以及如何利用外部知识。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Retrieval-augmented language model\",\"research_problem\":\"语言模型需要访问外部知识，但单纯参数记忆难以覆盖和更新事实。\",\"core_method\":\"在预训练阶段引入可学习检索器，使模型从知识语料中检索相关文本辅助预测。\",\"key_contributions\":[\"将检索机制融入语言模型预训练\",\"提升知识密集任务表现\",\"连接检索器和语言模型联合优化\"],\"limitations\":[\"训练复杂度较高\",\"知识库更新与索引维护仍需工程支持\",\"检索错误会影响预测\"],\"application_scenarios\":[\"知识问答\",\"RAG 系统设计\",\"学术资料辅助生成\"],\"relevance_score\":0.78,\"recommended_use_in_report\":\"RAG 背景\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：REALM: Retrieval-Augmented Language Model Pre-Training\n发表年份：2020\n来源链接：https://arxiv.org/abs/2002.08909\n摘要概括：该工作探索检索增强语言模型预训练，让模型在训练时学习何时检索以及如何利用外部知识。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Retrieval-augmented language model\",\"research_problem\":\"语言模型需要访问外部知识，但单纯参数记忆难以覆盖和更新事实。\",\"core_method\":\"在预训练阶段引入可学习检索器，使模型从知识语料中检索相关文本辅助预测。\",\"key_contributions\":[\"将检索机制融入语言模型预训练\",\"提升知识密集任务表现\",\"连接检索器和语言模型联合优化\"],\"limitations\":[\"训练复杂度较高\",\"知识库更新与索引维护仍需工程支持\",\"检索错误会影响预测\"],\"application_scenarios\":[\"知识问答\",\"RAG 系统设计\",\"学术资料辅助生成\"],\"relevance_score\":0.77,\"recommended_use_in_report\":\"RAG 背景\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：REALM: Retrieval-Augmented Language Model Pre-Training\n发表年份：2020\n来源链接：https://arxiv.org/abs/2002.08909\n摘要概括：该工作探索检索增强语言模型预训练，让模型在训练时学习何时检索以及如何利用外部知识。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Retrieval-augmented language model\",\"research_problem\":\"语言模型需要访问外部知识，但单纯参数记忆难以覆盖和更新事实。\",\"core_method\":\"在预训练阶段引入可学习检索器，使模型从知识语料中检索相关文本辅助预测。\",\"key_contributions\":[\"将检索机制融入语言模型预训练\",\"提升知识密集任务表现\",\"连接检索器和语言模型联合优化\"],\"limitations\":[\"训练复杂度较高\",\"知识库更新与索引维护仍需工程支持\",\"检索错误会影响预测\"],\"application_scenarios\":[\"知识问答\",\"RAG 系统设计\",\"学术资料辅助生成\"],\"relevance_score\":0.83,\"recommended_use_in_report\":\"RAG 背景\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：REALM: Retrieval-Augmented Language Model Pre-Training\n发表年份：2020\n来源链接：https://arxiv.org/abs/2002.08909\n摘要概括：该工作探索检索增强语言模型预训练，让模型在训练时学习何时检索以及如何利用外部知识。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Retrieval-augmented language model\",\"research_problem\":\"语言模型需要访问外部知识，但单纯参数记忆难以覆盖和更新事实。\",\"core_method\":\"在预训练阶段引入可学习检索器，使模型从知识语料中检索相关文本辅助预测。\",\"key_contributions\":[\"将检索机制融入语言模型预训练\",\"提升知识密集任务表现\",\"连接检索器和语言模型联合优化\"],\"limitations\":[\"训练复杂度较高\",\"知识库更新与索引维护仍需工程支持\",\"检索错误会影响预测\"],\"application_scenarios\":[\"知识问答\",\"RAG 系统设计\",\"学术资料辅助生成\"],\"relevance_score\":0.78,\"recommended_use_in_report\":\"RAG 背景\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：ReAct: Synergizing Reasoning and Acting in Language Models\n发表年份：2022\n来源链接：https://arxiv.org/abs/2210.03629\n摘要概括：该工作提出 ReAct 范式，将语言模型推理轨迹与环境行动结合，提高任务完成的可解释性和可靠性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Reasoning-action agent framework\",\"research_problem\":\"语言模型直接回答容易缺少外部证据，而单纯工具调用又缺少推理规划。\",\"core_method\":\"让模型在推理、行动和观察之间交替，使用工具结果更新后续推理。\",\"key_contributions\":[\"提出推理与行动交替的 Agent 范式\",\"增强工具调用过程的可解释性\",\"适合搜索、问答和复杂任务执行\"],\"limitations\":[\"长推理轨迹增加 token 成本\",\"工具返回错误会累积影响\",\"需要明确停止条件\"],\"application_scenarios\":[\"多工具 Agent\",\"学术调研编排\",\"搜索增强问答\"],\"relevance_score\":0.98,\"recommended_use_in_report\":\"Agent 技术依据\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：ReAct: Synergizing Reasoning and Acting in Language Models\n发表年份：2022\n来源链接：https://arxiv.org/abs/2210.03629\n摘要概括：该工作提出 ReAct 范式，将语言模型推理轨迹与环境行动结合，提高任务完成的可解释性和可靠性。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Reasoning-action agent framework\",\"research_problem\":\"语言模型直接回答容易缺少外部证据，而单纯工具调用又缺少推理规划。\",\"core_method\":\"让模型在推理、行动和观察之间交替，使用工具结果更新后续推理。\",\"key_contributions\":[\"提出推理与行动交替的 Agent 范式\",\"增强工具调用过程的可解释性\",\"适合搜索、问答和复杂任务执行\"],\"limitations\":[\"长推理轨迹增加 token 成本\",\"工具返回错误会累积影响\",\"需要明确停止条件\"],\"application_scenarios\":[\"多工具 Agent\",\"学术调研编排\",\"搜索增强问答\"],\"relevance_score\":0.97,\"recommended_use_in_report\":\"Agent 技术依据\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：ReAct: Synergizing Reasoning and Acting in Language Models\n发表年份：2022\n来源链接：https://arxiv.org/abs/2210.03629\n摘要概括：该工作提出 ReAct 范式，将语言模型推理轨迹与环境行动结合，提高任务完成的可解释性和可靠性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Reasoning-action agent framework\",\"research_problem\":\"语言模型直接回答容易缺少外部证据，而单纯工具调用又缺少推理规划。\",\"core_method\":\"让模型在推理、行动和观察之间交替，使用工具结果更新后续推理。\",\"key_contributions\":[\"提出推理与行动交替的 Agent 范式\",\"增强工具调用过程的可解释性\",\"适合搜索、问答和复杂任务执行\"],\"limitations\":[\"长推理轨迹增加 token 成本\",\"工具返回错误会累积影响\",\"需要明确停止条件\"],\"application_scenarios\":[\"多工具 Agent\",\"学术调研编排\",\"搜索增强问答\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"Agent 技术依据\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：ReAct: Synergizing Reasoning and Acting in Language Models\n发表年份：2022\n来源链接：https://arxiv.org/abs/2210.03629\n摘要概括：该工作提出 ReAct 范式，将语言模型推理轨迹与环境行动结合，提高任务完成的可解释性和可靠性。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Reasoning-action agent framework\",\"research_problem\":\"语言模型直接回答容易缺少外部证据，而单纯工具调用又缺少推理规划。\",\"core_method\":\"让模型在推理、行动和观察之间交替，使用工具结果更新后续推理。\",\"key_contributions\":[\"提出推理与行动交替的 Agent 范式\",\"增强工具调用过程的可解释性\",\"适合搜索、问答和复杂任务执行\"],\"limitations\":[\"长推理轨迹增加 token 成本\",\"工具返回错误会累积影响\",\"需要明确停止条件\"],\"application_scenarios\":[\"多工具 Agent\",\"学术调研编排\",\"搜索增强问答\"],\"relevance_score\":0.98,\"recommended_use_in_report\":\"Agent 技术依据\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：ReAct: Synergizing Reasoning and Acting in Language Models\n发表年份：2022\n来源链接：https://arxiv.org/abs/2210.03629\n摘要概括：该工作提出 ReAct 范式，将语言模型推理轨迹与环境行动结合，提高任务完成的可解释性和可靠性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Reasoning-action agent framework\",\"research_problem\":\"语言模型直接回答容易缺少外部证据，而单纯工具调用又缺少推理规划。\",\"core_method\":\"让模型在推理、行动和观察之间交替，使用工具结果更新后续推理。\",\"key_contributions\":[\"提出推理与行动交替的 Agent 范式\",\"增强工具调用过程的可解释性\",\"适合搜索、问答和复杂任务执行\"],\"limitations\":[\"长推理轨迹增加 token 成本\",\"工具返回错误会累积影响\",\"需要明确停止条件\"],\"application_scenarios\":[\"多工具 Agent\",\"学术调研编排\",\"搜索增强问答\"],\"relevance_score\":0.89,\"recommended_use_in_report\":\"Agent 技术依据\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Toolformer: Language Models Can Teach Themselves to Use Tools\n发表年份：2023\n来源链接：https://arxiv.org/abs/2302.04761\n摘要概括：该工作探索语言模型自主标注工具调用行为，使模型能够在需要时调用计算器、搜索和翻译等工具。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Self-supervised tool use\",\"research_problem\":\"语言模型需要学会何时调用外部工具，但人工标注工具调用数据成本较高。\",\"core_method\":\"自动生成和筛选 API 调用样本，让模型通过自监督方式学习工具使用。\",\"key_contributions\":[\"提出自监督工具调用数据生成方法\",\"增强模型选择工具的能力\",\"为工具调用型 Agent 提供训练思路\"],\"limitations\":[\"自动标注质量影响训练效果\",\"工具集合变化需要重新适配\",\"复杂任务编排仍需要额外控制逻辑\"],\"application_scenarios\":[\"函数调用\",\"搜索工具选择\",\"Agent 工具使用训练\"],\"relevance_score\":0.96,\"recommended_use_in_report\":\"工具调用相关工作\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Toolformer: Language Models Can Teach Themselves to Use Tools\n发表年份：2023\n来源链接：https://arxiv.org/abs/2302.04761\n摘要概括：该工作探索语言模型自主标注工具调用行为，使模型能够在需要时调用计算器、搜索和翻译等工具。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Self-supervised tool use\",\"research_problem\":\"语言模型需要学会何时调用外部工具，但人工标注工具调用数据成本较高。\",\"core_method\":\"自动生成和筛选 API 调用样本，让模型通过自监督方式学习工具使用。\",\"key_contributions\":[\"提出自监督工具调用数据生成方法\",\"增强模型选择工具的能力\",\"为工具调用型 Agent 提供训练思路\"],\"limitations\":[\"自动标注质量影响训练效果\",\"工具集合变化需要重新适配\",\"复杂任务编排仍需要额外控制逻辑\"],\"application_scenarios\":[\"函数调用\",\"搜索工具选择\",\"Agent 工具使用训练\"],\"relevance_score\":0.94,\"recommended_use_in_report\":\"工具调用相关工作\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Toolformer: Language Models Can Teach Themselves to Use Tools\n发表年份：2023\n来源链接：https://arxiv.org/abs/2302.04761\n摘要概括：该工作探索语言模型自主标注工具调用行为，使模型能够在需要时调用计算器、搜索和翻译等工具。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Self-supervised tool use\",\"research_problem\":\"语言模型需要学会何时调用外部工具，但人工标注工具调用数据成本较高。\",\"core_method\":\"自动生成和筛选 API 调用样本，让模型通过自监督方式学习工具使用。\",\"key_contributions\":[\"提出自监督工具调用数据生成方法\",\"增强模型选择工具的能力\",\"为工具调用型 Agent 提供训练思路\"],\"limitations\":[\"自动标注质量影响训练效果\",\"工具集合变化需要重新适配\",\"复杂任务编排仍需要额外控制逻辑\"],\"application_scenarios\":[\"函数调用\",\"搜索工具选择\",\"Agent 工具使用训练\"],\"relevance_score\":0.85,\"recommended_use_in_report\":\"工具调用相关工作\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Toolformer: Language Models Can Teach Themselves to Use Tools\n发表年份：2023\n来源链接：https://arxiv.org/abs/2302.04761\n摘要概括：该工作探索语言模型自主标注工具调用行为，使模型能够在需要时调用计算器、搜索和翻译等工具。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Self-supervised tool use\",\"research_problem\":\"语言模型需要学会何时调用外部工具，但人工标注工具调用数据成本较高。\",\"core_method\":\"自动生成和筛选 API 调用样本，让模型通过自监督方式学习工具使用。\",\"key_contributions\":[\"提出自监督工具调用数据生成方法\",\"增强模型选择工具的能力\",\"为工具调用型 Agent 提供训练思路\"],\"limitations\":[\"自动标注质量影响训练效果\",\"工具集合变化需要重新适配\",\"复杂任务编排仍需要额外控制逻辑\"],\"application_scenarios\":[\"函数调用\",\"搜索工具选择\",\"Agent 工具使用训练\"],\"relevance_score\":0.96,\"recommended_use_in_report\":\"工具调用相关工作\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Toolformer: Language Models Can Teach Themselves to Use Tools\n发表年份：2023\n来源链接：https://arxiv.org/abs/2302.04761\n摘要概括：该工作探索语言模型自主标注工具调用行为，使模型能够在需要时调用计算器、搜索和翻译等工具。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Self-supervised tool use\",\"research_problem\":\"语言模型需要学会何时调用外部工具，但人工标注工具调用数据成本较高。\",\"core_method\":\"自动生成和筛选 API 调用样本，让模型通过自监督方式学习工具使用。\",\"key_contributions\":[\"提出自监督工具调用数据生成方法\",\"增强模型选择工具的能力\",\"为工具调用型 Agent 提供训练思路\"],\"limitations\":[\"自动标注质量影响训练效果\",\"工具集合变化需要重新适配\",\"复杂任务编排仍需要额外控制逻辑\"],\"application_scenarios\":[\"函数调用\",\"搜索工具选择\",\"Agent 工具使用训练\"],\"relevance_score\":0.86,\"recommended_use_in_report\":\"工具调用相关工作\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection\n发表年份：2023\n来源链接：https://arxiv.org/abs/2310.11511\n摘要概括：该工作引入自反思机制，使 RAG 模型能够更灵活地控制检索行为并检查生成内容的支撑程度。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Reflective RAG\",\"research_problem\":\"固定检索流程无法保证每次生成都需要检索，也难以主动判断证据是否充分。\",\"core_method\":\"让模型学习检索、生成和自我评价标记，根据任务需要决定是否检索并评估输出。\",\"key_contributions\":[\"引入检索决策和自我批评机制\",\"提高回答可验证性\",\"改善 RAG 系统对证据充分性的判断\"],\"limitations\":[\"训练数据构造更复杂\",\"自我评价仍可能不可靠\",\"推理流程比普通 RAG 更重\"],\"application_scenarios\":[\"可信问答\",\"学术报告证据检查\",\"Agent 质量审核\"],\"relevance_score\":0.86,\"recommended_use_in_report\":\"RAG 前沿方法\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection\n发表年份：2023\n来源链接：https://arxiv.org/abs/2310.11511\n摘要概括：该工作引入自反思机制，使 RAG 模型能够更灵活地控制检索行为并检查生成内容的支撑程度。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Reflective RAG\",\"research_problem\":\"固定检索流程无法保证每次生成都需要检索，也难以主动判断证据是否充分。\",\"core_method\":\"让模型学习检索、生成和自我评价标记，根据任务需要决定是否检索并评估输出。\",\"key_contributions\":[\"引入检索决策和自我批评机制\",\"提高回答可验证性\",\"改善 RAG 系统对证据充分性的判断\"],\"limitations\":[\"训练数据构造更复杂\",\"自我评价仍可能不可靠\",\"推理流程比普通 RAG 更重\"],\"application_scenarios\":[\"可信问答\",\"学术报告证据检查\",\"Agent 质量审核\"],\"relevance_score\":0.89,\"recommended_use_in_report\":\"RAG 前沿方法\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection\n发表年份：2023\n来源链接：https://arxiv.org/abs/2310.11511\n摘要概括：该工作引入自反思机制，使 RAG 模型能够更灵活地控制检索行为并检查生成内容的支撑程度。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Reflective RAG\",\"research_problem\":\"固定检索流程无法保证每次生成都需要检索，也难以主动判断证据是否充分。\",\"core_method\":\"让模型学习检索、生成和自我评价标记，根据任务需要决定是否检索并评估输出。\",\"key_contributions\":[\"引入检索决策和自我批评机制\",\"提高回答可验证性\",\"改善 RAG 系统对证据充分性的判断\"],\"limitations\":[\"训练数据构造更复杂\",\"自我评价仍可能不可靠\",\"推理流程比普通 RAG 更重\"],\"application_scenarios\":[\"可信问答\",\"学术报告证据检查\",\"Agent 质量审核\"],\"relevance_score\":0.88,\"recommended_use_in_report\":\"RAG 前沿方法\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection\n发表年份：2023\n来源链接：https://arxiv.org/abs/2310.11511\n摘要概括：该工作引入自反思机制，使 RAG 模型能够更灵活地控制检索行为并检查生成内容的支撑程度。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Reflective RAG\",\"research_problem\":\"固定检索流程无法保证每次生成都需要检索，也难以主动判断证据是否充分。\",\"core_method\":\"让模型学习检索、生成和自我评价标记，根据任务需要决定是否检索并评估输出。\",\"key_contributions\":[\"引入检索决策和自我批评机制\",\"提高回答可验证性\",\"改善 RAG 系统对证据充分性的判断\"],\"limitations\":[\"训练数据构造更复杂\",\"自我评价仍可能不可靠\",\"推理流程比普通 RAG 更重\"],\"application_scenarios\":[\"可信问答\",\"学术报告证据检查\",\"Agent 质量审核\"],\"relevance_score\":0.94,\"recommended_use_in_report\":\"RAG 前沿方法\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection\n发表年份：2023\n来源链接：https://arxiv.org/abs/2310.11511\n摘要概括：该工作引入自反思机制，使 RAG 模型能够更灵活地控制检索行为并检查生成内容的支撑程度。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Reflective RAG\",\"research_problem\":\"固定检索流程无法保证每次生成都需要检索，也难以主动判断证据是否充分。\",\"core_method\":\"让模型学习检索、生成和自我评价标记，根据任务需要决定是否检索并评估输出。\",\"key_contributions\":[\"引入检索决策和自我批评机制\",\"提高回答可验证性\",\"改善 RAG 系统对证据充分性的判断\"],\"limitations\":[\"训练数据构造更复杂\",\"自我评价仍可能不可靠\",\"推理流程比普通 RAG 更重\"],\"application_scenarios\":[\"可信问答\",\"学术报告证据检查\",\"Agent 质量审核\"],\"relevance_score\":0.89,\"recommended_use_in_report\":\"RAG 前沿方法\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\n发表年份：2022\n来源链接：https://arxiv.org/abs/2201.11903\n摘要概括：该工作展示链式思维提示可以激发大模型的中间推理能力，在数学、常识和符号推理任务中提升表现。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Reasoning prompt method\",\"research_problem\":\"大语言模型在复杂推理任务中直接输出答案容易失败。\",\"core_method\":\"在提示中加入中间推理示例，引导模型逐步分解问题。\",\"key_contributions\":[\"提出有效的推理提示范式\",\"说明大模型可通过示例学习推理格式\",\"影响后续 Agent 规划和任务分解\"],\"limitations\":[\"推理过程可能表面合理但结论错误\",\"增加输出长度和成本\",\"小模型受益有限\"],\"application_scenarios\":[\"任务规划\",\"报告结构推理\",\"Agent 编排\"],\"relevance_score\":0.72,\"recommended_use_in_report\":\"推理背景\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\n发表年份：2022\n来源链接：https://arxiv.org/abs/2201.11903\n摘要概括：该工作展示链式思维提示可以激发大模型的中间推理能力，在数学、常识和符号推理任务中提升表现。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Reasoning prompt method\",\"research_problem\":\"大语言模型在复杂推理任务中直接输出答案容易失败。\",\"core_method\":\"在提示中加入中间推理示例，引导模型逐步分解问题。\",\"key_contributions\":[\"提出有效的推理提示范式\",\"说明大模型可通过示例学习推理格式\",\"影响后续 Agent 规划和任务分解\"],\"limitations\":[\"推理过程可能表面合理但结论错误\",\"增加输出长度和成本\",\"小模型受益有限\"],\"application_scenarios\":[\"任务规划\",\"报告结构推理\",\"Agent 编排\"],\"relevance_score\":0.71,\"recommended_use_in_report\":\"推理背景\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\n发表年份：2022\n来源链接：https://arxiv.org/abs/2201.11903\n摘要概括：该工作展示链式思维提示可以激发大模型的中间推理能力，在数学、常识和符号推理任务中提升表现。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Reasoning prompt method\",\"research_problem\":\"大语言模型在复杂推理任务中直接输出答案容易失败。\",\"core_method\":\"在提示中加入中间推理示例，引导模型逐步分解问题。\",\"key_contributions\":[\"提出有效的推理提示范式\",\"说明大模型可通过示例学习推理格式\",\"影响后续 Agent 规划和任务分解\"],\"limitations\":[\"推理过程可能表面合理但结论错误\",\"增加输出长度和成本\",\"小模型受益有限\"],\"application_scenarios\":[\"任务规划\",\"报告结构推理\",\"Agent 编排\"],\"relevance_score\":0.74,\"recommended_use_in_report\":\"推理背景\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\n发表年份：2022\n来源链接：https://arxiv.org/abs/2201.11903\n摘要概括：该工作展示链式思维提示可以激发大模型的中间推理能力，在数学、常识和符号推理任务中提升表现。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Reasoning prompt method\",\"research_problem\":\"大语言模型在复杂推理任务中直接输出答案容易失败。\",\"core_method\":\"在提示中加入中间推理示例，引导模型逐步分解问题。\",\"key_contributions\":[\"提出有效的推理提示范式\",\"说明大模型可通过示例学习推理格式\",\"影响后续 Agent 规划和任务分解\"],\"limitations\":[\"推理过程可能表面合理但结论错误\",\"增加输出长度和成本\",\"小模型受益有限\"],\"application_scenarios\":[\"任务规划\",\"报告结构推理\",\"Agent 编排\"],\"relevance_score\":0.72,\"recommended_use_in_report\":\"推理背景\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\n发表年份：2022\n来源链接：https://arxiv.org/abs/2201.11903\n摘要概括：该工作展示链式思维提示可以激发大模型的中间推理能力，在数学、常识和符号推理任务中提升表现。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Reasoning prompt method\",\"research_problem\":\"大语言模型在复杂推理任务中直接输出答案容易失败。\",\"core_method\":\"在提示中加入中间推理示例，引导模型逐步分解问题。\",\"key_contributions\":[\"提出有效的推理提示范式\",\"说明大模型可通过示例学习推理格式\",\"影响后续 Agent 规划和任务分解\"],\"limitations\":[\"推理过程可能表面合理但结论错误\",\"增加输出长度和成本\",\"小模型受益有限\"],\"application_scenarios\":[\"任务规划\",\"报告结构推理\",\"Agent 编排\"],\"relevance_score\":0.71,\"recommended_use_in_report\":\"推理背景\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Tree of Thoughts: Deliberate Problem Solving with Large Language Models\n发表年份：2023\n来源链接：https://arxiv.org/abs/2305.10601\n摘要概括：该工作把语言模型推理扩展为树搜索过程，使模型可以探索多个思路并选择更可靠的解法。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Search-based reasoning framework\",\"research_problem\":\"线性链式推理难以处理需要探索多个候选路径的复杂问题。\",\"core_method\":\"将中间想法组织为树结构，通过搜索、评估和回溯选择更优推理路径。\",\"key_contributions\":[\"提出树状思维搜索框架\",\"支持多路径探索和自评估\",\"适合复杂任务规划和决策\"],\"limitations\":[\"计算和 token 成本较高\",\"评估器质量影响搜索效果\",\"实现复杂度高于普通提示\"],\"application_scenarios\":[\"复杂调研规划\",\"多 Agent 编排\",\"报告大纲优化\"],\"relevance_score\":0.7,\"recommended_use_in_report\":\"Agent 推理背景\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Tree of Thoughts: Deliberate Problem Solving with Large Language Models\n发表年份：2023\n来源链接：https://arxiv.org/abs/2305.10601\n摘要概括：该工作把语言模型推理扩展为树搜索过程，使模型可以探索多个思路并选择更可靠的解法。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Search-based reasoning framework\",\"research_problem\":\"线性链式推理难以处理需要探索多个候选路径的复杂问题。\",\"core_method\":\"将中间想法组织为树结构，通过搜索、评估和回溯选择更优推理路径。\",\"key_contributions\":[\"提出树状思维搜索框架\",\"支持多路径探索和自评估\",\"适合复杂任务规划和决策\"],\"limitations\":[\"计算和 token 成本较高\",\"评估器质量影响搜索效果\",\"实现复杂度高于普通提示\"],\"application_scenarios\":[\"复杂调研规划\",\"多 Agent 编排\",\"报告大纲优化\"],\"relevance_score\":0.68,\"recommended_use_in_report\":\"Agent 推理背景\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Tree of Thoughts: Deliberate Problem Solving with Large Language Models\n发表年份：2023\n来源链接：https://arxiv.org/abs/2305.10601\n摘要概括：该工作把语言模型推理扩展为树搜索过程，使模型可以探索多个思路并选择更可靠的解法。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Search-based reasoning framework\",\"research_problem\":\"线性链式推理难以处理需要探索多个候选路径的复杂问题。\",\"core_method\":\"将中间想法组织为树结构，通过搜索、评估和回溯选择更优推理路径。\",\"key_contributions\":[\"提出树状思维搜索框架\",\"支持多路径探索和自评估\",\"适合复杂任务规划和决策\"],\"limitations\":[\"计算和 token 成本较高\",\"评估器质量影响搜索效果\",\"实现复杂度高于普通提示\"],\"application_scenarios\":[\"复杂调研规划\",\"多 Agent 编排\",\"报告大纲优化\"],\"relevance_score\":0.67,\"recommended_use_in_report\":\"Agent 推理背景\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Tree of Thoughts: Deliberate Problem Solving with Large Language Models\n发表年份：2023\n来源链接：https://arxiv.org/abs/2305.10601\n摘要概括：该工作把语言模型推理扩展为树搜索过程，使模型可以探索多个思路并选择更可靠的解法。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Search-based reasoning framework\",\"research_problem\":\"线性链式推理难以处理需要探索多个候选路径的复杂问题。\",\"core_method\":\"将中间想法组织为树结构，通过搜索、评估和回溯选择更优推理路径。\",\"key_contributions\":[\"提出树状思维搜索框架\",\"支持多路径探索和自评估\",\"适合复杂任务规划和决策\"],\"limitations\":[\"计算和 token 成本较高\",\"评估器质量影响搜索效果\",\"实现复杂度高于普通提示\"],\"application_scenarios\":[\"复杂调研规划\",\"多 Agent 编排\",\"报告大纲优化\"],\"relevance_score\":0.7,\"recommended_use_in_report\":\"Agent 推理背景\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Tree of Thoughts: Deliberate Problem Solving with Large Language Models\n发表年份：2023\n来源链接：https://arxiv.org/abs/2305.10601\n摘要概括：该工作把语言模型推理扩展为树搜索过程，使模型可以探索多个思路并选择更可靠的解法。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Search-based reasoning framework\",\"research_problem\":\"线性链式推理难以处理需要探索多个候选路径的复杂问题。\",\"core_method\":\"将中间想法组织为树结构，通过搜索、评估和回溯选择更优推理路径。\",\"key_contributions\":[\"提出树状思维搜索框架\",\"支持多路径探索和自评估\",\"适合复杂任务规划和决策\"],\"limitations\":[\"计算和 token 成本较高\",\"评估器质量影响搜索效果\",\"实现复杂度高于普通提示\"],\"application_scenarios\":[\"复杂调研规划\",\"多 Agent 编排\",\"报告大纲优化\"],\"relevance_score\":0.68,\"recommended_use_in_report\":\"Agent 推理背景\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Med-PaLM: Large Language Models Encode Clinical Knowledge\n发表年份：2023\n来源链接：https://arxiv.org/abs/2212.13138\n摘要概括：该工作研究大语言模型在医学知识任务中的表现，强调专业领域评价、事实性和安全性的重要性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Clinical knowledge LLM\",\"research_problem\":\"通用语言模型在医学问答中需要更高的专业性、安全性和事实一致性。\",\"core_method\":\"围绕医学问答数据、提示策略和专家评价，对大模型医学知识能力进行适配与评估。\",\"key_contributions\":[\"推动医学大模型评估体系\",\"强调专家评价和安全维度\",\"展示领域适配对专业任务的价值\"],\"limitations\":[\"不等同于临床决策系统\",\"需要严格安全边界\",\"专业数据和评估成本高\"],\"application_scenarios\":[\"医学问答\",\"临床知识辅助\",\"医学文献分析\"],\"relevance_score\":0.55,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Med-PaLM: Large Language Models Encode Clinical Knowledge\n发表年份：2023\n来源链接：https://arxiv.org/abs/2212.13138\n摘要概括：该工作研究大语言模型在医学知识任务中的表现，强调专业领域评价、事实性和安全性的重要性。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Clinical knowledge LLM\",\"research_problem\":\"通用语言模型在医学问答中需要更高的专业性、安全性和事实一致性。\",\"core_method\":\"围绕医学问答数据、提示策略和专家评价，对大模型医学知识能力进行适配与评估。\",\"key_contributions\":[\"推动医学大模型评估体系\",\"强调专家评价和安全维度\",\"展示领域适配对专业任务的价值\"],\"limitations\":[\"不等同于临床决策系统\",\"需要严格安全边界\",\"专业数据和评估成本高\"],\"application_scenarios\":[\"医学问答\",\"临床知识辅助\",\"医学文献分析\"],\"relevance_score\":0.58,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Med-PaLM: Large Language Models Encode Clinical Knowledge\n发表年份：2023\n来源链接：https://arxiv.org/abs/2212.13138\n摘要概括：该工作研究大语言模型在医学知识任务中的表现，强调专业领域评价、事实性和安全性的重要性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Clinical knowledge LLM\",\"research_problem\":\"通用语言模型在医学问答中需要更高的专业性、安全性和事实一致性。\",\"core_method\":\"围绕医学问答数据、提示策略和专家评价，对大模型医学知识能力进行适配与评估。\",\"key_contributions\":[\"推动医学大模型评估体系\",\"强调专家评价和安全维度\",\"展示领域适配对专业任务的价值\"],\"limitations\":[\"不等同于临床决策系统\",\"需要严格安全边界\",\"专业数据和评估成本高\"],\"application_scenarios\":[\"医学问答\",\"临床知识辅助\",\"医学文献分析\"],\"relevance_score\":0.62,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Med-PaLM: Large Language Models Encode Clinical Knowledge\n发表年份：2023\n来源链接：https://arxiv.org/abs/2212.13138\n摘要概括：该工作研究大语言模型在医学知识任务中的表现，强调专业领域评价、事实性和安全性的重要性。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Clinical knowledge LLM\",\"research_problem\":\"通用语言模型在医学问答中需要更高的专业性、安全性和事实一致性。\",\"core_method\":\"围绕医学问答数据、提示策略和专家评价，对大模型医学知识能力进行适配与评估。\",\"key_contributions\":[\"推动医学大模型评估体系\",\"强调专家评价和安全维度\",\"展示领域适配对专业任务的价值\"],\"limitations\":[\"不等同于临床决策系统\",\"需要严格安全边界\",\"专业数据和评估成本高\"],\"application_scenarios\":[\"医学问答\",\"临床知识辅助\",\"医学文献分析\"],\"relevance_score\":0.55,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Med-PaLM: Large Language Models Encode Clinical Knowledge\n发表年份：2023\n来源链接：https://arxiv.org/abs/2212.13138\n摘要概括：该工作研究大语言模型在医学知识任务中的表现，强调专业领域评价、事实性和安全性的重要性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Clinical knowledge LLM\",\"research_problem\":\"通用语言模型在医学问答中需要更高的专业性、安全性和事实一致性。\",\"core_method\":\"围绕医学问答数据、提示策略和专家评价，对大模型医学知识能力进行适配与评估。\",\"key_contributions\":[\"推动医学大模型评估体系\",\"强调专家评价和安全维度\",\"展示领域适配对专业任务的价值\"],\"limitations\":[\"不等同于临床决策系统\",\"需要严格安全边界\",\"专业数据和评估成本高\"],\"application_scenarios\":[\"医学问答\",\"临床知识辅助\",\"医学文献分析\"],\"relevance_score\":0.58,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：LoRA: Low-Rank Adaptation of Large Language Models\n发表年份：2021\n来源链接：https://arxiv.org/abs/2106.09685\n摘要概括：该工作提出低秩适配方法，在保持大部分参数冻结的情况下实现高效微调，显著降低训练参数量。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"LoRA PEFT\",\"research_problem\":\"全参数微调大模型成本高，存储和训练资源需求大。\",\"core_method\":\"冻结原模型权重，在注意力等线性层中注入低秩可训练矩阵进行任务适配。\",\"key_contributions\":[\"提出低秩适配的参数高效微调方法\",\"降低微调显存和存储成本\",\"适合个人设备和领域任务适配\"],\"limitations\":[\"适配能力受 rank 和目标层选择影响\",\"极复杂任务可能不如全参微调\",\"仍需高质量领域数据\"],\"application_scenarios\":[\"课程项目微调\",\"论文分析模型适配\",\"低资源模型训练\"],\"relevance_score\":0.79,\"recommended_use_in_report\":\"微调方案依据\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：LoRA: Low-Rank Adaptation of Large Language Models\n发表年份：2021\n来源链接：https://arxiv.org/abs/2106.09685\n摘要概括：该工作提出低秩适配方法，在保持大部分参数冻结的情况下实现高效微调，显著降低训练参数量。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"LoRA PEFT\",\"research_problem\":\"全参数微调大模型成本高，存储和训练资源需求大。\",\"core_method\":\"冻结原模型权重，在注意力等线性层中注入低秩可训练矩阵进行任务适配。\",\"key_contributions\":[\"提出低秩适配的参数高效微调方法\",\"降低微调显存和存储成本\",\"适合个人设备和领域任务适配\"],\"limitations\":[\"适配能力受 rank 和目标层选择影响\",\"极复杂任务可能不如全参微调\",\"仍需高质量领域数据\"],\"application_scenarios\":[\"课程项目微调\",\"论文分析模型适配\",\"低资源模型训练\"],\"relevance_score\":0.77,\"recommended_use_in_report\":\"微调方案依据\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：LoRA: Low-Rank Adaptation of Large Language Models\n发表年份：2021\n来源链接：https://arxiv.org/abs/2106.09685\n摘要概括：该工作提出低秩适配方法，在保持大部分参数冻结的情况下实现高效微调，显著降低训练参数量。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"LoRA PEFT\",\"research_problem\":\"全参数微调大模型成本高，存储和训练资源需求大。\",\"core_method\":\"冻结原模型权重，在注意力等线性层中注入低秩可训练矩阵进行任务适配。\",\"key_contributions\":[\"提出低秩适配的参数高效微调方法\",\"降低微调显存和存储成本\",\"适合个人设备和领域任务适配\"],\"limitations\":[\"适配能力受 rank 和目标层选择影响\",\"极复杂任务可能不如全参微调\",\"仍需高质量领域数据\"],\"application_scenarios\":[\"课程项目微调\",\"论文分析模型适配\",\"低资源模型训练\"],\"relevance_score\":0.8,\"recommended_use_in_report\":\"微调方案依据\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：LoRA: Low-Rank Adaptation of Large Language Models\n发表年份：2021\n来源链接：https://arxiv.org/abs/2106.09685\n摘要概括：该工作提出低秩适配方法，在保持大部分参数冻结的情况下实现高效微调，显著降低训练参数量。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"LoRA PEFT\",\"research_problem\":\"全参数微调大模型成本高，存储和训练资源需求大。\",\"core_method\":\"冻结原模型权重，在注意力等线性层中注入低秩可训练矩阵进行任务适配。\",\"key_contributions\":[\"提出低秩适配的参数高效微调方法\",\"降低微调显存和存储成本\",\"适合个人设备和领域任务适配\"],\"limitations\":[\"适配能力受 rank 和目标层选择影响\",\"极复杂任务可能不如全参微调\",\"仍需高质量领域数据\"],\"application_scenarios\":[\"课程项目微调\",\"论文分析模型适配\",\"低资源模型训练\"],\"relevance_score\":0.79,\"recommended_use_in_report\":\"微调方案依据\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：LoRA: Low-Rank Adaptation of Large Language Models\n发表年份：2021\n来源链接：https://arxiv.org/abs/2106.09685\n摘要概括：该工作提出低秩适配方法，在保持大部分参数冻结的情况下实现高效微调，显著降低训练参数量。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"LoRA PEFT\",\"research_problem\":\"全参数微调大模型成本高，存储和训练资源需求大。\",\"core_method\":\"冻结原模型权重，在注意力等线性层中注入低秩可训练矩阵进行任务适配。\",\"key_contributions\":[\"提出低秩适配的参数高效微调方法\",\"降低微调显存和存储成本\",\"适合个人设备和领域任务适配\"],\"limitations\":[\"适配能力受 rank 和目标层选择影响\",\"极复杂任务可能不如全参微调\",\"仍需高质量领域数据\"],\"application_scenarios\":[\"课程项目微调\",\"论文分析模型适配\",\"低资源模型训练\"],\"relevance_score\":0.85,\"recommended_use_in_report\":\"微调方案依据\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：QLoRA: Efficient Finetuning of Quantized LLMs\n发表年份：2023\n来源链接：https://arxiv.org/abs/2305.14314\n摘要概括：该工作提出量化低秩微调方案，使更大模型可以在更少显存下完成监督微调。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Quantized LoRA\",\"research_problem\":\"在有限显存上微调较大模型仍然困难。\",\"core_method\":\"将基础模型量化为低比特表示，并通过 LoRA 适配器进行反向传播训练。\",\"key_contributions\":[\"降低大模型微调显存门槛\",\"结合量化和 LoRA 保持效果\",\"推动低资源训练实践\"],\"limitations\":[\"量化训练生态依赖硬件和算子支持\",\"Mac 本地环境不一定稳定支持\",\"量化误差可能影响小模型微调效果\"],\"application_scenarios\":[\"低显存微调\",\"本地训练方案评估\",\"课程加分项说明\"],\"relevance_score\":0.76,\"recommended_use_in_report\":\"微调技术背景\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：QLoRA: Efficient Finetuning of Quantized LLMs\n发表年份：2023\n来源链接：https://arxiv.org/abs/2305.14314\n摘要概括：该工作提出量化低秩微调方案，使更大模型可以在更少显存下完成监督微调。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Quantized LoRA\",\"research_problem\":\"在有限显存上微调较大模型仍然困难。\",\"core_method\":\"将基础模型量化为低比特表示，并通过 LoRA 适配器进行反向传播训练。\",\"key_contributions\":[\"降低大模型微调显存门槛\",\"结合量化和 LoRA 保持效果\",\"推动低资源训练实践\"],\"limitations\":[\"量化训练生态依赖硬件和算子支持\",\"Mac 本地环境不一定稳定支持\",\"量化误差可能影响小模型微调效果\"],\"application_scenarios\":[\"低显存微调\",\"本地训练方案评估\",\"课程加分项说明\"],\"relevance_score\":0.74,\"recommended_use_in_report\":\"微调技术背景\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：QLoRA: Efficient Finetuning of Quantized LLMs\n发表年份：2023\n来源链接：https://arxiv.org/abs/2305.14314\n摘要概括：该工作提出量化低秩微调方案，使更大模型可以在更少显存下完成监督微调。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Quantized LoRA\",\"research_problem\":\"在有限显存上微调较大模型仍然困难。\",\"core_method\":\"将基础模型量化为低比特表示，并通过 LoRA 适配器进行反向传播训练。\",\"key_contributions\":[\"降低大模型微调显存门槛\",\"结合量化和 LoRA 保持效果\",\"推动低资源训练实践\"],\"limitations\":[\"量化训练生态依赖硬件和算子支持\",\"Mac 本地环境不一定稳定支持\",\"量化误差可能影响小模型微调效果\"],\"application_scenarios\":[\"低显存微调\",\"本地训练方案评估\",\"课程加分项说明\"],\"relevance_score\":0.73,\"recommended_use_in_report\":\"微调技术背景\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：QLoRA: Efficient Finetuning of Quantized LLMs\n发表年份：2023\n来源链接：https://arxiv.org/abs/2305.14314\n摘要概括：该工作提出量化低秩微调方案，使更大模型可以在更少显存下完成监督微调。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Quantized LoRA\",\"research_problem\":\"在有限显存上微调较大模型仍然困难。\",\"core_method\":\"将基础模型量化为低比特表示，并通过 LoRA 适配器进行反向传播训练。\",\"key_contributions\":[\"降低大模型微调显存门槛\",\"结合量化和 LoRA 保持效果\",\"推动低资源训练实践\"],\"limitations\":[\"量化训练生态依赖硬件和算子支持\",\"Mac 本地环境不一定稳定支持\",\"量化误差可能影响小模型微调效果\"],\"application_scenarios\":[\"低显存微调\",\"本地训练方案评估\",\"课程加分项说明\"],\"relevance_score\":0.76,\"recommended_use_in_report\":\"微调技术背景\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：QLoRA: Efficient Finetuning of Quantized LLMs\n发表年份：2023\n来源链接：https://arxiv.org/abs/2305.14314\n摘要概括：该工作提出量化低秩微调方案，使更大模型可以在更少显存下完成监督微调。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Quantized LoRA\",\"research_problem\":\"在有限显存上微调较大模型仍然困难。\",\"core_method\":\"将基础模型量化为低比特表示，并通过 LoRA 适配器进行反向传播训练。\",\"key_contributions\":[\"降低大模型微调显存门槛\",\"结合量化和 LoRA 保持效果\",\"推动低资源训练实践\"],\"limitations\":[\"量化训练生态依赖硬件和算子支持\",\"Mac 本地环境不一定稳定支持\",\"量化误差可能影响小模型微调效果\"],\"application_scenarios\":[\"低显存微调\",\"本地训练方案评估\",\"课程加分项说明\"],\"relevance_score\":0.82,\"recommended_use_in_report\":\"微调技术背景\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models\n发表年份：2024\n来源链接：https://arxiv.org/abs/2403.13372\n摘要概括：该工作介绍统一高效的大模型微调框架，降低 LoRA、QLoRA 等微调方式在不同模型上的使用门槛。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Unified LLM fine-tuning framework\",\"research_problem\":\"不同模型和微调方法的配置复杂，普通开发者难以快速搭建训练流程。\",\"core_method\":\"统一多模型、多训练方法和多后端配置，提供 CLI 与 Web UI 支持监督微调、偏好优化等流程。\",\"key_contributions\":[\"统一多种模型和训练算法\",\"提供易用的命令行和 Web UI\",\"适合课程项目快速完成微调闭环\"],\"limitations\":[\"硬件支持仍受底层深度学习生态限制\",\"复杂配置需要理解数据格式和模板\",\"训练质量取决于用户数据集\"],\"application_scenarios\":[\"Qwen 微调\",\"论文分析 Agent 训练\",\"课程大作业实践\"],\"relevance_score\":0.87,\"recommended_use_in_report\":\"工程实现依据\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models\n发表年份：2024\n来源链接：https://arxiv.org/abs/2403.13372\n摘要概括：该工作介绍统一高效的大模型微调框架，降低 LoRA、QLoRA 等微调方式在不同模型上的使用门槛。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Unified LLM fine-tuning framework\",\"research_problem\":\"不同模型和微调方法的配置复杂，普通开发者难以快速搭建训练流程。\",\"core_method\":\"统一多模型、多训练方法和多后端配置，提供 CLI 与 Web UI 支持监督微调、偏好优化等流程。\",\"key_contributions\":[\"统一多种模型和训练算法\",\"提供易用的命令行和 Web UI\",\"适合课程项目快速完成微调闭环\"],\"limitations\":[\"硬件支持仍受底层深度学习生态限制\",\"复杂配置需要理解数据格式和模板\",\"训练质量取决于用户数据集\"],\"application_scenarios\":[\"Qwen 微调\",\"论文分析 Agent 训练\",\"课程大作业实践\"],\"relevance_score\":0.9,\"recommended_use_in_report\":\"工程实现依据\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models\n发表年份：2024\n来源链接：https://arxiv.org/abs/2403.13372\n摘要概括：该工作介绍统一高效的大模型微调框架，降低 LoRA、QLoRA 等微调方式在不同模型上的使用门槛。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Unified LLM fine-tuning framework\",\"research_problem\":\"不同模型和微调方法的配置复杂，普通开发者难以快速搭建训练流程。\",\"core_method\":\"统一多模型、多训练方法和多后端配置，提供 CLI 与 Web UI 支持监督微调、偏好优化等流程。\",\"key_contributions\":[\"统一多种模型和训练算法\",\"提供易用的命令行和 Web UI\",\"适合课程项目快速完成微调闭环\"],\"limitations\":[\"硬件支持仍受底层深度学习生态限制\",\"复杂配置需要理解数据格式和模板\",\"训练质量取决于用户数据集\"],\"application_scenarios\":[\"Qwen 微调\",\"论文分析 Agent 训练\",\"课程大作业实践\"],\"relevance_score\":0.89,\"recommended_use_in_report\":\"工程实现依据\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models\n发表年份：2024\n来源链接：https://arxiv.org/abs/2403.13372\n摘要概括：该工作介绍统一高效的大模型微调框架，降低 LoRA、QLoRA 等微调方式在不同模型上的使用门槛。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Unified LLM fine-tuning framework\",\"research_problem\":\"不同模型和微调方法的配置复杂，普通开发者难以快速搭建训练流程。\",\"core_method\":\"统一多模型、多训练方法和多后端配置，提供 CLI 与 Web UI 支持监督微调、偏好优化等流程。\",\"key_contributions\":[\"统一多种模型和训练算法\",\"提供易用的命令行和 Web UI\",\"适合课程项目快速完成微调闭环\"],\"limitations\":[\"硬件支持仍受底层深度学习生态限制\",\"复杂配置需要理解数据格式和模板\",\"训练质量取决于用户数据集\"],\"application_scenarios\":[\"Qwen 微调\",\"论文分析 Agent 训练\",\"课程大作业实践\"],\"relevance_score\":0.87,\"recommended_use_in_report\":\"工程实现依据\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models\n发表年份：2024\n来源链接：https://arxiv.org/abs/2403.13372\n摘要概括：该工作介绍统一高效的大模型微调框架，降低 LoRA、QLoRA 等微调方式在不同模型上的使用门槛。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Unified LLM fine-tuning framework\",\"research_problem\":\"不同模型和微调方法的配置复杂，普通开发者难以快速搭建训练流程。\",\"core_method\":\"统一多模型、多训练方法和多后端配置，提供 CLI 与 Web UI 支持监督微调、偏好优化等流程。\",\"key_contributions\":[\"统一多种模型和训练算法\",\"提供易用的命令行和 Web UI\",\"适合课程项目快速完成微调闭环\"],\"limitations\":[\"硬件支持仍受底层深度学习生态限制\",\"复杂配置需要理解数据格式和模板\",\"训练质量取决于用户数据集\"],\"application_scenarios\":[\"Qwen 微调\",\"论文分析 Agent 训练\",\"课程大作业实践\"],\"relevance_score\":0.98,\"recommended_use_in_report\":\"工程实现依据\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Qwen2.5 Technical Report\n发表年份：2024\n来源链接：https://arxiv.org/abs/2412.15115\n摘要概括：该技术报告介绍 Qwen2.5 系列模型的训练、能力和评测，覆盖多种规模并支持指令场景。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Qwen model family\",\"research_problem\":\"通用大模型需要在多语言、代码、数学和指令遵循能力之间取得平衡。\",\"core_method\":\"通过大规模预训练和指令对齐构建不同规模的 Qwen2.5 系列模型。\",\"key_contributions\":[\"提供多规模开源模型选择\",\"具备中文和英文任务能力\",\"适合本地部署和轻量微调\"],\"limitations\":[\"小规模模型复杂推理能力有限\",\"领域结构化输出仍需微调或提示约束\",\"长文本任务受上下文和算力限制\"],\"application_scenarios\":[\"本地论文分析 Agent\",\"中文学术任务\",\"低资源 SFT 微调\"],\"relevance_score\":0.84,\"recommended_use_in_report\":\"基础模型依据\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Qwen2.5 Technical Report\n发表年份：2024\n来源链接：https://arxiv.org/abs/2412.15115\n摘要概括：该技术报告介绍 Qwen2.5 系列模型的训练、能力和评测，覆盖多种规模并支持指令场景。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Qwen model family\",\"research_problem\":\"通用大模型需要在多语言、代码、数学和指令遵循能力之间取得平衡。\",\"core_method\":\"通过大规模预训练和指令对齐构建不同规模的 Qwen2.5 系列模型。\",\"key_contributions\":[\"提供多规模开源模型选择\",\"具备中文和英文任务能力\",\"适合本地部署和轻量微调\"],\"limitations\":[\"小规模模型复杂推理能力有限\",\"领域结构化输出仍需微调或提示约束\",\"长文本任务受上下文和算力限制\"],\"application_scenarios\":[\"本地论文分析 Agent\",\"中文学术任务\",\"低资源 SFT 微调\"],\"relevance_score\":0.83,\"recommended_use_in_report\":\"基础模型依据\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Qwen2.5 Technical Report\n发表年份：2024\n来源链接：https://arxiv.org/abs/2412.15115\n摘要概括：该技术报告介绍 Qwen2.5 系列模型的训练、能力和评测，覆盖多种规模并支持指令场景。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Qwen model family\",\"research_problem\":\"通用大模型需要在多语言、代码、数学和指令遵循能力之间取得平衡。\",\"core_method\":\"通过大规模预训练和指令对齐构建不同规模的 Qwen2.5 系列模型。\",\"key_contributions\":[\"提供多规模开源模型选择\",\"具备中文和英文任务能力\",\"适合本地部署和轻量微调\"],\"limitations\":[\"小规模模型复杂推理能力有限\",\"领域结构化输出仍需微调或提示约束\",\"长文本任务受上下文和算力限制\"],\"application_scenarios\":[\"本地论文分析 Agent\",\"中文学术任务\",\"低资源 SFT 微调\"],\"relevance_score\":0.86,\"recommended_use_in_report\":\"基础模型依据\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Qwen2.5 Technical Report\n发表年份：2024\n来源链接：https://arxiv.org/abs/2412.15115\n摘要概括：该技术报告介绍 Qwen2.5 系列模型的训练、能力和评测，覆盖多种规模并支持指令场景。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。",
+    "output": "{\"method_category\":\"Qwen model family\",\"research_problem\":\"通用大模型需要在多语言、代码、数学和指令遵循能力之间取得平衡。\",\"core_method\":\"通过大规模预训练和指令对齐构建不同规模的 Qwen2.5 系列模型。\",\"key_contributions\":[\"提供多规模开源模型选择\",\"具备中文和英文任务能力\",\"适合本地部署和轻量微调\"],\"limitations\":[\"小规模模型复杂推理能力有限\",\"领域结构化输出仍需微调或提示约束\",\"长文本任务受上下文和算力限制\"],\"application_scenarios\":[\"本地论文分析 Agent\",\"中文学术任务\",\"低资源 SFT 微调\"],\"relevance_score\":0.84,\"recommended_use_in_report\":\"基础模型依据\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Qwen2.5 Technical Report\n发表年份：2024\n来源链接：https://arxiv.org/abs/2412.15115\n摘要概括：该技术报告介绍 Qwen2.5 系列模型的训练、能力和评测，覆盖多种规模并支持指令场景。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。",
+    "output": "{\"method_category\":\"Qwen model family\",\"research_problem\":\"通用大模型需要在多语言、代码、数学和指令遵循能力之间取得平衡。\",\"core_method\":\"通过大规模预训练和指令对齐构建不同规模的 Qwen2.5 系列模型。\",\"key_contributions\":[\"提供多规模开源模型选择\",\"具备中文和英文任务能力\",\"适合本地部署和轻量微调\"],\"limitations\":[\"小规模模型复杂推理能力有限\",\"领域结构化输出仍需微调或提示约束\",\"长文本任务受上下文和算力限制\"],\"application_scenarios\":[\"本地论文分析 Agent\",\"中文学术任务\",\"低资源 SFT 微调\"],\"relevance_score\":0.91,\"recommended_use_in_report\":\"基础模型依据\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：A Survey of Reinforcement Learning for Game Playing\n发表年份：2020\n来源链接：https://arxiv.org/\n摘要概括：该综述关注强化学习在游戏智能体中的训练方法和评测环境，主要讨论策略优化、探索和样本效率。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"RL survey\",\"research_problem\":\"游戏环境中的策略学习和探索效率。\",\"core_method\":\"比较值函数、策略梯度和自博弈等强化学习方法。\",\"key_contributions\":[\"梳理游戏强化学习方法\",\"比较不同策略优化路线\"],\"limitations\":[\"与医学图像分割和论文分析系统关联较弱\"],\"application_scenarios\":[\"游戏 AI\",\"强化学习教学\"],\"relevance_score\":0.18,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：A Survey of Reinforcement Learning for Game Playing\n发表年份：2020\n来源链接：https://arxiv.org/\n摘要概括：该综述关注强化学习在游戏智能体中的训练方法和评测环境，主要讨论策略优化、探索和样本效率。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"RL survey\",\"research_problem\":\"游戏环境中的策略学习和探索效率。\",\"core_method\":\"比较值函数、策略梯度和自博弈等强化学习方法。\",\"key_contributions\":[\"梳理游戏强化学习方法\",\"比较不同策略优化路线\"],\"limitations\":[\"与医学图像分割和论文分析系统关联较弱\"],\"application_scenarios\":[\"游戏 AI\",\"强化学习教学\"],\"relevance_score\":0.18,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：A Survey of Reinforcement Learning for Game Playing\n发表年份：2020\n来源链接：https://arxiv.org/\n摘要概括：该综述关注强化学习在游戏智能体中的训练方法和评测环境，主要讨论策略优化、探索和样本效率。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"RL survey\",\"research_problem\":\"游戏环境中的策略学习和探索效率。\",\"core_method\":\"比较值函数、策略梯度和自博弈等强化学习方法。\",\"key_contributions\":[\"梳理游戏强化学习方法\",\"比较不同策略优化路线\"],\"limitations\":[\"与医学图像分割和论文分析系统关联较弱\"],\"application_scenarios\":[\"游戏 AI\",\"强化学习教学\"],\"relevance_score\":0.18,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：A Survey of Reinforcement Learning for Game Playing\n发表年份：2020\n来源链接：https://arxiv.org/\n摘要概括：该综述关注强化学习在游戏智能体中的训练方法和评测环境，主要讨论策略优化、探索和样本效率。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"RL survey\",\"research_problem\":\"游戏环境中的策略学习和探索效率。\",\"core_method\":\"比较值函数、策略梯度和自博弈等强化学习方法。\",\"key_contributions\":[\"梳理游戏强化学习方法\",\"比较不同策略优化路线\"],\"limitations\":[\"与医学图像分割和论文分析系统关联较弱\"],\"application_scenarios\":[\"游戏 AI\",\"强化学习教学\"],\"relevance_score\":0.18,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：A Survey of Reinforcement Learning for Game Playing\n发表年份：2020\n来源链接：https://arxiv.org/\n摘要概括：该综述关注强化学习在游戏智能体中的训练方法和评测环境，主要讨论策略优化、探索和样本效率。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"RL survey\",\"research_problem\":\"游戏环境中的策略学习和探索效率。\",\"core_method\":\"比较值函数、策略梯度和自博弈等强化学习方法。\",\"key_contributions\":[\"梳理游戏强化学习方法\",\"比较不同策略优化路线\"],\"limitations\":[\"与医学图像分割和论文分析系统关联较弱\"],\"application_scenarios\":[\"游戏 AI\",\"强化学习教学\"],\"relevance_score\":0.18,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：A Survey of Reinforcement Learning for Game Playing\n发表年份：2020\n来源链接：https://arxiv.org/\n摘要概括：该综述关注强化学习在游戏智能体中的训练方法和评测环境，主要讨论策略优化、探索和样本效率。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"RL survey\",\"research_problem\":\"游戏环境中的策略学习和探索效率。\",\"core_method\":\"比较值函数、策略梯度和自博弈等强化学习方法。\",\"key_contributions\":[\"梳理游戏强化学习方法\",\"比较不同策略优化路线\"],\"limitations\":[\"与医学图像分割和论文分析系统关联较弱\"],\"application_scenarios\":[\"游戏 AI\",\"强化学习教学\"],\"relevance_score\":0.18,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：A Survey of Reinforcement Learning for Game Playing\n发表年份：2020\n来源链接：https://arxiv.org/\n摘要概括：该综述关注强化学习在游戏智能体中的训练方法和评测环境，主要讨论策略优化、探索和样本效率。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"RL survey\",\"research_problem\":\"游戏环境中的策略学习和探索效率。\",\"core_method\":\"比较值函数、策略梯度和自博弈等强化学习方法。\",\"key_contributions\":[\"梳理游戏强化学习方法\",\"比较不同策略优化路线\"],\"limitations\":[\"与医学图像分割和论文分析系统关联较弱\"],\"application_scenarios\":[\"游戏 AI\",\"强化学习教学\"],\"relevance_score\":0.18,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：A Survey of Reinforcement Learning for Game Playing\n发表年份：2020\n来源链接：https://arxiv.org/\n摘要概括：该综述关注强化学习在游戏智能体中的训练方法和评测环境，主要讨论策略优化、探索和样本效率。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"RL survey\",\"research_problem\":\"游戏环境中的策略学习和探索效率。\",\"core_method\":\"比较值函数、策略梯度和自博弈等强化学习方法。\",\"key_contributions\":[\"梳理游戏强化学习方法\",\"比较不同策略优化路线\"],\"limitations\":[\"与医学图像分割和论文分析系统关联较弱\"],\"application_scenarios\":[\"游戏 AI\",\"强化学习教学\"],\"relevance_score\":0.18,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Neural Collaborative Filtering for Recommendation\n发表年份：2017\n来源链接：https://arxiv.org/abs/1708.05031\n摘要概括：该工作关注推荐系统的协同过滤建模，与学术文献调研 Agent 的核心任务没有直接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Recommendation model\",\"research_problem\":\"推荐系统中用户和物品交互建模。\",\"core_method\":\"用神经网络学习用户和物品的非线性交互表示。\",\"key_contributions\":[\"提出神经协同过滤框架\",\"增强推荐交互建模\"],\"limitations\":[\"不涉及 RAG、工具调用或论文分析\"],\"application_scenarios\":[\"个性化推荐\"],\"relevance_score\":0.12,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Neural Collaborative Filtering for Recommendation\n发表年份：2017\n来源链接：https://arxiv.org/abs/1708.05031\n摘要概括：该工作关注推荐系统的协同过滤建模，与学术文献调研 Agent 的核心任务没有直接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Recommendation model\",\"research_problem\":\"推荐系统中用户和物品交互建模。\",\"core_method\":\"用神经网络学习用户和物品的非线性交互表示。\",\"key_contributions\":[\"提出神经协同过滤框架\",\"增强推荐交互建模\"],\"limitations\":[\"不涉及 RAG、工具调用或论文分析\"],\"application_scenarios\":[\"个性化推荐\"],\"relevance_score\":0.12,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Neural Collaborative Filtering for Recommendation\n发表年份：2017\n来源链接：https://arxiv.org/abs/1708.05031\n摘要概括：该工作关注推荐系统的协同过滤建模，与学术文献调研 Agent 的核心任务没有直接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Recommendation model\",\"research_problem\":\"推荐系统中用户和物品交互建模。\",\"core_method\":\"用神经网络学习用户和物品的非线性交互表示。\",\"key_contributions\":[\"提出神经协同过滤框架\",\"增强推荐交互建模\"],\"limitations\":[\"不涉及 RAG、工具调用或论文分析\"],\"application_scenarios\":[\"个性化推荐\"],\"relevance_score\":0.12,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Neural Collaborative Filtering for Recommendation\n发表年份：2017\n来源链接：https://arxiv.org/abs/1708.05031\n摘要概括：该工作关注推荐系统的协同过滤建模，与学术文献调研 Agent 的核心任务没有直接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Recommendation model\",\"research_problem\":\"推荐系统中用户和物品交互建模。\",\"core_method\":\"用神经网络学习用户和物品的非线性交互表示。\",\"key_contributions\":[\"提出神经协同过滤框架\",\"增强推荐交互建模\"],\"limitations\":[\"不涉及 RAG、工具调用或论文分析\"],\"application_scenarios\":[\"个性化推荐\"],\"relevance_score\":0.12,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Neural Collaborative Filtering for Recommendation\n发表年份：2017\n来源链接：https://arxiv.org/abs/1708.05031\n摘要概括：该工作关注推荐系统的协同过滤建模，与学术文献调研 Agent 的核心任务没有直接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Recommendation model\",\"research_problem\":\"推荐系统中用户和物品交互建模。\",\"core_method\":\"用神经网络学习用户和物品的非线性交互表示。\",\"key_contributions\":[\"提出神经协同过滤框架\",\"增强推荐交互建模\"],\"limitations\":[\"不涉及 RAG、工具调用或论文分析\"],\"application_scenarios\":[\"个性化推荐\"],\"relevance_score\":0.12,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Neural Collaborative Filtering for Recommendation\n发表年份：2017\n来源链接：https://arxiv.org/abs/1708.05031\n摘要概括：该工作关注推荐系统的协同过滤建模，与学术文献调研 Agent 的核心任务没有直接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Recommendation model\",\"research_problem\":\"推荐系统中用户和物品交互建模。\",\"core_method\":\"用神经网络学习用户和物品的非线性交互表示。\",\"key_contributions\":[\"提出神经协同过滤框架\",\"增强推荐交互建模\"],\"limitations\":[\"不涉及 RAG、工具调用或论文分析\"],\"application_scenarios\":[\"个性化推荐\"],\"relevance_score\":0.12,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Neural Collaborative Filtering for Recommendation\n发表年份：2017\n来源链接：https://arxiv.org/abs/1708.05031\n摘要概括：该工作关注推荐系统的协同过滤建模，与学术文献调研 Agent 的核心任务没有直接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Recommendation model\",\"research_problem\":\"推荐系统中用户和物品交互建模。\",\"core_method\":\"用神经网络学习用户和物品的非线性交互表示。\",\"key_contributions\":[\"提出神经协同过滤框架\",\"增强推荐交互建模\"],\"limitations\":[\"不涉及 RAG、工具调用或论文分析\"],\"application_scenarios\":[\"个性化推荐\"],\"relevance_score\":0.12,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Neural Collaborative Filtering for Recommendation\n发表年份：2017\n来源链接：https://arxiv.org/abs/1708.05031\n摘要概括：该工作关注推荐系统的协同过滤建模，与学术文献调研 Agent 的核心任务没有直接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Recommendation model\",\"research_problem\":\"推荐系统中用户和物品交互建模。\",\"core_method\":\"用神经网络学习用户和物品的非线性交互表示。\",\"key_contributions\":[\"提出神经协同过滤框架\",\"增强推荐交互建模\"],\"limitations\":[\"不涉及 RAG、工具调用或论文分析\"],\"application_scenarios\":[\"个性化推荐\"],\"relevance_score\":0.12,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：WaveNet: A Generative Model for Raw Audio\n发表年份：2016\n来源链接：https://arxiv.org/abs/1609.03499\n摘要概括：该工作提出面向原始音频生成的神经网络架构，核心应用是语音合成。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Audio generation model\",\"research_problem\":\"高质量原始音频生成。\",\"core_method\":\"使用因果扩张卷积建模音频波形。\",\"key_contributions\":[\"提升神经语音合成质量\",\"提出扩张因果卷积结构\"],\"limitations\":[\"与论文检索、医学影像和 RAG 系统关联较弱\"],\"application_scenarios\":[\"语音合成\",\"音频生成\"],\"relevance_score\":0.1,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：WaveNet: A Generative Model for Raw Audio\n发表年份：2016\n来源链接：https://arxiv.org/abs/1609.03499\n摘要概括：该工作提出面向原始音频生成的神经网络架构，核心应用是语音合成。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Audio generation model\",\"research_problem\":\"高质量原始音频生成。\",\"core_method\":\"使用因果扩张卷积建模音频波形。\",\"key_contributions\":[\"提升神经语音合成质量\",\"提出扩张因果卷积结构\"],\"limitations\":[\"与论文检索、医学影像和 RAG 系统关联较弱\"],\"application_scenarios\":[\"语音合成\",\"音频生成\"],\"relevance_score\":0.1,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：WaveNet: A Generative Model for Raw Audio\n发表年份：2016\n来源链接：https://arxiv.org/abs/1609.03499\n摘要概括：该工作提出面向原始音频生成的神经网络架构，核心应用是语音合成。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Audio generation model\",\"research_problem\":\"高质量原始音频生成。\",\"core_method\":\"使用因果扩张卷积建模音频波形。\",\"key_contributions\":[\"提升神经语音合成质量\",\"提出扩张因果卷积结构\"],\"limitations\":[\"与论文检索、医学影像和 RAG 系统关联较弱\"],\"application_scenarios\":[\"语音合成\",\"音频生成\"],\"relevance_score\":0.1,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：WaveNet: A Generative Model for Raw Audio\n发表年份：2016\n来源链接：https://arxiv.org/abs/1609.03499\n摘要概括：该工作提出面向原始音频生成的神经网络架构，核心应用是语音合成。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Audio generation model\",\"research_problem\":\"高质量原始音频生成。\",\"core_method\":\"使用因果扩张卷积建模音频波形。\",\"key_contributions\":[\"提升神经语音合成质量\",\"提出扩张因果卷积结构\"],\"limitations\":[\"与论文检索、医学影像和 RAG 系统关联较弱\"],\"application_scenarios\":[\"语音合成\",\"音频生成\"],\"relevance_score\":0.1,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：WaveNet: A Generative Model for Raw Audio\n发表年份：2016\n来源链接：https://arxiv.org/abs/1609.03499\n摘要概括：该工作提出面向原始音频生成的神经网络架构，核心应用是语音合成。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Audio generation model\",\"research_problem\":\"高质量原始音频生成。\",\"core_method\":\"使用因果扩张卷积建模音频波形。\",\"key_contributions\":[\"提升神经语音合成质量\",\"提出扩张因果卷积结构\"],\"limitations\":[\"与论文检索、医学影像和 RAG 系统关联较弱\"],\"application_scenarios\":[\"语音合成\",\"音频生成\"],\"relevance_score\":0.1,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：WaveNet: A Generative Model for Raw Audio\n发表年份：2016\n来源链接：https://arxiv.org/abs/1609.03499\n摘要概括：该工作提出面向原始音频生成的神经网络架构，核心应用是语音合成。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Audio generation model\",\"research_problem\":\"高质量原始音频生成。\",\"core_method\":\"使用因果扩张卷积建模音频波形。\",\"key_contributions\":[\"提升神经语音合成质量\",\"提出扩张因果卷积结构\"],\"limitations\":[\"与论文检索、医学影像和 RAG 系统关联较弱\"],\"application_scenarios\":[\"语音合成\",\"音频生成\"],\"relevance_score\":0.1,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：WaveNet: A Generative Model for Raw Audio\n发表年份：2016\n来源链接：https://arxiv.org/abs/1609.03499\n摘要概括：该工作提出面向原始音频生成的神经网络架构，核心应用是语音合成。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Audio generation model\",\"research_problem\":\"高质量原始音频生成。\",\"core_method\":\"使用因果扩张卷积建模音频波形。\",\"key_contributions\":[\"提升神经语音合成质量\",\"提出扩张因果卷积结构\"],\"limitations\":[\"与论文检索、医学影像和 RAG 系统关联较弱\"],\"application_scenarios\":[\"语音合成\",\"音频生成\"],\"relevance_score\":0.1,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：WaveNet: A Generative Model for Raw Audio\n发表年份：2016\n来源链接：https://arxiv.org/abs/1609.03499\n摘要概括：该工作提出面向原始音频生成的神经网络架构，核心应用是语音合成。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Audio generation model\",\"research_problem\":\"高质量原始音频生成。\",\"core_method\":\"使用因果扩张卷积建模音频波形。\",\"key_contributions\":[\"提升神经语音合成质量\",\"提出扩张因果卷积结构\"],\"limitations\":[\"与论文检索、医学影像和 RAG 系统关联较弱\"],\"application_scenarios\":[\"语音合成\",\"音频生成\"],\"relevance_score\":0.1,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：AlphaFold Protein Structure Prediction\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41586-021-03819-2\n摘要概括：该工作解决蛋白质结构预测问题，虽然属于科学 AI，但与学术调研系统中的论文分析微调任务只有间接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Protein structure model\",\"research_problem\":\"从氨基酸序列预测蛋白质三维结构。\",\"core_method\":\"结合注意力机制、进化信息和结构模块预测蛋白质构象。\",\"key_contributions\":[\"显著提升蛋白质结构预测准确性\",\"推动科学 AI 应用\"],\"limitations\":[\"不直接服务文献调研 Agent 架构\"],\"application_scenarios\":[\"生物信息学\",\"药物研发\"],\"relevance_score\":0.22,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：AlphaFold Protein Structure Prediction\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41586-021-03819-2\n摘要概括：该工作解决蛋白质结构预测问题，虽然属于科学 AI，但与学术调研系统中的论文分析微调任务只有间接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Protein structure model\",\"research_problem\":\"从氨基酸序列预测蛋白质三维结构。\",\"core_method\":\"结合注意力机制、进化信息和结构模块预测蛋白质构象。\",\"key_contributions\":[\"显著提升蛋白质结构预测准确性\",\"推动科学 AI 应用\"],\"limitations\":[\"不直接服务文献调研 Agent 架构\"],\"application_scenarios\":[\"生物信息学\",\"药物研发\"],\"relevance_score\":0.22,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：AlphaFold Protein Structure Prediction\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41586-021-03819-2\n摘要概括：该工作解决蛋白质结构预测问题，虽然属于科学 AI，但与学术调研系统中的论文分析微调任务只有间接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Protein structure model\",\"research_problem\":\"从氨基酸序列预测蛋白质三维结构。\",\"core_method\":\"结合注意力机制、进化信息和结构模块预测蛋白质构象。\",\"key_contributions\":[\"显著提升蛋白质结构预测准确性\",\"推动科学 AI 应用\"],\"limitations\":[\"不直接服务文献调研 Agent 架构\"],\"application_scenarios\":[\"生物信息学\",\"药物研发\"],\"relevance_score\":0.22,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "面向学术调研报告，请判断该论文与研究主题的关系，并输出结构化分析 JSON。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：AlphaFold Protein Structure Prediction\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41586-021-03819-2\n摘要概括：该工作解决蛋白质结构预测问题，虽然属于科学 AI，但与学术调研系统中的论文分析微调任务只有间接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Protein structure model\",\"research_problem\":\"从氨基酸序列预测蛋白质三维结构。\",\"core_method\":\"结合注意力机制、进化信息和结构模块预测蛋白质构象。\",\"key_contributions\":[\"显著提升蛋白质结构预测准确性\",\"推动科学 AI 应用\"],\"limitations\":[\"不直接服务文献调研 Agent 架构\"],\"application_scenarios\":[\"生物信息学\",\"药物研发\"],\"relevance_score\":0.22,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请作为本地微调后的 Analysis Agent，对论文做摘要级审稿式分析，重点提炼方法、贡献、限制和报告用途。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：AlphaFold Protein Structure Prediction\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41586-021-03819-2\n摘要概括：该工作解决蛋白质结构预测问题，虽然属于科学 AI，但与学术调研系统中的论文分析微调任务只有间接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Protein structure model\",\"research_problem\":\"从氨基酸序列预测蛋白质三维结构。\",\"core_method\":\"结合注意力机制、进化信息和结构模块预测蛋白质构象。\",\"key_contributions\":[\"显著提升蛋白质结构预测准确性\",\"推动科学 AI 应用\"],\"limitations\":[\"不直接服务文献调研 Agent 架构\"],\"application_scenarios\":[\"生物信息学\",\"药物研发\"],\"relevance_score\":0.22,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.71}"
+  },
+  {
+    "instruction": "请分析以下论文信息，输出严格 JSON，字段包括 method_category、research_problem、core_method、key_contributions、limitations、application_scenarios、relevance_score、recommended_use_in_report 和 confidence。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：AlphaFold Protein Structure Prediction\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41586-021-03819-2\n摘要概括：该工作解决蛋白质结构预测问题，虽然属于科学 AI，但与学术调研系统中的论文分析微调任务只有间接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Protein structure model\",\"research_problem\":\"从氨基酸序列预测蛋白质三维结构。\",\"core_method\":\"结合注意力机制、进化信息和结构模块预测蛋白质构象。\",\"key_contributions\":[\"显著提升蛋白质结构预测准确性\",\"推动科学 AI 应用\"],\"limitations\":[\"不直接服务文献调研 Agent 架构\"],\"application_scenarios\":[\"生物信息学\",\"药物研发\"],\"relevance_score\":0.22,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "你是论文分析 Agent。请根据研究主题、标题和摘要，提取方法类别、核心贡献、局限、应用场景，并给出 0 到 1 的相关性评分。只输出 JSON。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：AlphaFold Protein Structure Prediction\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41586-021-03819-2\n摘要概括：该工作解决蛋白质结构预测问题，虽然属于科学 AI，但与学术调研系统中的论文分析微调任务只有间接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Protein structure model\",\"research_problem\":\"从氨基酸序列预测蛋白质三维结构。\",\"core_method\":\"结合注意力机制、进化信息和结构模块预测蛋白质构象。\",\"key_contributions\":[\"显著提升蛋白质结构预测准确性\",\"推动科学 AI 应用\"],\"limitations\":[\"不直接服务文献调研 Agent 架构\"],\"application_scenarios\":[\"生物信息学\",\"药物研发\"],\"relevance_score\":0.22,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "请把下面论文摘要转换为结构化论文分析结果，要求输出可被程序解析的 JSON，不要输出 Markdown。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：AlphaFold Protein Structure Prediction\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41586-021-03819-2\n摘要概括：该工作解决蛋白质结构预测问题，虽然属于科学 AI，但与学术调研系统中的论文分析微调任务只有间接关系。\n补充要求：如果论文与主题弱相关，请明确降低 relevance_score，并在 recommended_use_in_report 中标注为背景补充或排除。",
+    "output": "{\"method_category\":\"Protein structure model\",\"research_problem\":\"从氨基酸序列预测蛋白质三维结构。\",\"core_method\":\"结合注意力机制、进化信息和结构模块预测蛋白质构象。\",\"key_contributions\":[\"显著提升蛋白质结构预测准确性\",\"推动科学 AI 应用\"],\"limitations\":[\"不直接服务文献调研 Agent 架构\"],\"application_scenarios\":[\"生物信息学\",\"药物研发\"],\"relevance_score\":0.22,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Attention Is All You Need\n发表年份：2017\n来源链接：https://arxiv.org/abs/1706.03762\n摘要概括：该工作提出一种完全基于注意力的序列建模架构，用多头自注意力替代循环结构，从而并行处理序列并捕获全局依赖。模型在机器翻译任务中表现出较高训练效率和强泛化能力。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Transformer foundation\",\"research_problem\":\"循环神经网络在长距离依赖和并行训练上的效率瓶颈。\",\"core_method\":\"使用 encoder-decoder Transformer、多头自注意力、位置编码、残差连接和前馈网络完成序列转导。\",\"key_contributions\":[\"提出完全基于注意力机制的 Transformer 架构\",\"用多头注意力同时建模不同语义关系\",\"显著提升序列任务的训练并行度\"],\"limitations\":[\"标准自注意力随序列长度呈二次复杂度\",\"原始设计主要面向文本序列\",\"缺少领域知识约束时仍可能产生事实偏差\"],\"application_scenarios\":[\"机器翻译\",\"大语言模型\",\"视觉 Transformer 的基础架构\"],\"relevance_score\":0.77,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Attention Is All You Need\n发表年份：2017\n来源链接：https://arxiv.org/abs/1706.03762\n摘要概括：该工作提出一种完全基于注意力的序列建模架构，用多头自注意力替代循环结构，从而并行处理序列并捕获全局依赖。模型在机器翻译任务中表现出较高训练效率和强泛化能力。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Transformer foundation\",\"research_problem\":\"循环神经网络在长距离依赖和并行训练上的效率瓶颈。\",\"core_method\":\"使用 encoder-decoder Transformer、多头自注意力、位置编码、残差连接和前馈网络完成序列转导。\",\"key_contributions\":[\"提出完全基于注意力机制的 Transformer 架构\",\"用多头注意力同时建模不同语义关系\",\"显著提升序列任务的训练并行度\"],\"limitations\":[\"标准自注意力随序列长度呈二次复杂度\",\"原始设计主要面向文本序列\",\"缺少领域知识约束时仍可能产生事实偏差\"],\"application_scenarios\":[\"机器翻译\",\"大语言模型\",\"视觉 Transformer 的基础架构\"],\"relevance_score\":0.75,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.91}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Attention Is All You Need\n发表年份：2017\n来源链接：https://arxiv.org/abs/1706.03762\n摘要概括：该工作提出一种完全基于注意力的序列建模架构，用多头自注意力替代循环结构，从而并行处理序列并捕获全局依赖。模型在机器翻译任务中表现出较高训练效率和强泛化能力。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Transformer foundation\",\"research_problem\":\"循环神经网络在长距离依赖和并行训练上的效率瓶颈。\",\"core_method\":\"使用 encoder-decoder Transformer、多头自注意力、位置编码、残差连接和前馈网络完成序列转导。\",\"key_contributions\":[\"提出完全基于注意力机制的 Transformer 架构\",\"用多头注意力同时建模不同语义关系\",\"显著提升序列任务的训练并行度\"],\"limitations\":[\"标准自注意力随序列长度呈二次复杂度\",\"原始设计主要面向文本序列\",\"缺少领域知识约束时仍可能产生事实偏差\"],\"application_scenarios\":[\"机器翻译\",\"大语言模型\",\"视觉 Transformer 的基础架构\"],\"relevance_score\":0.78,\"recommended_use_in_report\":\"技术背景\",\"confidence\":0.91}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Attention Is All You Need\n发表年份：2017\n来源链接：https://arxiv.org/abs/1706.03762\n摘要概括：该工作提出一种完全基于注意力的序列建模架构，用多头自注意力替代循环结构，从而并行处理序列并捕获全局依赖。模型在机器翻译任务中表现出较高训练效率和强泛化能力。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Transformer foundation\",\"research_problem\":\"循环神经网络在长距离依赖和并行训练上的效率瓶颈。\",\"core_method\":\"使用 encoder-decoder Transformer、多头自注意力、位置编码、残差连接和前馈网络完成序列转导。\",\"key_contributions\":[\"提出完全基于注意力机制的 Transformer 架构\",\"用多头注意力同时建模不同语义关系\",\"显著提升序列任务的训练并行度\"],\"limitations\":[\"标准自注意力随序列长度呈二次复杂度\",\"原始设计主要面向文本序列\",\"缺少领域知识约束时仍可能产生事实偏差\"],\"application_scenarios\":[\"机器翻译\",\"大语言模型\",\"视觉 Transformer 的基础架构\"],\"relevance_score\":0.77,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Attention Is All You Need\n发表年份：2017\n来源链接：https://arxiv.org/abs/1706.03762\n摘要概括：该工作提出一种完全基于注意力的序列建模架构，用多头自注意力替代循环结构，从而并行处理序列并捕获全局依赖。模型在机器翻译任务中表现出较高训练效率和强泛化能力。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Transformer foundation\",\"research_problem\":\"循环神经网络在长距离依赖和并行训练上的效率瓶颈。\",\"core_method\":\"使用 encoder-decoder Transformer、多头自注意力、位置编码、残差连接和前馈网络完成序列转导。\",\"key_contributions\":[\"提出完全基于注意力机制的 Transformer 架构\",\"用多头注意力同时建模不同语义关系\",\"显著提升序列任务的训练并行度\"],\"limitations\":[\"标准自注意力随序列长度呈二次复杂度\",\"原始设计主要面向文本序列\",\"缺少领域知识约束时仍可能产生事实偏差\"],\"application_scenarios\":[\"机器翻译\",\"大语言模型\",\"视觉 Transformer 的基础架构\"],\"relevance_score\":0.75,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.87}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\n发表年份：2018\n来源链接：https://arxiv.org/abs/1810.04805\n摘要概括：该工作提出双向 Transformer 预训练模型，通过遮盖词预测学习上下文表示，并将预训练模型迁移到分类、匹配和问答等语言理解任务。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Bidirectional Transformer encoder\",\"research_problem\":\"语言理解任务需要同时利用左右上下文，而单向语言模型表达受限。\",\"core_method\":\"基于 Transformer encoder，使用 masked language modeling 和句间关系任务进行大规模预训练，再对下游任务微调。\",\"key_contributions\":[\"确立预训练加微调的语言理解范式\",\"利用双向上下文提高表示质量\",\"在多个 NLP 基准上显著提升性能\"],\"limitations\":[\"生成能力弱于 decoder-only 模型\",\"预训练和下游任务之间仍存在目标差异\",\"微调效果受领域数据质量影响\"],\"application_scenarios\":[\"文本分类\",\"信息抽取\",\"学术文献语义匹配\"],\"relevance_score\":0.68,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.73}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\n发表年份：2018\n来源链接：https://arxiv.org/abs/1810.04805\n摘要概括：该工作提出双向 Transformer 预训练模型，通过遮盖词预测学习上下文表示，并将预训练模型迁移到分类、匹配和问答等语言理解任务。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Bidirectional Transformer encoder\",\"research_problem\":\"语言理解任务需要同时利用左右上下文，而单向语言模型表达受限。\",\"core_method\":\"基于 Transformer encoder，使用 masked language modeling 和句间关系任务进行大规模预训练，再对下游任务微调。\",\"key_contributions\":[\"确立预训练加微调的语言理解范式\",\"利用双向上下文提高表示质量\",\"在多个 NLP 基准上显著提升性能\"],\"limitations\":[\"生成能力弱于 decoder-only 模型\",\"预训练和下游任务之间仍存在目标差异\",\"微调效果受领域数据质量影响\"],\"application_scenarios\":[\"文本分类\",\"信息抽取\",\"学术文献语义匹配\"],\"relevance_score\":0.67,\"recommended_use_in_report\":\"背景或相关工作\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\n发表年份：2018\n来源链接：https://arxiv.org/abs/1810.04805\n摘要概括：该工作提出双向 Transformer 预训练模型，通过遮盖词预测学习上下文表示，并将预训练模型迁移到分类、匹配和问答等语言理解任务。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Bidirectional Transformer encoder\",\"research_problem\":\"语言理解任务需要同时利用左右上下文，而单向语言模型表达受限。\",\"core_method\":\"基于 Transformer encoder，使用 masked language modeling 和句间关系任务进行大规模预训练，再对下游任务微调。\",\"key_contributions\":[\"确立预训练加微调的语言理解范式\",\"利用双向上下文提高表示质量\",\"在多个 NLP 基准上显著提升性能\"],\"limitations\":[\"生成能力弱于 decoder-only 模型\",\"预训练和下游任务之间仍存在目标差异\",\"微调效果受领域数据质量影响\"],\"application_scenarios\":[\"文本分类\",\"信息抽取\",\"学术文献语义匹配\"],\"relevance_score\":0.65,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.69}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\n发表年份：2018\n来源链接：https://arxiv.org/abs/1810.04805\n摘要概括：该工作提出双向 Transformer 预训练模型，通过遮盖词预测学习上下文表示，并将预训练模型迁移到分类、匹配和问答等语言理解任务。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Bidirectional Transformer encoder\",\"research_problem\":\"语言理解任务需要同时利用左右上下文，而单向语言模型表达受限。\",\"core_method\":\"基于 Transformer encoder，使用 masked language modeling 和句间关系任务进行大规模预训练，再对下游任务微调。\",\"key_contributions\":[\"确立预训练加微调的语言理解范式\",\"利用双向上下文提高表示质量\",\"在多个 NLP 基准上显著提升性能\"],\"limitations\":[\"生成能力弱于 decoder-only 模型\",\"预训练和下游任务之间仍存在目标差异\",\"微调效果受领域数据质量影响\"],\"application_scenarios\":[\"文本分类\",\"信息抽取\",\"学术文献语义匹配\"],\"relevance_score\":0.68,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.7}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\n发表年份：2018\n来源链接：https://arxiv.org/abs/1810.04805\n摘要概括：该工作提出双向 Transformer 预训练模型，通过遮盖词预测学习上下文表示，并将预训练模型迁移到分类、匹配和问答等语言理解任务。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Bidirectional Transformer encoder\",\"research_problem\":\"语言理解任务需要同时利用左右上下文，而单向语言模型表达受限。\",\"core_method\":\"基于 Transformer encoder，使用 masked language modeling 和句间关系任务进行大规模预训练，再对下游任务微调。\",\"key_contributions\":[\"确立预训练加微调的语言理解范式\",\"利用双向上下文提高表示质量\",\"在多个 NLP 基准上显著提升性能\"],\"limitations\":[\"生成能力弱于 decoder-only 模型\",\"预训练和下游任务之间仍存在目标差异\",\"微调效果受领域数据质量影响\"],\"application_scenarios\":[\"文本分类\",\"信息抽取\",\"学术文献语义匹配\"],\"relevance_score\":0.67,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.74}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Language Models are Few-Shot Learners\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.14165\n摘要概括：该工作展示大规模语言模型可以通过 zero-shot、one-shot 和 few-shot 提示完成多种任务，强调模型规模对上下文学习能力的影响。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Decoder-only large language model\",\"research_problem\":\"传统 NLP 系统通常需要为每个任务收集标注数据并单独微调。\",\"core_method\":\"扩大自回归语言模型规模，通过提示词和少量示例在上下文中完成新任务。\",\"key_contributions\":[\"系统展示 in-context learning 能力\",\"减少任务专用微调依赖\",\"推动通用语言模型成为 Agent 和报告生成模块的基础\"],\"limitations\":[\"训练和推理成本高\",\"容易产生事实性错误\",\"对提示词设计敏感\"],\"application_scenarios\":[\"自动写作\",\"学术报告生成\",\"任务规划\"],\"relevance_score\":0.69,\"recommended_use_in_report\":\"背景或模型选择依据\",\"confidence\":0.78}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Language Models are Few-Shot Learners\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.14165\n摘要概括：该工作展示大规模语言模型可以通过 zero-shot、one-shot 和 few-shot 提示完成多种任务，强调模型规模对上下文学习能力的影响。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Decoder-only large language model\",\"research_problem\":\"传统 NLP 系统通常需要为每个任务收集标注数据并单独微调。\",\"core_method\":\"扩大自回归语言模型规模，通过提示词和少量示例在上下文中完成新任务。\",\"key_contributions\":[\"系统展示 in-context learning 能力\",\"减少任务专用微调依赖\",\"推动通用语言模型成为 Agent 和报告生成模块的基础\"],\"limitations\":[\"训练和推理成本高\",\"容易产生事实性错误\",\"对提示词设计敏感\"],\"application_scenarios\":[\"自动写作\",\"学术报告生成\",\"任务规划\"],\"relevance_score\":0.72,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.89}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Language Models are Few-Shot Learners\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.14165\n摘要概括：该工作展示大规模语言模型可以通过 zero-shot、one-shot 和 few-shot 提示完成多种任务，强调模型规模对上下文学习能力的影响。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Decoder-only large language model\",\"research_problem\":\"传统 NLP 系统通常需要为每个任务收集标注数据并单独微调。\",\"core_method\":\"扩大自回归语言模型规模，通过提示词和少量示例在上下文中完成新任务。\",\"key_contributions\":[\"系统展示 in-context learning 能力\",\"减少任务专用微调依赖\",\"推动通用语言模型成为 Agent 和报告生成模块的基础\"],\"limitations\":[\"训练和推理成本高\",\"容易产生事实性错误\",\"对提示词设计敏感\"],\"application_scenarios\":[\"自动写作\",\"学术报告生成\",\"任务规划\"],\"relevance_score\":0.7,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Language Models are Few-Shot Learners\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.14165\n摘要概括：该工作展示大规模语言模型可以通过 zero-shot、one-shot 和 few-shot 提示完成多种任务，强调模型规模对上下文学习能力的影响。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Decoder-only large language model\",\"research_problem\":\"传统 NLP 系统通常需要为每个任务收集标注数据并单独微调。\",\"core_method\":\"扩大自回归语言模型规模，通过提示词和少量示例在上下文中完成新任务。\",\"key_contributions\":[\"系统展示 in-context learning 能力\",\"减少任务专用微调依赖\",\"推动通用语言模型成为 Agent 和报告生成模块的基础\"],\"limitations\":[\"训练和推理成本高\",\"容易产生事实性错误\",\"对提示词设计敏感\"],\"application_scenarios\":[\"自动写作\",\"学术报告生成\",\"任务规划\"],\"relevance_score\":0.69,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.75}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Language Models are Few-Shot Learners\n发表年份：2020\n来源链接：https://arxiv.org/abs/2005.14165\n摘要概括：该工作展示大规模语言模型可以通过 zero-shot、one-shot 和 few-shot 提示完成多种任务，强调模型规模对上下文学习能力的影响。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Decoder-only large language model\",\"research_problem\":\"传统 NLP 系统通常需要为每个任务收集标注数据并单独微调。\",\"core_method\":\"扩大自回归语言模型规模，通过提示词和少量示例在上下文中完成新任务。\",\"key_contributions\":[\"系统展示 in-context learning 能力\",\"减少任务专用微调依赖\",\"推动通用语言模型成为 Agent 和报告生成模块的基础\"],\"limitations\":[\"训练和推理成本高\",\"容易产生事实性错误\",\"对提示词设计敏感\"],\"application_scenarios\":[\"自动写作\",\"学术报告生成\",\"任务规划\"],\"relevance_score\":0.72,\"recommended_use_in_report\":\"背景或模型选择依据\",\"confidence\":0.85}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Deep Residual Learning for Image Recognition\n发表年份：2015\n来源链接：https://arxiv.org/abs/1512.03385\n摘要概括：该工作提出残差学习框架，用 shortcut connection 缓解深层网络优化困难，成为后续视觉模型和医学图像模型的重要基础结构。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Residual CNN\",\"research_problem\":\"很深的卷积网络容易出现训练退化，层数增加并不必然带来更低误差。\",\"core_method\":\"通过残差连接让网络学习残差映射，使梯度更容易传播并支持非常深的模型训练。\",\"key_contributions\":[\"提出残差连接解决深层网络退化问题\",\"支撑高层视觉特征学习\",\"影响后续 CNN 与 Transformer 结构设计\"],\"limitations\":[\"卷积结构对全局关系建模有限\",\"高分辨率密集预测仍需多尺度设计\",\"缺乏显式长距离依赖建模\"],\"application_scenarios\":[\"图像分类\",\"检测与分割 backbone\",\"医学图像编码器\"],\"relevance_score\":0.6,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.68}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Deep Residual Learning for Image Recognition\n发表年份：2015\n来源链接：https://arxiv.org/abs/1512.03385\n摘要概括：该工作提出残差学习框架，用 shortcut connection 缓解深层网络优化困难，成为后续视觉模型和医学图像模型的重要基础结构。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Residual CNN\",\"research_problem\":\"很深的卷积网络容易出现训练退化，层数增加并不必然带来更低误差。\",\"core_method\":\"通过残差连接让网络学习残差映射，使梯度更容易传播并支持非常深的模型训练。\",\"key_contributions\":[\"提出残差连接解决深层网络退化问题\",\"支撑高层视觉特征学习\",\"影响后续 CNN 与 Transformer 结构设计\"],\"limitations\":[\"卷积结构对全局关系建模有限\",\"高分辨率密集预测仍需多尺度设计\",\"缺乏显式长距离依赖建模\"],\"application_scenarios\":[\"图像分类\",\"检测与分割 backbone\",\"医学图像编码器\"],\"relevance_score\":0.59,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.72}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Deep Residual Learning for Image Recognition\n发表年份：2015\n来源链接：https://arxiv.org/abs/1512.03385\n摘要概括：该工作提出残差学习框架，用 shortcut connection 缓解深层网络优化困难，成为后续视觉模型和医学图像模型的重要基础结构。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Residual CNN\",\"research_problem\":\"很深的卷积网络容易出现训练退化，层数增加并不必然带来更低误差。\",\"core_method\":\"通过残差连接让网络学习残差映射，使梯度更容易传播并支持非常深的模型训练。\",\"key_contributions\":[\"提出残差连接解决深层网络退化问题\",\"支撑高层视觉特征学习\",\"影响后续 CNN 与 Transformer 结构设计\"],\"limitations\":[\"卷积结构对全局关系建模有限\",\"高分辨率密集预测仍需多尺度设计\",\"缺乏显式长距离依赖建模\"],\"application_scenarios\":[\"图像分类\",\"检测与分割 backbone\",\"医学图像编码器\"],\"relevance_score\":0.62,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.73}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Deep Residual Learning for Image Recognition\n发表年份：2015\n来源链接：https://arxiv.org/abs/1512.03385\n摘要概括：该工作提出残差学习框架，用 shortcut connection 缓解深层网络优化困难，成为后续视觉模型和医学图像模型的重要基础结构。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Residual CNN\",\"research_problem\":\"很深的卷积网络容易出现训练退化，层数增加并不必然带来更低误差。\",\"core_method\":\"通过残差连接让网络学习残差映射，使梯度更容易传播并支持非常深的模型训练。\",\"key_contributions\":[\"提出残差连接解决深层网络退化问题\",\"支撑高层视觉特征学习\",\"影响后续 CNN 与 Transformer 结构设计\"],\"limitations\":[\"卷积结构对全局关系建模有限\",\"高分辨率密集预测仍需多尺度设计\",\"缺乏显式长距离依赖建模\"],\"application_scenarios\":[\"图像分类\",\"检测与分割 backbone\",\"医学图像编码器\"],\"relevance_score\":0.6,\"recommended_use_in_report\":\"背景补充或排除\",\"confidence\":0.77}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Deep Residual Learning for Image Recognition\n发表年份：2015\n来源链接：https://arxiv.org/abs/1512.03385\n摘要概括：该工作提出残差学习框架，用 shortcut connection 缓解深层网络优化困难，成为后续视觉模型和医学图像模型的重要基础结构。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Residual CNN\",\"research_problem\":\"很深的卷积网络容易出现训练退化，层数增加并不必然带来更低误差。\",\"core_method\":\"通过残差连接让网络学习残差映射，使梯度更容易传播并支持非常深的模型训练。\",\"key_contributions\":[\"提出残差连接解决深层网络退化问题\",\"支撑高层视觉特征学习\",\"影响后续 CNN 与 Transformer 结构设计\"],\"limitations\":[\"卷积结构对全局关系建模有限\",\"高分辨率密集预测仍需多尺度设计\",\"缺乏显式长距离依赖建模\"],\"application_scenarios\":[\"图像分类\",\"检测与分割 backbone\",\"医学图像编码器\"],\"relevance_score\":0.59,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.69}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：U-Net: Convolutional Networks for Biomedical Image Segmentation\n发表年份：2015\n来源链接：https://arxiv.org/abs/1505.04597\n摘要概括：该工作提出 U-Net 架构，用对称的编码解码路径和跳跃连接完成生物医学图像分割，在小样本场景中具有较强实用性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"CNN encoder-decoder segmentation\",\"research_problem\":\"医学图像标注成本高，分割模型需要在少量数据下保持空间定位能力。\",\"core_method\":\"采用 U 形编码器-解码器结构，并通过 skip connection 融合低层细节和高层语义。\",\"key_contributions\":[\"提出医学图像分割中经典的 U 形结构\",\"通过跳跃连接恢复空间细节\",\"适合标注样本较少的生物医学任务\"],\"limitations\":[\"卷积感受野限制全局上下文建模\",\"跨中心泛化仍有挑战\",\"复杂结构边界可能分割不稳定\"],\"application_scenarios\":[\"器官分割\",\"细胞分割\",\"病灶区域分割\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.87}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：U-Net: Convolutional Networks for Biomedical Image Segmentation\n发表年份：2015\n来源链接：https://arxiv.org/abs/1505.04597\n摘要概括：该工作提出 U-Net 架构，用对称的编码解码路径和跳跃连接完成生物医学图像分割，在小样本场景中具有较强实用性。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"CNN encoder-decoder segmentation\",\"research_problem\":\"医学图像标注成本高，分割模型需要在少量数据下保持空间定位能力。\",\"core_method\":\"采用 U 形编码器-解码器结构，并通过 skip connection 融合低层细节和高层语义。\",\"key_contributions\":[\"提出医学图像分割中经典的 U 形结构\",\"通过跳跃连接恢复空间细节\",\"适合标注样本较少的生物医学任务\"],\"limitations\":[\"卷积感受野限制全局上下文建模\",\"跨中心泛化仍有挑战\",\"复杂结构边界可能分割不稳定\"],\"application_scenarios\":[\"器官分割\",\"细胞分割\",\"病灶区域分割\"],\"relevance_score\":0.91,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：U-Net: Convolutional Networks for Biomedical Image Segmentation\n发表年份：2015\n来源链接：https://arxiv.org/abs/1505.04597\n摘要概括：该工作提出 U-Net 架构，用对称的编码解码路径和跳跃连接完成生物医学图像分割，在小样本场景中具有较强实用性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"CNN encoder-decoder segmentation\",\"research_problem\":\"医学图像标注成本高，分割模型需要在少量数据下保持空间定位能力。\",\"core_method\":\"采用 U 形编码器-解码器结构，并通过 skip connection 融合低层细节和高层语义。\",\"key_contributions\":[\"提出医学图像分割中经典的 U 形结构\",\"通过跳跃连接恢复空间细节\",\"适合标注样本较少的生物医学任务\"],\"limitations\":[\"卷积感受野限制全局上下文建模\",\"跨中心泛化仍有挑战\",\"复杂结构边界可能分割不稳定\"],\"application_scenarios\":[\"器官分割\",\"细胞分割\",\"病灶区域分割\"],\"relevance_score\":0.95,\"recommended_use_in_report\":\"代表性基础工作\",\"confidence\":0.93}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：U-Net: Convolutional Networks for Biomedical Image Segmentation\n发表年份：2015\n来源链接：https://arxiv.org/abs/1505.04597\n摘要概括：该工作提出 U-Net 架构，用对称的编码解码路径和跳跃连接完成生物医学图像分割，在小样本场景中具有较强实用性。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"CNN encoder-decoder segmentation\",\"research_problem\":\"医学图像标注成本高，分割模型需要在少量数据下保持空间定位能力。\",\"core_method\":\"采用 U 形编码器-解码器结构，并通过 skip connection 融合低层细节和高层语义。\",\"key_contributions\":[\"提出医学图像分割中经典的 U 形结构\",\"通过跳跃连接恢复空间细节\",\"适合标注样本较少的生物医学任务\"],\"limitations\":[\"卷积感受野限制全局上下文建模\",\"跨中心泛化仍有挑战\",\"复杂结构边界可能分割不稳定\"],\"application_scenarios\":[\"器官分割\",\"细胞分割\",\"病灶区域分割\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.93}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：U-Net: Convolutional Networks for Biomedical Image Segmentation\n发表年份：2015\n来源链接：https://arxiv.org/abs/1505.04597\n摘要概括：该工作提出 U-Net 架构，用对称的编码解码路径和跳跃连接完成生物医学图像分割，在小样本场景中具有较强实用性。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"CNN encoder-decoder segmentation\",\"research_problem\":\"医学图像标注成本高，分割模型需要在少量数据下保持空间定位能力。\",\"core_method\":\"采用 U 形编码器-解码器结构，并通过 skip connection 融合低层细节和高层语义。\",\"key_contributions\":[\"提出医学图像分割中经典的 U 形结构\",\"通过跳跃连接恢复空间细节\",\"适合标注样本较少的生物医学任务\"],\"limitations\":[\"卷积感受野限制全局上下文建模\",\"跨中心泛化仍有挑战\",\"复杂结构边界可能分割不稳定\"],\"application_scenarios\":[\"器官分割\",\"细胞分割\",\"病灶区域分割\"],\"relevance_score\":0.91,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\n发表年份：2020\n来源链接：https://arxiv.org/abs/2010.11929\n摘要概括：该工作将图像划分为固定大小 patch，并像处理词序列一样使用 Transformer 建模，在大规模预训练条件下取得强性能。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Pure Vision Transformer\",\"research_problem\":\"计算机视觉长期依赖卷积归纳偏置，Transformer 是否能直接处理图像仍不明确。\",\"core_method\":\"将图像切分为 patch token，输入标准 Transformer encoder，通过 class token 完成图像分类。\",\"key_contributions\":[\"证明纯 Transformer 可用于视觉识别\",\"引入 patch token 化的图像表示方式\",\"推动视觉模型从 CNN 向全局注意力架构演进\"],\"limitations\":[\"依赖大规模数据预训练\",\"小数据场景缺少局部归纳偏置\",\"高分辨率图像下计算成本较高\"],\"application_scenarios\":[\"图像分类\",\"医学影像特征提取\",\"视觉基础模型\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.89}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\n发表年份：2020\n来源链接：https://arxiv.org/abs/2010.11929\n摘要概括：该工作将图像划分为固定大小 patch，并像处理词序列一样使用 Transformer 建模，在大规模预训练条件下取得强性能。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Pure Vision Transformer\",\"research_problem\":\"计算机视觉长期依赖卷积归纳偏置，Transformer 是否能直接处理图像仍不明确。\",\"core_method\":\"将图像切分为 patch token，输入标准 Transformer encoder，通过 class token 完成图像分类。\",\"key_contributions\":[\"证明纯 Transformer 可用于视觉识别\",\"引入 patch token 化的图像表示方式\",\"推动视觉模型从 CNN 向全局注意力架构演进\"],\"limitations\":[\"依赖大规模数据预训练\",\"小数据场景缺少局部归纳偏置\",\"高分辨率图像下计算成本较高\"],\"application_scenarios\":[\"图像分类\",\"医学影像特征提取\",\"视觉基础模型\"],\"relevance_score\":0.95,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.89}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\n发表年份：2020\n来源链接：https://arxiv.org/abs/2010.11929\n摘要概括：该工作将图像划分为固定大小 patch，并像处理词序列一样使用 Transformer 建模，在大规模预训练条件下取得强性能。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Pure Vision Transformer\",\"research_problem\":\"计算机视觉长期依赖卷积归纳偏置，Transformer 是否能直接处理图像仍不明确。\",\"core_method\":\"将图像切分为 patch token，输入标准 Transformer encoder，通过 class token 完成图像分类。\",\"key_contributions\":[\"证明纯 Transformer 可用于视觉识别\",\"引入 patch token 化的图像表示方式\",\"推动视觉模型从 CNN 向全局注意力架构演进\"],\"limitations\":[\"依赖大规模数据预训练\",\"小数据场景缺少局部归纳偏置\",\"高分辨率图像下计算成本较高\"],\"application_scenarios\":[\"图像分类\",\"医学影像特征提取\",\"视觉基础模型\"],\"relevance_score\":0.93,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\n发表年份：2020\n来源链接：https://arxiv.org/abs/2010.11929\n摘要概括：该工作将图像划分为固定大小 patch，并像处理词序列一样使用 Transformer 建模，在大规模预训练条件下取得强性能。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Pure Vision Transformer\",\"research_problem\":\"计算机视觉长期依赖卷积归纳偏置，Transformer 是否能直接处理图像仍不明确。\",\"core_method\":\"将图像切分为 patch token，输入标准 Transformer encoder，通过 class token 完成图像分类。\",\"key_contributions\":[\"证明纯 Transformer 可用于视觉识别\",\"引入 patch token 化的图像表示方式\",\"推动视觉模型从 CNN 向全局注意力架构演进\"],\"limitations\":[\"依赖大规模数据预训练\",\"小数据场景缺少局部归纳偏置\",\"高分辨率图像下计算成本较高\"],\"application_scenarios\":[\"图像分类\",\"医学影像特征提取\",\"视觉基础模型\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.95}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\n发表年份：2020\n来源链接：https://arxiv.org/abs/2010.11929\n摘要概括：该工作将图像划分为固定大小 patch，并像处理词序列一样使用 Transformer 建模，在大规模预训练条件下取得强性能。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Pure Vision Transformer\",\"research_problem\":\"计算机视觉长期依赖卷积归纳偏置，Transformer 是否能直接处理图像仍不明确。\",\"core_method\":\"将图像切分为 patch token，输入标准 Transformer encoder，通过 class token 完成图像分类。\",\"key_contributions\":[\"证明纯 Transformer 可用于视觉识别\",\"引入 patch token 化的图像表示方式\",\"推动视觉模型从 CNN 向全局注意力架构演进\"],\"limitations\":[\"依赖大规模数据预训练\",\"小数据场景缺少局部归纳偏置\",\"高分辨率图像下计算成本较高\"],\"application_scenarios\":[\"图像分类\",\"医学影像特征提取\",\"视觉基础模型\"],\"relevance_score\":0.95,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.85}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2102.04306\n摘要概括：该工作把 Transformer 引入医学图像分割编码器，在保留 U-Net 空间恢复能力的同时增强全局上下文表达。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"CNN-Transformer hybrid U-Net\",\"research_problem\":\"U-Net 擅长局部细节，但对长距离依赖和全局上下文建模不足。\",\"core_method\":\"将 CNN 特征嵌入 Transformer 编码器，再结合 U-Net 解码器和跳跃连接完成医学图像分割。\",\"key_contributions\":[\"证明 Transformer 可作为医学分割强编码器\",\"融合 CNN 局部特征与 Transformer 全局建模\",\"为后续 Transformer-U-Net 系列提供范式\"],\"limitations\":[\"模型复杂度高于普通 U-Net\",\"对训练数据和预训练权重较敏感\",\"二维切片建模可能忽略三维体数据连续性\"],\"application_scenarios\":[\"腹部多器官分割\",\"CT/MRI 分割\",\"医学图像语义分割\"],\"relevance_score\":0.96,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2102.04306\n摘要概括：该工作把 Transformer 引入医学图像分割编码器，在保留 U-Net 空间恢复能力的同时增强全局上下文表达。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"CNN-Transformer hybrid U-Net\",\"research_problem\":\"U-Net 擅长局部细节，但对长距离依赖和全局上下文建模不足。\",\"core_method\":\"将 CNN 特征嵌入 Transformer 编码器，再结合 U-Net 解码器和跳跃连接完成医学图像分割。\",\"key_contributions\":[\"证明 Transformer 可作为医学分割强编码器\",\"融合 CNN 局部特征与 Transformer 全局建模\",\"为后续 Transformer-U-Net 系列提供范式\"],\"limitations\":[\"模型复杂度高于普通 U-Net\",\"对训练数据和预训练权重较敏感\",\"二维切片建模可能忽略三维体数据连续性\"],\"application_scenarios\":[\"腹部多器官分割\",\"CT/MRI 分割\",\"医学图像语义分割\"],\"relevance_score\":0.95,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.91}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2102.04306\n摘要概括：该工作把 Transformer 引入医学图像分割编码器，在保留 U-Net 空间恢复能力的同时增强全局上下文表达。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"CNN-Transformer hybrid U-Net\",\"research_problem\":\"U-Net 擅长局部细节，但对长距离依赖和全局上下文建模不足。\",\"core_method\":\"将 CNN 特征嵌入 Transformer 编码器，再结合 U-Net 解码器和跳跃连接完成医学图像分割。\",\"key_contributions\":[\"证明 Transformer 可作为医学分割强编码器\",\"融合 CNN 局部特征与 Transformer 全局建模\",\"为后续 Transformer-U-Net 系列提供范式\"],\"limitations\":[\"模型复杂度高于普通 U-Net\",\"对训练数据和预训练权重较敏感\",\"二维切片建模可能忽略三维体数据连续性\"],\"application_scenarios\":[\"腹部多器官分割\",\"CT/MRI 分割\",\"医学图像语义分割\"],\"relevance_score\":1,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.91}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2102.04306\n摘要概括：该工作把 Transformer 引入医学图像分割编码器，在保留 U-Net 空间恢复能力的同时增强全局上下文表达。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"CNN-Transformer hybrid U-Net\",\"research_problem\":\"U-Net 擅长局部细节，但对长距离依赖和全局上下文建模不足。\",\"core_method\":\"将 CNN 特征嵌入 Transformer 编码器，再结合 U-Net 解码器和跳跃连接完成医学图像分割。\",\"key_contributions\":[\"证明 Transformer 可作为医学分割强编码器\",\"融合 CNN 局部特征与 Transformer 全局建模\",\"为后续 Transformer-U-Net 系列提供范式\"],\"limitations\":[\"模型复杂度高于普通 U-Net\",\"对训练数据和预训练权重较敏感\",\"二维切片建模可能忽略三维体数据连续性\"],\"application_scenarios\":[\"腹部多器官分割\",\"CT/MRI 分割\",\"医学图像语义分割\"],\"relevance_score\":0.96,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2102.04306\n摘要概括：该工作把 Transformer 引入医学图像分割编码器，在保留 U-Net 空间恢复能力的同时增强全局上下文表达。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"CNN-Transformer hybrid U-Net\",\"research_problem\":\"U-Net 擅长局部细节，但对长距离依赖和全局上下文建模不足。\",\"core_method\":\"将 CNN 特征嵌入 Transformer 编码器，再结合 U-Net 解码器和跳跃连接完成医学图像分割。\",\"key_contributions\":[\"证明 Transformer 可作为医学分割强编码器\",\"融合 CNN 局部特征与 Transformer 全局建模\",\"为后续 Transformer-U-Net 系列提供范式\"],\"limitations\":[\"模型复杂度高于普通 U-Net\",\"对训练数据和预训练权重较敏感\",\"二维切片建模可能忽略三维体数据连续性\"],\"application_scenarios\":[\"腹部多器官分割\",\"CT/MRI 分割\",\"医学图像语义分割\"],\"relevance_score\":0.95,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.87}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Swin Transformer: Hierarchical Vision Transformer using Shifted Windows\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.14030\n摘要概括：该工作提出层次化 Swin Transformer，用窗口注意力降低复杂度，并支持检测、分割等密集预测任务。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Hierarchical window attention backbone\",\"research_problem\":\"原始 ViT 处理高分辨率图像成本高，且缺少多尺度层次特征。\",\"core_method\":\"在局部窗口内计算注意力，并通过 shifted windows 跨窗口交互，形成层次化视觉 backbone。\",\"key_contributions\":[\"提出 shifted window attention\",\"构建适合密集预测的层次化 Transformer backbone\",\"在检测和分割任务中表现稳定\"],\"limitations\":[\"全局关系需要多层间接传播\",\"窗口大小等超参数影响较大\",\"仍可能高于轻量 CNN 的部署成本\"],\"application_scenarios\":[\"目标检测\",\"语义分割\",\"医学图像分割 backbone\"],\"relevance_score\":0.94,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.87}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Swin Transformer: Hierarchical Vision Transformer using Shifted Windows\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.14030\n摘要概括：该工作提出层次化 Swin Transformer，用窗口注意力降低复杂度，并支持检测、分割等密集预测任务。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Hierarchical window attention backbone\",\"research_problem\":\"原始 ViT 处理高分辨率图像成本高，且缺少多尺度层次特征。\",\"core_method\":\"在局部窗口内计算注意力，并通过 shifted windows 跨窗口交互，形成层次化视觉 backbone。\",\"key_contributions\":[\"提出 shifted window attention\",\"构建适合密集预测的层次化 Transformer backbone\",\"在检测和分割任务中表现稳定\"],\"limitations\":[\"全局关系需要多层间接传播\",\"窗口大小等超参数影响较大\",\"仍可能高于轻量 CNN 的部署成本\"],\"application_scenarios\":[\"目标检测\",\"语义分割\",\"医学图像分割 backbone\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Swin Transformer: Hierarchical Vision Transformer using Shifted Windows\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.14030\n摘要概括：该工作提出层次化 Swin Transformer，用窗口注意力降低复杂度，并支持检测、分割等密集预测任务。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Hierarchical window attention backbone\",\"research_problem\":\"原始 ViT 处理高分辨率图像成本高，且缺少多尺度层次特征。\",\"core_method\":\"在局部窗口内计算注意力，并通过 shifted windows 跨窗口交互，形成层次化视觉 backbone。\",\"key_contributions\":[\"提出 shifted window attention\",\"构建适合密集预测的层次化 Transformer backbone\",\"在检测和分割任务中表现稳定\"],\"limitations\":[\"全局关系需要多层间接传播\",\"窗口大小等超参数影响较大\",\"仍可能高于轻量 CNN 的部署成本\"],\"application_scenarios\":[\"目标检测\",\"语义分割\",\"医学图像分割 backbone\"],\"relevance_score\":0.91,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.93}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Swin Transformer: Hierarchical Vision Transformer using Shifted Windows\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.14030\n摘要概括：该工作提出层次化 Swin Transformer，用窗口注意力降低复杂度，并支持检测、分割等密集预测任务。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Hierarchical window attention backbone\",\"research_problem\":\"原始 ViT 处理高分辨率图像成本高，且缺少多尺度层次特征。\",\"core_method\":\"在局部窗口内计算注意力，并通过 shifted windows 跨窗口交互，形成层次化视觉 backbone。\",\"key_contributions\":[\"提出 shifted window attention\",\"构建适合密集预测的层次化 Transformer backbone\",\"在检测和分割任务中表现稳定\"],\"limitations\":[\"全局关系需要多层间接传播\",\"窗口大小等超参数影响较大\",\"仍可能高于轻量 CNN 的部署成本\"],\"application_scenarios\":[\"目标检测\",\"语义分割\",\"医学图像分割 backbone\"],\"relevance_score\":0.94,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.93}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Swin Transformer: Hierarchical Vision Transformer using Shifted Windows\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.14030\n摘要概括：该工作提出层次化 Swin Transformer，用窗口注意力降低复杂度，并支持检测、分割等密集预测任务。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Hierarchical window attention backbone\",\"research_problem\":\"原始 ViT 处理高分辨率图像成本高，且缺少多尺度层次特征。\",\"core_method\":\"在局部窗口内计算注意力，并通过 shifted windows 跨窗口交互，形成层次化视觉 backbone。\",\"key_contributions\":[\"提出 shifted window attention\",\"构建适合密集预测的层次化 Transformer backbone\",\"在检测和分割任务中表现稳定\"],\"limitations\":[\"全局关系需要多层间接传播\",\"窗口大小等超参数影响较大\",\"仍可能高于轻量 CNN 的部署成本\"],\"application_scenarios\":[\"目标检测\",\"语义分割\",\"医学图像分割 backbone\"],\"relevance_score\":0.92,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2105.05537\n摘要概括：该工作提出纯 Transformer 风格的 U 形分割架构，将 Swin 的层次化窗口注意力用于医学图像分割。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Pure Transformer U-Net\",\"research_problem\":\"医学图像分割需要同时具备多尺度表达、全局上下文和精细空间恢复能力。\",\"core_method\":\"用 Swin Transformer block 构建类似 U-Net 的编码器-解码器，并通过 patch expanding 恢复分辨率。\",\"key_contributions\":[\"将 Swin Transformer 深度融入 U-Net 架构\",\"提供纯 Transformer 医学分割路线\",\"兼顾层次化特征和空间恢复\"],\"limitations\":[\"训练数据较少时可能不如强 CNN 基线稳定\",\"计算和调参成本较高\",\"小器官边界仍可能受限\"],\"application_scenarios\":[\"多器官分割\",\"医学语义分割\",\"Transformer-based U-Net 对比实验\"],\"relevance_score\":0.96,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.89}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2105.05537\n摘要概括：该工作提出纯 Transformer 风格的 U 形分割架构，将 Swin 的层次化窗口注意力用于医学图像分割。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Pure Transformer U-Net\",\"research_problem\":\"医学图像分割需要同时具备多尺度表达、全局上下文和精细空间恢复能力。\",\"core_method\":\"用 Swin Transformer block 构建类似 U-Net 的编码器-解码器，并通过 patch expanding 恢复分辨率。\",\"key_contributions\":[\"将 Swin Transformer 深度融入 U-Net 架构\",\"提供纯 Transformer 医学分割路线\",\"兼顾层次化特征和空间恢复\"],\"limitations\":[\"训练数据较少时可能不如强 CNN 基线稳定\",\"计算和调参成本较高\",\"小器官边界仍可能受限\"],\"application_scenarios\":[\"多器官分割\",\"医学语义分割\",\"Transformer-based U-Net 对比实验\"],\"relevance_score\":0.99,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.89}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2105.05537\n摘要概括：该工作提出纯 Transformer 风格的 U 形分割架构，将 Swin 的层次化窗口注意力用于医学图像分割。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Pure Transformer U-Net\",\"research_problem\":\"医学图像分割需要同时具备多尺度表达、全局上下文和精细空间恢复能力。\",\"core_method\":\"用 Swin Transformer block 构建类似 U-Net 的编码器-解码器，并通过 patch expanding 恢复分辨率。\",\"key_contributions\":[\"将 Swin Transformer 深度融入 U-Net 架构\",\"提供纯 Transformer 医学分割路线\",\"兼顾层次化特征和空间恢复\"],\"limitations\":[\"训练数据较少时可能不如强 CNN 基线稳定\",\"计算和调参成本较高\",\"小器官边界仍可能受限\"],\"application_scenarios\":[\"多器官分割\",\"医学语义分割\",\"Transformer-based U-Net 对比实验\"],\"relevance_score\":1,\"recommended_use_in_report\":\"核心代表工作\",\"confidence\":0.92}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2105.05537\n摘要概括：该工作提出纯 Transformer 风格的 U 形分割架构，将 Swin 的层次化窗口注意力用于医学图像分割。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Pure Transformer U-Net\",\"research_problem\":\"医学图像分割需要同时具备多尺度表达、全局上下文和精细空间恢复能力。\",\"core_method\":\"用 Swin Transformer block 构建类似 U-Net 的编码器-解码器，并通过 patch expanding 恢复分辨率。\",\"key_contributions\":[\"将 Swin Transformer 深度融入 U-Net 架构\",\"提供纯 Transformer 医学分割路线\",\"兼顾层次化特征和空间恢复\"],\"limitations\":[\"训练数据较少时可能不如强 CNN 基线稳定\",\"计算和调参成本较高\",\"小器官边界仍可能受限\"],\"application_scenarios\":[\"多器官分割\",\"医学语义分割\",\"Transformer-based U-Net 对比实验\"],\"relevance_score\":0.96,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.95}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2105.05537\n摘要概括：该工作提出纯 Transformer 风格的 U 形分割架构，将 Swin 的层次化窗口注意力用于医学图像分割。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Pure Transformer U-Net\",\"research_problem\":\"医学图像分割需要同时具备多尺度表达、全局上下文和精细空间恢复能力。\",\"core_method\":\"用 Swin Transformer block 构建类似 U-Net 的编码器-解码器，并通过 patch expanding 恢复分辨率。\",\"key_contributions\":[\"将 Swin Transformer 深度融入 U-Net 架构\",\"提供纯 Transformer 医学分割路线\",\"兼顾层次化特征和空间恢复\"],\"limitations\":[\"训练数据较少时可能不如强 CNN 基线稳定\",\"计算和调参成本较高\",\"小器官边界仍可能受限\"],\"application_scenarios\":[\"多器官分割\",\"医学语义分割\",\"Transformer-based U-Net 对比实验\"],\"relevance_score\":0.99,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.85}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：UNETR: Transformers for 3D Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.10504\n摘要概括：该工作探索 Transformer 在三维医学图像分割中的应用，用全局序列建模增强器官和病灶的体数据表示。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Transformer encoder for 3D segmentation\",\"research_problem\":\"三维医学体数据需要同时利用体素级空间结构和长距离依赖。\",\"core_method\":\"将 3D volume 切分为 patch token，使用 Transformer 编码器建模全局信息，并连接 CNN 解码器恢复体素分割。\",\"key_contributions\":[\"将 Transformer 编码器用于 3D 医学分割\",\"建模长距离体素依赖\",\"推动 volumetric segmentation 的 Transformer 路线\"],\"limitations\":[\"三维 token 数量导致显存压力较大\",\"对高质量三维标注依赖明显\",\"训练成本高于二维方法\"],\"application_scenarios\":[\"CT 器官分割\",\"MRI 体数据分割\",\"三维医学影像分析\"],\"relevance_score\":0.94,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.88}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：UNETR: Transformers for 3D Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.10504\n摘要概括：该工作探索 Transformer 在三维医学图像分割中的应用，用全局序列建模增强器官和病灶的体数据表示。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Transformer encoder for 3D segmentation\",\"research_problem\":\"三维医学体数据需要同时利用体素级空间结构和长距离依赖。\",\"core_method\":\"将 3D volume 切分为 patch token，使用 Transformer 编码器建模全局信息，并连接 CNN 解码器恢复体素分割。\",\"key_contributions\":[\"将 Transformer 编码器用于 3D 医学分割\",\"建模长距离体素依赖\",\"推动 volumetric segmentation 的 Transformer 路线\"],\"limitations\":[\"三维 token 数量导致显存压力较大\",\"对高质量三维标注依赖明显\",\"训练成本高于二维方法\"],\"application_scenarios\":[\"CT 器官分割\",\"MRI 体数据分割\",\"三维医学影像分析\"],\"relevance_score\":0.93,\"recommended_use_in_report\":\"代表性工作\",\"confidence\":0.91}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：UNETR: Transformers for 3D Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.10504\n摘要概括：该工作探索 Transformer 在三维医学图像分割中的应用，用全局序列建模增强器官和病灶的体数据表示。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Transformer encoder for 3D segmentation\",\"research_problem\":\"三维医学体数据需要同时利用体素级空间结构和长距离依赖。\",\"core_method\":\"将 3D volume 切分为 patch token，使用 Transformer 编码器建模全局信息，并连接 CNN 解码器恢复体素分割。\",\"key_contributions\":[\"将 Transformer 编码器用于 3D 医学分割\",\"建模长距离体素依赖\",\"推动 volumetric segmentation 的 Transformer 路线\"],\"limitations\":[\"三维 token 数量导致显存压力较大\",\"对高质量三维标注依赖明显\",\"训练成本高于二维方法\"],\"application_scenarios\":[\"CT 器官分割\",\"MRI 体数据分割\",\"三维医学影像分析\"],\"relevance_score\":1,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.91}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：UNETR: Transformers for 3D Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.10504\n摘要概括：该工作探索 Transformer 在三维医学图像分割中的应用，用全局序列建模增强器官和病灶的体数据表示。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Transformer encoder for 3D segmentation\",\"research_problem\":\"三维医学体数据需要同时利用体素级空间结构和长距离依赖。\",\"core_method\":\"将 3D volume 切分为 patch token，使用 Transformer 编码器建模全局信息，并连接 CNN 解码器恢复体素分割。\",\"key_contributions\":[\"将 Transformer 编码器用于 3D 医学分割\",\"建模长距离体素依赖\",\"推动 volumetric segmentation 的 Transformer 路线\"],\"limitations\":[\"三维 token 数量导致显存压力较大\",\"对高质量三维标注依赖明显\",\"训练成本高于二维方法\"],\"application_scenarios\":[\"CT 器官分割\",\"MRI 体数据分割\",\"三维医学影像分析\"],\"relevance_score\":0.94,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.94}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：UNETR: Transformers for 3D Medical Image Segmentation\n发表年份：2021\n来源链接：https://arxiv.org/abs/2103.10504\n摘要概括：该工作探索 Transformer 在三维医学图像分割中的应用，用全局序列建模增强器官和病灶的体数据表示。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Transformer encoder for 3D segmentation\",\"research_problem\":\"三维医学体数据需要同时利用体素级空间结构和长距离依赖。\",\"core_method\":\"将 3D volume 切分为 patch token，使用 Transformer 编码器建模全局信息，并连接 CNN 解码器恢复体素分割。\",\"key_contributions\":[\"将 Transformer 编码器用于 3D 医学分割\",\"建模长距离体素依赖\",\"推动 volumetric segmentation 的 Transformer 路线\"],\"limitations\":[\"三维 token 数量导致显存压力较大\",\"对高质量三维标注依赖明显\",\"训练成本高于二维方法\"],\"application_scenarios\":[\"CT 器官分割\",\"MRI 体数据分割\",\"三维医学影像分析\"],\"relevance_score\":0.93,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.87}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41592-020-01008-z\n摘要概括：该工作提出自配置医学分割框架，强调工程策略和任务适配的重要性，常被用作医学分割方法比较的强基线。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Self-configuring U-Net framework\",\"research_problem\":\"医学分割任务差异很大，手工配置网络、预处理和训练策略成本高。\",\"core_method\":\"根据数据集特征自动配置预处理、网络结构、训练计划和后处理，形成强基线系统。\",\"key_contributions\":[\"提供强大的自动配置医学分割基线\",\"系统化处理预处理、训练和后处理\",\"提醒新方法需与强工程基线公平比较\"],\"limitations\":[\"核心仍基于 U-Net 范式\",\"创新点偏工程整合而非新模型结构\",\"高性能依赖完整训练流程\"],\"application_scenarios\":[\"医学图像分割基线\",\"多任务自动配置\",\"新模型公平对比\"],\"relevance_score\":0.86,\"recommended_use_in_report\":\"强基线对比\",\"confidence\":0.87}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：大模型工具调用与学术搜索自动化\n论文标题：nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41592-020-01008-z\n摘要概括：该工作提出自配置医学分割框架，强调工程策略和任务适配的重要性，常被用作医学分割方法比较的强基线。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Self-configuring U-Net framework\",\"research_problem\":\"医学分割任务差异很大，手工配置网络、预处理和训练策略成本高。\",\"core_method\":\"根据数据集特征自动配置预处理、网络结构、训练计划和后处理，形成强基线系统。\",\"key_contributions\":[\"提供强大的自动配置医学分割基线\",\"系统化处理预处理、训练和后处理\",\"提醒新方法需与强工程基线公平比较\"],\"limitations\":[\"核心仍基于 U-Net 范式\",\"创新点偏工程整合而非新模型结构\",\"高性能依赖完整训练流程\"],\"application_scenarios\":[\"医学图像分割基线\",\"多任务自动配置\",\"新模型公平对比\"],\"relevance_score\":0.84,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.9}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Vision Transformer 在医学图像分割中的应用\n论文标题：nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41592-020-01008-z\n摘要概括：该工作提出自配置医学分割框架，强调工程策略和任务适配的重要性，常被用作医学分割方法比较的强基线。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Self-configuring U-Net framework\",\"research_problem\":\"医学分割任务差异很大，手工配置网络、预处理和训练策略成本高。\",\"core_method\":\"根据数据集特征自动配置预处理、网络结构、训练计划和后处理，形成强基线系统。\",\"key_contributions\":[\"提供强大的自动配置医学分割基线\",\"系统化处理预处理、训练和后处理\",\"提醒新方法需与强工程基线公平比较\"],\"limitations\":[\"核心仍基于 U-Net 范式\",\"创新点偏工程整合而非新模型结构\",\"高性能依赖完整训练流程\"],\"application_scenarios\":[\"医学图像分割基线\",\"多任务自动配置\",\"新模型公平对比\"],\"relevance_score\":0.89,\"recommended_use_in_report\":\"代表性工作章节\",\"confidence\":0.93}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：RAG 增强的论文分析 Agent\n论文标题：nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41592-020-01008-z\n摘要概括：该工作提出自配置医学分割框架，强调工程策略和任务适配的重要性，常被用作医学分割方法比较的强基线。\n补充要求：请优先关注该论文对系统技术路线或模型选择的参考价值。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Self-configuring U-Net framework\",\"research_problem\":\"医学分割任务差异很大，手工配置网络、预处理和训练策略成本高。\",\"core_method\":\"根据数据集特征自动配置预处理、网络结构、训练计划和后处理，形成强基线系统。\",\"key_contributions\":[\"提供强大的自动配置医学分割基线\",\"系统化处理预处理、训练和后处理\",\"提醒新方法需与强工程基线公平比较\"],\"limitations\":[\"核心仍基于 U-Net 范式\",\"创新点偏工程整合而非新模型结构\",\"高性能依赖完整训练流程\"],\"application_scenarios\":[\"医学图像分割基线\",\"多任务自动配置\",\"新模型公平对比\"],\"relevance_score\":0.86,\"recommended_use_in_report\":\"技术背景章节\",\"confidence\":0.93}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：本地 Qwen2.5 模型用于论文结构化分析\n论文标题：nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation\n发表年份：2021\n来源链接：https://www.nature.com/articles/s41592-020-01008-z\n摘要概括：该工作提出自配置医学分割框架，强调工程策略和任务适配的重要性，常被用作医学分割方法比较的强基线。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Self-configuring U-Net framework\",\"research_problem\":\"医学分割任务差异很大，手工配置网络、预处理和训练策略成本高。\",\"core_method\":\"根据数据集特征自动配置预处理、网络结构、训练计划和后处理，形成强基线系统。\",\"key_contributions\":[\"提供强大的自动配置医学分割基线\",\"系统化处理预处理、训练和后处理\",\"提醒新方法需与强工程基线公平比较\"],\"limitations\":[\"核心仍基于 U-Net 范式\",\"创新点偏工程整合而非新模型结构\",\"高性能依赖完整训练流程\"],\"application_scenarios\":[\"医学图像分割基线\",\"多任务自动配置\",\"新模型公平对比\"],\"relevance_score\":0.84,\"recommended_use_in_report\":\"强基线对比\",\"confidence\":0.86}"
+  },
+  {
+    "instruction": "请从调研报告写作角度重新分析该论文，输出严格 JSON。需要判断它更适合作为技术背景、代表性工作、方法对比还是未来方向材料。",
+    "input": "研究主题：Multi-Agent 学术文献调研系统\n论文标题：Segment Anything\n发表年份：2023\n来源链接：https://arxiv.org/abs/2304.02643\n摘要概括：该工作提出可提示的通用分割基础模型，通过大规模数据和提示机制实现零样本或少样本分割迁移。\n补充要求：请优先关注该论文能否放入调研报告的代表性工作章节。\n变体要求：请不要复述摘要原文，而要用适合 Analysis Agent 的结构化字段输出。",
+    "output": "{\"method_category\":\"Promptable segmentation foundation model\",\"research_problem\":\"传统分割模型通常面向固定类别和数据集，难以泛化到开放场景。\",\"core_method\":\"构建大规模分割数据和可提示的分割模型，支持点、框、掩码等提示输入。\",\"key_contributions\":[\"提出 promptable segmentation 范式\",\"构建大规模分割数据引擎\",\"提升开放场景分割泛化能力\"],\"limitations\":[\"专业医学图像中可能需要领域适配\",\"对小病灶和模糊边界不一定稳定\",\"模型规模和部署成本较高\"],\"application_scenarios\":[\"交互式分割\",\"医学图像半自动标注\",\"开放词表视觉任务\"],\"relevance_score\":0.79,\"recommended_use_in_report\":\"方法对比章节\",\"confidence\":0.89}"
+  }
+]

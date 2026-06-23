@@ -1,0 +1,32 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# macOS and editor metadata
+.DS_Store
+**/.DS_Store
+.vscode/
+.idea/
+
+# Python caches and local environments
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+.venv/
+venv/
+
+# Generated model weights and training checkpoints
+qwen2.5-1.5b_paper_analysis_merged/*.safetensors
+lora_training/checkpoint-*/
+lora_training/*.safetensors
+lora_training/*.pt
+lora_training/*.bin
+
+# Temporary backup used while vendoring the nested LLaMA-Factory checkout
+.LLaMA-Factory.git-backup/

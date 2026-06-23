@@ -1,0 +1,532 @@
+[INFO|2026-06-18 11:55:07] configuration_utils.py:769 >> loading configuration file /root/autodl-tmp/qwen2.5-1.5b_instruct/config.json
+[INFO|2026-06-18 11:55:07] configuration_utils.py:847 >> Model config Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 1536,
+  "initializer_range": 0.02,
+  "intermediate_size": 8960,
+  "layer_types": [
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 32768,
+  "max_window_layers": 21,
+  "model_type": "qwen2",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 2,
+  "pad_token_id": null,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.6.0",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 151936
+}
+
+[INFO|2026-06-18 11:55:08] configuration_utils.py:769 >> loading configuration file /root/autodl-tmp/qwen2.5-1.5b_instruct/config.json
+[INFO|2026-06-18 11:55:08] configuration_utils.py:847 >> Model config Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 1536,
+  "initializer_range": 0.02,
+  "intermediate_size": 8960,
+  "layer_types": [
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 32768,
+  "max_window_layers": 21,
+  "model_type": "qwen2",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 2,
+  "pad_token_id": null,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.6.0",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 151936
+}
+
+[INFO|2026-06-18 11:55:08] configuration_utils.py:769 >> loading configuration file /root/autodl-tmp/qwen2.5-1.5b_instruct/config.json
+[INFO|2026-06-18 11:55:08] configuration_utils.py:847 >> Model config Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 1536,
+  "initializer_range": 0.02,
+  "intermediate_size": 8960,
+  "layer_types": [
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 32768,
+  "max_window_layers": 21,
+  "model_type": "qwen2",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 2,
+  "pad_token_id": null,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.6.0",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 151936
+}
+
+[INFO|2026-06-18 11:55:08] logging.py:144 >> Loading dataset data_analysis.json...
+[INFO|2026-06-18 11:55:11] configuration_utils.py:769 >> loading configuration file /root/autodl-tmp/qwen2.5-1.5b_instruct/config.json
+[INFO|2026-06-18 11:55:11] configuration_utils.py:847 >> Model config Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 1536,
+  "initializer_range": 0.02,
+  "intermediate_size": 8960,
+  "layer_types": [
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 32768,
+  "max_window_layers": 21,
+  "model_type": "qwen2",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 2,
+  "pad_token_id": null,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.6.0",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 151936
+}
+
+[INFO|2026-06-18 11:55:11] logging.py:144 >> KV cache is disabled during training.
+[INFO|2026-06-18 11:55:11] modeling_utils.py:748 >> loading weights file /root/autodl-tmp/qwen2.5-1.5b_instruct/model.safetensors
+[INFO|2026-06-18 11:55:11] modeling_utils.py:821 >> Will use dtype=torch.bfloat16 as defined in model's config object
+[INFO|2026-06-18 11:55:11] configuration_utils.py:1027 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "output_attentions": false,
+  "output_hidden_states": false,
+  "use_cache": false
+}
+
+[INFO|2026-06-18 11:55:13] configuration_utils.py:978 >> loading configuration file /root/autodl-tmp/qwen2.5-1.5b_instruct/generation_config.json
+[INFO|2026-06-18 11:55:13] configuration_utils.py:1027 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "do_sample": true,
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "pad_token_id": 151643,
+  "repetition_penalty": 1.1,
+  "temperature": 0.7,
+  "top_k": 20,
+  "top_p": 0.8
+}
+
+[INFO|2026-06-18 11:55:13] dynamic_module_utils.py:406 >> Could not locate the custom_generate/generate.py inside /root/autodl-tmp/qwen2.5-1.5b_instruct.
+[INFO|2026-06-18 11:55:13] logging.py:144 >> Gradient checkpointing enabled.
+[INFO|2026-06-18 11:55:13] logging.py:144 >> Using torch SDPA for faster training and inference.
+[INFO|2026-06-18 11:55:13] logging.py:144 >> Upcasting trainable params to float32.
+[INFO|2026-06-18 11:55:13] logging.py:144 >> Fine-tuning method: LoRA
+[INFO|2026-06-18 11:55:13] logging.py:144 >> Found linear modules: q_proj,o_proj,up_proj,down_proj,k_proj,v_proj,gate_proj
+[INFO|2026-06-18 11:55:13] logging.py:144 >> trainable params: 9,232,384 || all params: 1,552,946,688 || trainable%: 0.5945
+[WARNING|2026-06-18 11:55:13] trainer_utils.py:1238 >> The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+[INFO|2026-06-18 11:55:13] trainer.py:1469 >> ***** Running training *****
+[INFO|2026-06-18 11:55:13] trainer.py:1470 >>   Num examples = 228
+[INFO|2026-06-18 11:55:13] trainer.py:1471 >>   Num Epochs = 5
+[INFO|2026-06-18 11:55:13] trainer.py:1472 >>   Num update steps per epoch = 29
+[INFO|2026-06-18 11:55:13] trainer.py:1473 >>   Instantaneous batch size per device = 1
+[INFO|2026-06-18 11:55:13] trainer.py:1476 >>   Total train batch size (w. parallel, distributed & accumulation) = 8
+[INFO|2026-06-18 11:55:13] trainer.py:1477 >>   Gradient Accumulation steps = 8
+[INFO|2026-06-18 11:55:13] trainer.py:1478 >>   Total optimization steps = 145
+[INFO|2026-06-18 11:55:13] trainer.py:1479 >>   Number of trainable parameters = 9,232,384
+[INFO|2026-06-18 11:55:22] logging.py:144 >> {'loss': 3.0428, 'learning_rate': 1.9962e-05, 'epoch': 0.18, 'throughput': 1622.97}
+[INFO|2026-06-18 11:55:29] logging.py:144 >> {'loss': 3.0153, 'learning_rate': 1.9810e-05, 'epoch': 0.35, 'throughput': 1782.69}
+[INFO|2026-06-18 11:55:35] logging.py:144 >> {'loss': 3.0268, 'learning_rate': 1.9543e-05, 'epoch': 0.53, 'throughput': 1856.16}
+[INFO|2026-06-18 11:55:42] logging.py:144 >> {'loss': 2.9054, 'learning_rate': 1.9165e-05, 'epoch': 0.70, 'throughput': 1887.89}
+[INFO|2026-06-18 11:55:49] logging.py:144 >> {'loss': 2.7218, 'learning_rate': 1.8678e-05, 'epoch': 0.88, 'throughput': 1914.38}
+[INFO|2026-06-18 11:55:55] logging.py:144 >> {'loss': 2.7349, 'learning_rate': 1.8090e-05, 'epoch': 1.04, 'throughput': 1931.13}
+[INFO|2026-06-18 11:56:01] logging.py:144 >> {'loss': 2.5609, 'learning_rate': 1.7407e-05, 'epoch': 1.21, 'throughput': 1950.48}
+[INFO|2026-06-18 11:56:08] logging.py:144 >> {'loss': 2.5723, 'learning_rate': 1.6637e-05, 'epoch': 1.39, 'throughput': 1961.50}
+[INFO|2026-06-18 11:56:14] logging.py:144 >> {'loss': 2.4051, 'learning_rate': 1.5790e-05, 'epoch': 1.56, 'throughput': 1975.96}
+[INFO|2026-06-18 11:56:21] logging.py:144 >> {'loss': 2.2848, 'learning_rate': 1.4874e-05, 'epoch': 1.74, 'throughput': 1986.24}
+[INFO|2026-06-18 11:56:28] logging.py:144 >> {'loss': 2.2838, 'learning_rate': 1.3902e-05, 'epoch': 1.91, 'throughput': 1972.40}
+[INFO|2026-06-18 11:56:34] logging.py:144 >> {'loss': 2.2631, 'learning_rate': 1.2883e-05, 'epoch': 2.07, 'throughput': 1977.03}
+[INFO|2026-06-18 11:56:41] logging.py:144 >> {'loss': 2.1066, 'learning_rate': 1.1831e-05, 'epoch': 2.25, 'throughput': 1985.76}
+[INFO|2026-06-18 11:56:47] logging.py:144 >> {'loss': 2.0847, 'learning_rate': 1.0758e-05, 'epoch': 2.42, 'throughput': 1989.23}
+[INFO|2026-06-18 11:56:54] logging.py:144 >> {'loss': 2.0372, 'learning_rate': 9.6751e-06, 'epoch': 2.60, 'throughput': 1994.26}
+[INFO|2026-06-18 11:57:01] logging.py:144 >> {'loss': 2.0413, 'learning_rate': 8.5964e-06, 'epoch': 2.77, 'throughput': 1998.29}
+[INFO|2026-06-18 11:57:07] logging.py:144 >> {'loss': 1.9540, 'learning_rate': 7.5341e-06, 'epoch': 2.95, 'throughput': 2000.36}
+[INFO|2026-06-18 11:57:13] logging.py:144 >> {'loss': 1.9351, 'learning_rate': 6.5007e-06, 'epoch': 3.11, 'throughput': 2001.37}
+[INFO|2026-06-18 11:57:20] logging.py:144 >> {'loss': 1.9570, 'learning_rate': 5.5084e-06, 'epoch': 3.28, 'throughput': 2006.69}
+[INFO|2026-06-18 11:57:26] logging.py:144 >> {'loss': 1.9496, 'learning_rate': 4.5688e-06, 'epoch': 3.46, 'throughput': 2008.01}
+[INFO|2026-06-18 11:57:26] trainer.py:3815 >> Saving model checkpoint to saves/Qwen2.5-1.5B-Instruct/lora/train_2026-06-18-11-54-24/checkpoint-100
+[INFO|2026-06-18 11:57:27] configuration_utils.py:769 >> loading configuration file /root/autodl-tmp/qwen2.5-1.5b_instruct/config.json
+[INFO|2026-06-18 11:57:27] configuration_utils.py:847 >> Model config Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 1536,
+  "initializer_range": 0.02,
+  "intermediate_size": 8960,
+  "layer_types": [
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 32768,
+  "max_window_layers": 21,
+  "model_type": "qwen2",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 2,
+  "pad_token_id": null,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.6.0",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 151936
+}
+
+[INFO|2026-06-18 11:57:27] tokenization_utils_base.py:3278 >> chat template saved in saves/Qwen2.5-1.5B-Instruct/lora/train_2026-06-18-11-54-24/checkpoint-100/chat_template.jinja
+[INFO|2026-06-18 11:57:27] tokenization_utils_base.py:2111 >> tokenizer config file saved in saves/Qwen2.5-1.5B-Instruct/lora/train_2026-06-18-11-54-24/checkpoint-100/tokenizer_config.json
+[INFO|2026-06-18 11:57:33] logging.py:144 >> {'loss': 1.9255, 'learning_rate': 3.6928e-06, 'epoch': 3.63, 'throughput': 2004.11}
+[INFO|2026-06-18 11:57:40] logging.py:144 >> {'loss': 1.8691, 'learning_rate': 2.8907e-06, 'epoch': 3.81, 'throughput': 2005.30}
+[INFO|2026-06-18 11:57:47] logging.py:144 >> {'loss': 1.8662, 'learning_rate': 2.1720e-06, 'epoch': 3.98, 'throughput': 1996.51}
+[INFO|2026-06-18 11:57:53] logging.py:144 >> {'loss': 1.9014, 'learning_rate': 1.5451e-06, 'epoch': 4.14, 'throughput': 1997.41}
+[INFO|2026-06-18 11:58:00] logging.py:144 >> {'loss': 1.8460, 'learning_rate': 1.0173e-06, 'epoch': 4.32, 'throughput': 1998.90}
+[INFO|2026-06-18 11:58:07] logging.py:144 >> {'loss': 1.8874, 'learning_rate': 5.9487e-07, 'epoch': 4.49, 'throughput': 1998.07}
+[INFO|2026-06-18 11:58:14] logging.py:144 >> {'loss': 1.8834, 'learning_rate': 2.8266e-07, 'epoch': 4.67, 'throughput': 1998.74}
+[INFO|2026-06-18 11:58:20] logging.py:144 >> {'loss': 1.9137, 'learning_rate': 8.4377e-08, 'epoch': 4.84, 'throughput': 2001.98}
+[INFO|2026-06-18 11:58:26] logging.py:144 >> {'loss': 1.8843, 'learning_rate': 2.3470e-09, 'epoch': 5.00, 'throughput': 2003.85}
+[INFO|2026-06-18 11:58:26] trainer.py:3815 >> Saving model checkpoint to saves/Qwen2.5-1.5B-Instruct/lora/train_2026-06-18-11-54-24/checkpoint-145
+[INFO|2026-06-18 11:58:26] configuration_utils.py:769 >> loading configuration file /root/autodl-tmp/qwen2.5-1.5b_instruct/config.json
+[INFO|2026-06-18 11:58:26] configuration_utils.py:847 >> Model config Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 1536,
+  "initializer_range": 0.02,
+  "intermediate_size": 8960,
+  "layer_types": [
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 32768,
+  "max_window_layers": 21,
+  "model_type": "qwen2",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 2,
+  "pad_token_id": null,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.6.0",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 151936
+}
+
+[INFO|2026-06-18 11:58:26] tokenization_utils_base.py:3278 >> chat template saved in saves/Qwen2.5-1.5B-Instruct/lora/train_2026-06-18-11-54-24/checkpoint-145/chat_template.jinja
+[INFO|2026-06-18 11:58:26] tokenization_utils_base.py:2111 >> tokenizer config file saved in saves/Qwen2.5-1.5B-Instruct/lora/train_2026-06-18-11-54-24/checkpoint-145/tokenizer_config.json
+[INFO|2026-06-18 11:58:26] trainer.py:1823 >> 
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+[INFO|2026-06-18 11:58:26] trainer.py:3815 >> Saving model checkpoint to saves/Qwen2.5-1.5B-Instruct/lora/train_2026-06-18-11-54-24
+[INFO|2026-06-18 11:58:26] configuration_utils.py:769 >> loading configuration file /root/autodl-tmp/qwen2.5-1.5b_instruct/config.json
+[INFO|2026-06-18 11:58:26] configuration_utils.py:847 >> Model config Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 1536,
+  "initializer_range": 0.02,
+  "intermediate_size": 8960,
+  "layer_types": [
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 32768,
+  "max_window_layers": 21,
+  "model_type": "qwen2",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 2,
+  "pad_token_id": null,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.6.0",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 151936
+}
+
+[INFO|2026-06-18 11:58:26] tokenization_utils_base.py:3278 >> chat template saved in saves/Qwen2.5-1.5B-Instruct/lora/train_2026-06-18-11-54-24/chat_template.jinja
+[INFO|2026-06-18 11:58:26] tokenization_utils_base.py:2111 >> tokenizer config file saved in saves/Qwen2.5-1.5B-Instruct/lora/train_2026-06-18-11-54-24/tokenizer_config.json
+[WARNING|2026-06-18 11:58:27] logging.py:149 >> No metric eval_loss to plot.
+[WARNING|2026-06-18 11:58:27] logging.py:149 >> No metric eval_accuracy to plot.
+[INFO|2026-06-18 11:58:27] modelcard.py:263 >> Dropping the following result as it does not have all the necessary fields:
+{'task': {'name': 'Causal Language Modeling', 'type': 'text-generation'}}

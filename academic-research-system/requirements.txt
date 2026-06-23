@@ -1,0 +1,20 @@
+# Core model runtime
+torch>=2.2
+transformers>=4.45,<5
+accelerate>=0.30
+safetensors>=0.4
+
+# RAG
+chromadb>=0.5,<2
+sentence-transformers>=3.0,<6
+
+# Streamlit frontend
+streamlit>=1.35,<2
+
+# Configuration
+PyYAML>=6.0
+python-dotenv>=1.0
+
+# Tests
+pytest>=8.0
+
